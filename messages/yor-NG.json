@@ -72,6 +72,7 @@
       }
     },
     "APP_MANAGEMENT": {
+      "RETRY": "Retry",
       "HEADER": "Ìṣàkóso App",
       "TABS": {
         "STATISTICS": "Àwọn ìṣirò",
@@ -79,6 +80,7 @@
         "ADD_VOUCHERS": "Fi voucher kún un"
       },
       "STATISTICS": {
+        "LOAD_ERROR": "Unable to load statistics. Please try again.",
         "USAGE_NUMBERS": "Àwọn ìṣirò lílò",
         "CURRENT_MEMBERSHIP_TOTALS": "Àpapọ̀ Membership lọ́wọ́lọ́wọ́",
         "REGISTERED_USERS": "Àwọn olumulo tí wọ́n forúkọsílẹ̀",
@@ -121,6 +123,8 @@
         "VOUCHER_SAVED": "A ti fi voucher pamọ́",
         "ASSIGN_VOUCHER_ERROR": "A kò lè fi voucher fún olumulo",
         "ADD_VOUCHER_ERROR": "Àṣìṣe ṣẹlẹ̀ nígbà fífi voucher kún un",
+        "PIONEER_NOT_FOUND": "Pioneer {pioneer} is not a Map of Pi user.",
+        "VERIFY_PIONEER_ERROR": "Unable to verify the Pioneer. Please try again.",
         "LOAD_MEMBERSHIP_ERROR": "A kò lè ṣàkójọpọ̀ data Membership",
         "SAVE": "Save"
       },

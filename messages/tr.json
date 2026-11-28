@@ -72,6 +72,7 @@
       }
     },
     "APP_MANAGEMENT": {
+      "RETRY": "Tekrar dene",
       "HEADER": "Uygulama Yönetimi",
       "TABS": {
         "STATISTICS": "İstatistikler",
@@ -79,6 +80,7 @@
         "ADD_VOUCHERS": "Kupon ekle"
       },
       "STATISTICS": {
+        "LOAD_ERROR": "İstatistikler yüklenemedi. Lütfen tekrar deneyin.",
         "USAGE_NUMBERS": "Kullanım sayıları",
         "CURRENT_MEMBERSHIP_TOTALS": "Mevcut Membership toplamları",
         "REGISTERED_USERS": "Kayıtlı kullanıcılar",
@@ -121,6 +123,8 @@
         "VOUCHER_SAVED": "Kupon kaydedildi",
         "ASSIGN_VOUCHER_ERROR": "Kupon atanamadı",
         "ADD_VOUCHER_ERROR": "Kupon eklenirken hata oluştu",
+        "PIONEER_NOT_FOUND": "Pioneer {pioneer} bir Map of Pi kullanıcısı değil.",
+        "VERIFY_PIONEER_ERROR": "Pioneer doğrulanamadı. Lütfen tekrar deneyin.",
         "LOAD_MEMBERSHIP_ERROR": "Membership verileri yüklenemedi",
         "SAVE": "Save"
       },

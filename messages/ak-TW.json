@@ -72,6 +72,7 @@
       }
     },
     "APP_MANAGEMENT": {
+      "RETRY": "Retry",
       "HEADER": "App no sohwɛ",
       "TABS": {
         "STATISTICS": "Akontaabu",
@@ -79,6 +80,7 @@
         "ADD_VOUCHERS": "Fa vouchers ka ho"
       },
       "STATISTICS": {
+        "LOAD_ERROR": "Unable to load statistics. Please try again.",
         "USAGE_NUMBERS": "Dwumadie dodow",
         "CURRENT_MEMBERSHIP_TOTALS": "Membership dodow a ɛwɔ hɔ seesei",
         "REGISTERED_USERS": "Wɔn a wɔakyerɛw wɔn din",
@@ -121,6 +123,8 @@
         "VOUCHER_SAVED": "Wɔasie voucher no",
         "ASSIGN_VOUCHER_ERROR": "Antumi amfa voucher no amma Pioneer no",
         "ADD_VOUCHER_ERROR": "Mfomso bae bere a wɔde voucher no reka ho",
+        "PIONEER_NOT_FOUND": "Pioneer {pioneer} is not a Map of Pi user.",
+        "VERIFY_PIONEER_ERROR": "Unable to verify the Pioneer. Please try again.",
         "LOAD_MEMBERSHIP_ERROR": "Antumi ankɔfa Membership data no",
         "SAVE": "Save"
       },

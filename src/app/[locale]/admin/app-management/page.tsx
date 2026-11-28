@@ -6,8 +6,9 @@ import React, {
   useRef, 
   useState 
 } from 'react';
+import { useLocale, useTranslations } from 'next-intl';
+import { useRouter } from 'next/navigation';
 import TabShuttle, { TabItem } from '@/components/shared/tabShuttle/TabShuttle';
-import { fetchMembershipList } from "@/services/membershipApi"
 import { 
   AdminType, 
   AppManagerRoleType, 
@@ -15,23 +16,19 @@ import {
   MembershipClassType, 
   MembershipOption 
 } from '@/constants/types';
-import { 
-  dummyList, 
-  MOCK_STATS, 
-  StatsData, 
-  SUBHEADER 
-} from '@/constants/mock';
+import { StatsData, SUBHEADER } from '@/constants/mock';
 import MembershipIcon from '@/components/shared/membership/MembershipIcon';
-import { useTranslations } from 'next-intl';
 import { Input } from '@/components/shared/Forms/Inputs/Inputs';
 import { Button } from '@/components/shared/Forms/Buttons/Buttons';
 import { AppContext } from '../../../../../context/AppContextProvider';
+import { fetchMembershipList } from "@/services/membershipApi"
 import { addVoucher } from '@/services/voucherApi';
-import { authenticateAppManager, fetchSummaryStatistics } from '@/services/appManagerApi';
 import { 
   getAppManagers, 
   addAppManager, 
-  deleteAppManager 
+  deleteAppManager,
+  fetchSummaryStatistics,
+  verifyPioneer
 } from "@/services/appManagerApi";
 import { ConfirmDialogX, Notification } from '@/components/shared/confirm';
 
@@ -52,11 +49,14 @@ const addDays = (date: Date, validity_period: number): Date => {
   return expiry_date;
 }
 
+// The backend sets voucher expiry at 23:59:59 UTC and quotes it in UTC in the
+// automatic voucher review, so show the same instant in UTC, labelled as such.
 const formatDateTime = (date: Date): string => {
-  return date.toLocaleString(undefined, {
+  return `${date.toLocaleString(undefined, {
     month: '2-digit', day: '2-digit', year: 'numeric',
     hour: '2-digit', minute: '2-digit', second: '2-digit',
-  });
+    timeZone: 'UTC',
+  })} UTC`;
 }
 
 // ---- Reusable stats table ----
@@ -84,19 +84,51 @@ const StatsTable = ({ rows }: { rows: [string, number][] }) => {
   );
 }
 
+// ---- Load state shared by tabs that depend on backend data ----
+type LoadStatus = 'loading' | 'error' | 'ready';
+
+const LoadStateMessage = ({ message, onRetry }: { message: string; onRetry?: () => void }) => {
+  const t = useTranslations();
+
+  return (
+    <section className="rounded-lg border border-primary mb-7 p-4 text-sm text-center">
+      <p role={onRetry ? 'alert' : 'status'}>{message}</p>
+      {onRetry && (
+        <Button
+          label={t('SCREEN.APP_MANAGEMENT.RETRY')}
+          styles={{
+            color: '#ffc153',
+            height: '40px',
+            padding: '10px 15px',
+            margin: '12px auto 0',
+          }}
+          onClick={onRetry}
+        />
+      )}
+    </section>
+  );
+}
+
 // ---- Statistics Tab ----
 const StatisticsTab = () => {
   const { currentUser, isSigningInUser } = useContext(AppContext);
-  const [stats, setStats] = useState<StatsData>(MOCK_STATS);
+  // Never show placeholder numbers: stats stay null until the backend returns real data.
+  const [stats, setStats] = useState<StatsData | null>(null);
+  const [status, setStatus] = useState<LoadStatus>('loading');
+  const [reloadKey, setReloadKey] = useState(0);
   const t = useTranslations();
 
-  // Load statistics on mount
+  // Load statistics on mount (and on retry)
   useEffect(() => {
     if (!currentUser || isSigningInUser) return;
 
+    let isCurrentRequest = true;
+
     const loadStats = async () => {
+      setStatus('loading');
       try {
         const result = await fetchSummaryStatistics();
+        if (!isCurrentRequest) return;
 
         if (result.success && result.usageStats && result.membershipStats) {
           setStats({
@@ -120,14 +152,34 @@ const StatisticsTab = () => {
             totalMembers: result.membershipStats.totalActiveMembers,
             individualMappi: result.membershipStats.totalActiveMappiBalance,
           });
+          setStatus('ready');
+        } else {
+          setStatus('error');
         }
-      } catch (error) {
-        setStats(MOCK_STATS);
+      } catch {
+        if (isCurrentRequest) setStatus('error');
       }
     };
 
     loadStats();
-  }, [currentUser, isSigningInUser]);
+
+    return () => {
+      isCurrentRequest = false;
+    };
+  }, [currentUser, isSigningInUser, reloadKey]);
+
+  if (status === 'loading') {
+    return <LoadStateMessage message={t('SHARED.LOADING_SCREEN_MESSAGE')} />;
+  }
+
+  if (status === 'error' || !stats) {
+    return (
+      <LoadStateMessage
+        message={t('SCREEN.APP_MANAGEMENT.STATISTICS.LOAD_ERROR')}
+        onRetry={() => setReloadKey((key) => key + 1)}
+      />
+    );
+  }
 
   const rows: [string, number][] = [
     [t('SCREEN.APP_MANAGEMENT.STATISTICS.REGISTERED_USERS'), stats.registeredUsers],
@@ -360,10 +412,16 @@ const AddVouchersTab = ({
   const { showAlert, setIsSaveLoading, currentUser, isSaveLoading } = useContext(AppContext);
   const t = useTranslations();
 
-  const [membershipList, setMembershipList] = useState<MembershipOption[]>(dummyList);
+  // Tiers come only from the backend; controls stay disabled until they load.
+  const [membershipList, setMembershipList] = useState<MembershipOption[]>([]);
+  const [membershipStatus, setMembershipStatus] = useState<LoadStatus>('loading');
+  const [membershipReloadKey, setMembershipReloadKey] = useState(0);
   const [selectedMembership, setSelectedMembership] = useState<MembershipClassType>(MembershipClassType.GREEN);
+  const isFormReady = membershipStatus === 'ready';
   const [recipient, setRecipient] = useState('');
-  
+  // Username confirmed by the backend; the voucher is created for exactly this user.
+  const [verifiedRecipient, setVerifiedRecipient] = useState('');
+
   const [voucherCode, setVoucherCode] = useState('GreenForFree');
   const [validityDays, setValidityDays] = useState<string>('20');
   const [showConfirmDialog, setShowConfirmDialog] = useState<boolean>(false);
@@ -373,7 +431,9 @@ const AddVouchersTab = ({
     return newClass === MembershipClassType.SINGLE
   };
 
-  const handleSave = () => {
+  const handleSave = async () => {
+    if (!isFormReady || isSaveLoading) return;
+
     const errors: string[] = [];
 
     if (!recipient.trim())       errors.push(t('SCREEN.APP_MANAGEMENT.ADD_VOUCHER.PIONEER_REQUIRED'));
@@ -392,13 +452,32 @@ const AddVouchersTab = ({
       return;
     }
 
+    // Every check must pass before confirming, including that the Pioneer exists.
+    const pioneerUsername = recipient.trim();
+    setIsSaveLoading(true);
+    try {
+      const pioneer = await verifyPioneer(pioneerUsername);
+      if (!pioneer) {
+        setNotificationMessage(t('SCREEN.APP_MANAGEMENT.ADD_VOUCHER.PIONEER_NOT_FOUND', { pioneer: pioneerUsername }));
+        setShowNotification(true);
+        return;
+      }
+      setVerifiedRecipient(pioneer.pi_username);
+    } catch {
+      setNotificationMessage(t('SCREEN.APP_MANAGEMENT.ADD_VOUCHER.VERIFY_PIONEER_ERROR'));
+      setShowNotification(true);
+      return;
+    } finally {
+      setIsSaveLoading(false);
+    }
+
     const validUntil = addDays(new Date(), days);
     const tierLabel = membershipList.find(t => t.value === selectedMembership)?.value ?? selectedMembership;
 
     setDialogueMessage(t('SCREEN.APP_MANAGEMENT.ADD_VOUCHER.CONFIRM_MESSAGE', {
       tier: tierLabel,
       voucherCode,
-      pioneer: recipient.trim(),
+      pioneer: pioneerUsername,
       validUntil: formatDateTime(validUntil),
       days,
       daysLabel: t(`SCREEN.APP_MANAGEMENT.ADD_VOUCHER.${days === 1 ? 'DAY' : 'DAYS'}`),
@@ -411,7 +490,7 @@ const AddVouchersTab = ({
     try {
       const days = Number(validityDays.trim());
       const result = await addVoucher({
-        pi_username: recipient,
+        pi_username: verifiedRecipient,
         voucher_code: voucherCode,
         membership_class: selectedMembership,
         validity_period: days
@@ -434,30 +513,58 @@ const AddVouchersTab = ({
   };
 
   useEffect(() => {
-    const loadMembershipList = async () => { 
+    let isCurrentRequest = true;
+
+    const loadMembershipList = async () => {
+      setMembershipStatus('loading');
       try {
         const subList = await fetchMembershipList();
+        if (!isCurrentRequest) return;
 
-        if (!subList) {
-          setNotificationMessage(t('SCREEN.APP_MANAGEMENT.ADD_VOUCHER.LOAD_MEMBERSHIP_ERROR'));
-          setShowNotification(true);
+        if (!subList || subList.length === 0) {
+          setMembershipList([]);
+          setMembershipStatus('error');
           return;
         }
 
         setMembershipList(subList);
-        setSelectedMembership(MembershipClassType.GREEN)
+        // Keep Green as the default only if the backend offers it.
+        setSelectedMembership((current) =>
+          subList.some((option) => option.value === current)
+            ? current
+            : subList.some((option) => option.value === MembershipClassType.GREEN)
+              ? MembershipClassType.GREEN
+              : subList[0].value
+        );
+        setMembershipStatus('ready');
       } catch {
-        setNotificationMessage(t('SCREEN.APP_MANAGEMENT.ADD_VOUCHER.LOAD_MEMBERSHIP_ERROR'));
-        setShowNotification(true);
+        if (!isCurrentRequest) return;
+        setMembershipList([]);
+        setMembershipStatus('error');
       }
     };
 
     loadMembershipList();
-  }, []);
+
+    return () => {
+      isCurrentRequest = false;
+    };
+  }, [membershipReloadKey]);
 
   return (
     <div className="w-full h-full">
       <div className='w-full h-full'>
+        {membershipStatus === 'loading' && (
+          <LoadStateMessage message={t('SHARED.LOADING_SCREEN_MESSAGE')} />
+        )}
+
+        {membershipStatus === 'error' && (
+          <LoadStateMessage
+            message={t('SCREEN.APP_MANAGEMENT.ADD_VOUCHER.LOAD_MEMBERSHIP_ERROR')}
+            onRetry={() => setMembershipReloadKey((key) => key + 1)}
+          />
+        )}
+
         <div className="mb-5">
           <Input
             label={t('SCREEN.APP_MANAGEMENT.ADD_VOUCHER.PIONEER_USERNAME_LABEL')}
@@ -465,6 +572,7 @@ const AddVouchersTab = ({
             type="text"
             value={recipient}
             name="piUsername"
+            disabled={!isFormReady}
             onChange={(e: React.ChangeEvent<HTMLInputElement>)=>setRecipient(e.target.value)}
           />
         </div>
@@ -476,13 +584,14 @@ const AddVouchersTab = ({
             type="text"
             value={voucherCode}
             name="voucherCode"
+            disabled={!isFormReady}
             onChange={(e: React.ChangeEvent<HTMLInputElement>)=>setVoucherCode(e.target.value)}
           />
         </div>
-        
-        {membershipList && membershipList.length> 0 && membershipList.map((option, index) => (
+
+        {isFormReady && membershipList.map((option) => (
           <div
-            key={index}
+            key={option.value}
             className="mb-1 flex gap-2 pr-7 items-center cursor-pointer text-nowrap"
             onClick={() => {setSelectedMembership(option.value)} }>
             {                                       
@@ -494,7 +603,7 @@ const AddVouchersTab = ({
                 <div className="p-1 bg-yellow-400 rounded"></div>                  
               )
             }
-            {`${option.value} ${isSingleMappi(option.value) ? "mappi" : t('SCREEN.APP_MANAGEMENT.ADD_VOUCHER.MEMBERSHIP')}`} 
+            {`${option.value} ${isSingleMappi(option.value) ? "mappi" : t('SHARED.MEMBERSHIP')}`} 
             
             <MembershipIcon 
               category={option.value} 
@@ -515,7 +624,8 @@ const AddVouchersTab = ({
             placeholder={t('SCREEN.APP_MANAGEMENT.ADD_VOUCHER.VALIDITY_PERIOD_PLACEHOLDER')}
             type="text"
             value={validityDays}
-            name="voucherCode"
+            name="validityPeriod"
+            disabled={!isFormReady}
             onChange={(e: React.ChangeEvent<HTMLInputElement>)=>setValidityDays(e.target.value)}
           />
         </div>
@@ -523,7 +633,7 @@ const AddVouchersTab = ({
         <div className="mb-5 mt-3 flex justify-between">
           <Button
             label={t('SCREEN.APP_MANAGEMENT.ADD_VOUCHER.SAVE')}
-            disabled={isSaveLoading}
+            disabled={isSaveLoading || !isFormReady}
             styles={{
               color: '#ffc153',
               height: '40px',
@@ -550,14 +660,14 @@ const AddVouchersTab = ({
 // ─── App Management Page ──────────────────────────────────────────────────────
 
 export default function AppManagementPage() {
-  const {currentUser, isSigningInUser} = useContext(AppContext);
+  const { isAppManager } = useContext(AppContext);
   const [selectedTab, setSelectedTab] = useState<TabId>('statistics');
   const [showNotification, setShowNotification]  =  useState<boolean>(false);
   const [notificationMessage, setNotificationMessage] = useState<string> ("");
-  const [isAppManager, setIsAppManager] = useState(false);
-
   const navTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const t = useTranslations();
+  const locale = useLocale();
+  const router = useRouter();
 
   const tabs: TabItem[] = [
     { id: 'statistics',    label: t('SCREEN.APP_MANAGEMENT.TABS.STATISTICS') },
@@ -570,21 +680,12 @@ export default function AppManagementPage() {
   }, []);
 
   useEffect(() => {
-    if (!currentUser || isSigningInUser) return
+    if (isAppManager === false) {
+      router.replace(`/${locale}`);
+    }
+  }, [isAppManager, locale, router]);
 
-    const authAppManager = async () => {    
-      try {
-        const result = await authenticateAppManager();
-        if (result.success) {
-          setIsAppManager(true);
-        }
-      } catch (error: any) {
-        setIsAppManager(false);
-      }
-    };
-    
-    authAppManager();
-  }, [currentUser]);
+  if (isAppManager !== true) return null;
 
   return (
     <div className="w-full h-full h-min-screen md:w-[500px] md:mx-auto p-4">

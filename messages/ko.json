@@ -72,6 +72,7 @@
       }
     },
     "APP_MANAGEMENT": {
+      "RETRY": "다시 시도",
       "HEADER": "앱 관리",
       "TABS": {
         "STATISTICS": "통계",
@@ -79,6 +80,7 @@
         "ADD_VOUCHERS": "바우처 추가"
       },
       "STATISTICS": {
+        "LOAD_ERROR": "통계를 불러오지 못했습니다. 다시 시도해 주세요.",
         "USAGE_NUMBERS": "사용 현황",
         "CURRENT_MEMBERSHIP_TOTALS": "현재 Membership 총계",
         "REGISTERED_USERS": "등록된 사용자",
@@ -121,6 +123,8 @@
         "VOUCHER_SAVED": "바우처가 저장되었습니다",
         "ASSIGN_VOUCHER_ERROR": "바우처를 할당할 수 없습니다",
         "ADD_VOUCHER_ERROR": "바우처 추가 중 오류가 발생했습니다",
+        "PIONEER_NOT_FOUND": "파이오니어 {pioneer}은(는) Map of Pi 사용자가 아닙니다.",
+        "VERIFY_PIONEER_ERROR": "파이오니어를 확인하지 못했습니다. 다시 시도해 주세요.",
         "LOAD_MEMBERSHIP_ERROR": "Membership 데이터를 불러오지 못했습니다",
         "SAVE": "Save"
       },

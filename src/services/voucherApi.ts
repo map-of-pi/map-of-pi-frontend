@@ -72,22 +72,44 @@ export const redeemVoucher = async (voucher_id: string): Promise<IVoucherRedempt
   }
 };
 
+export interface IAddVoucherResult {
+  success: boolean;
+  voucher?: IVoucher;
+  error?: string;
+}
+
+// Backend validation failures return { message: 'Invalid request', errors: { field: [msg] } };
+// surface the field messages instead of the generic summary.
+const getAddVoucherError = (error: unknown): string => {
+  if (axios.isAxiosError(error)) {
+    const fieldErrors = error.response?.data?.errors;
+    if (fieldErrors && typeof fieldErrors === 'object') {
+      const messages = Object.values(fieldErrors as Record<string, unknown>)
+        .flat()
+        .filter((message): message is string => typeof message === 'string' && message.length > 0);
+      if (messages.length > 0) return messages.join('\n');
+    }
+  }
+  return getApiError(error, "Unexpected error assigning voucher. Please try again later.");
+};
+
 export const addVoucher = async (body: {
-  pi_username: string, 
+  pi_username: string,
   voucher_code: string,
   membership_class: MembershipClassType,
   validity_period: number,
-}): Promise<IVoucherRedemptionResult> => {
+}): Promise<IAddVoucherResult> => {
   try {
     logger.info(`Assigning voucher to user`);
 
     const response = await axiosClient.post("/voucher/add", body);
     return response.data;
   } catch (error) {
-    logger.error('Assign user voucher encountered an error:', getApiError(error));
+    const message = getAddVoucherError(error);
+    logger.error('Assign user voucher encountered an error:', message);
     return {
       success: false,
-      error: getApiError(error) || "Unexpected error assigning voucher. Please try again later."
+      error: message
     };
   }
 };

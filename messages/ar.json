@@ -72,6 +72,7 @@
       }
     },
     "APP_MANAGEMENT": {
+      "RETRY": "إعادة المحاولة",
       "HEADER": "إدارة التطبيق",
       "TABS": {
         "STATISTICS": "الإحصائيات",
@@ -79,6 +80,7 @@
         "ADD_VOUCHERS": "إضافة قسائم"
       },
       "STATISTICS": {
+        "LOAD_ERROR": "تعذر تحميل الإحصائيات. يرجى المحاولة مرة أخرى.",
         "USAGE_NUMBERS": "أرقام الاستخدام",
         "CURRENT_MEMBERSHIP_TOTALS": "إجمالي العضويات الحالية",
         "REGISTERED_USERS": "المستخدمون المسجلون",
@@ -121,6 +123,8 @@
         "VOUCHER_SAVED": "تم حفظ القسيمة",
         "ASSIGN_VOUCHER_ERROR": "تعذر تعيين القسيمة",
         "ADD_VOUCHER_ERROR": "حدث خطأ أثناء إضافة القسيمة",
+        "PIONEER_NOT_FOUND": "الرائد {pioneer} ليس مستخدمًا في Map of Pi.",
+        "VERIFY_PIONEER_ERROR": "تعذر التحقق من الرائد. يرجى المحاولة مرة أخرى.",
         "LOAD_MEMBERSHIP_ERROR": "فشل تحميل بيانات Membership",
         "SAVE": "Save"
       },

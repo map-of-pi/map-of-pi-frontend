@@ -73,6 +73,7 @@
       }
     },
     "APP_MANAGEMENT": {
+      "RETRY": "Erneut versuchen",
       "HEADER": "App-Verwaltung",
       "TABS": {
         "STATISTICS": "Statistiken",
@@ -80,6 +81,7 @@
         "ADD_VOUCHERS": "Gutscheine hinzufügen"
       },
       "STATISTICS": {
+        "LOAD_ERROR": "Statistiken konnten nicht geladen werden. Bitte versuche es erneut.",
         "USAGE_NUMBERS": "Nutzungszahlen",
         "CURRENT_MEMBERSHIP_TOTALS": "Aktuelle Mitgliedschaftszahlen",
         "REGISTERED_USERS": "Registrierte Benutzer",
@@ -122,6 +124,8 @@
         "VOUCHER_SAVED": "Gutschein gespeichert",
         "ASSIGN_VOUCHER_ERROR": "Gutschein konnte nicht zugewiesen werden",
         "ADD_VOUCHER_ERROR": "Fehler beim Hinzufügen des Gutscheins",
+        "PIONEER_NOT_FOUND": "Pioneer {pioneer} ist kein Map of Pi-Nutzer.",
+        "VERIFY_PIONEER_ERROR": "Pioneer konnte nicht überprüft werden. Bitte versuche es erneut.",
         "LOAD_MEMBERSHIP_ERROR": "Membership-Daten konnten nicht geladen werden",
         "SAVE": "Save"
       },

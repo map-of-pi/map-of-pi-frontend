@@ -72,6 +72,7 @@
       }
     },
     "APP_MANAGEMENT": {
+      "RETRY": "再試行",
       "HEADER": "アプリ管理",
       "TABS": {
         "STATISTICS": "統計",
@@ -79,6 +80,7 @@
         "ADD_VOUCHERS": "バウチャーを追加"
       },
       "STATISTICS": {
+        "LOAD_ERROR": "統計を読み込めませんでした。もう一度お試しください。",
         "USAGE_NUMBERS": "利用状況",
         "CURRENT_MEMBERSHIP_TOTALS": "現在のMembership合計",
         "REGISTERED_USERS": "登録ユーザー",
@@ -121,6 +123,8 @@
         "VOUCHER_SAVED": "バウチャーが保存されました",
         "ASSIGN_VOUCHER_ERROR": "バウチャーを割り当てることができませんでした",
         "ADD_VOUCHER_ERROR": "バウチャーの追加中にエラーが発生しました",
+        "PIONEER_NOT_FOUND": "パイオニア {pioneer} は Map of Pi のユーザーではありません。",
+        "VERIFY_PIONEER_ERROR": "パイオニアを確認できませんでした。もう一度お試しください。",
         "LOAD_MEMBERSHIP_ERROR": "Membershipデータを読み込めませんでした",
         "SAVE": "Save"
       },

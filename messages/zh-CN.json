@@ -72,6 +72,7 @@
       }
     },
     "APP_MANAGEMENT": {
+      "RETRY": "重试",
       "HEADER": "应用管理",
       "TABS": {
         "STATISTICS": "统计",
@@ -79,6 +80,7 @@
         "ADD_VOUCHERS": "添加优惠券"
       },
       "STATISTICS": {
+        "LOAD_ERROR": "无法加载统计数据，请重试。",
         "USAGE_NUMBERS": "使用数据",
         "CURRENT_MEMBERSHIP_TOTALS": "当前 Membership 总数",
         "REGISTERED_USERS": "注册用户",
@@ -121,6 +123,8 @@
         "VOUCHER_SAVED": "优惠券已保存",
         "ASSIGN_VOUCHER_ERROR": "无法分配优惠券",
         "ADD_VOUCHER_ERROR": "添加优惠券时出错",
+        "PIONEER_NOT_FOUND": "先锋 {pioneer} 不是 Map of Pi 用户。",
+        "VERIFY_PIONEER_ERROR": "无法验证先锋，请重试。",
         "LOAD_MEMBERSHIP_ERROR": "无法加载 Membership 数据",
         "SAVE": "Save"
       },

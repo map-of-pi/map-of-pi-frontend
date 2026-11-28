@@ -72,6 +72,7 @@
       }
     },
     "APP_MANAGEMENT": {
+      "RETRY": "Réessayer",
       "HEADER": "Gestion de l'application",
       "TABS": {
         "STATISTICS": "Statistiques",
@@ -79,6 +80,7 @@
         "ADD_VOUCHERS": "Ajouter des bons"
       },
       "STATISTICS": {
+        "LOAD_ERROR": "Impossible de charger les statistiques. Veuillez réessayer.",
         "USAGE_NUMBERS": "Chiffres d'utilisation",
         "CURRENT_MEMBERSHIP_TOTALS": "Totaux actuels des adhésions",
         "REGISTERED_USERS": "Utilisateurs enregistrés",
@@ -121,6 +123,8 @@
         "VOUCHER_SAVED": "Bon enregistré",
         "ASSIGN_VOUCHER_ERROR": "Impossible d'attribuer le bon",
         "ADD_VOUCHER_ERROR": "Erreur lors de l'ajout du bon",
+        "PIONEER_NOT_FOUND": "Le Pioneer {pioneer} n'est pas un utilisateur de Map of Pi.",
+        "VERIFY_PIONEER_ERROR": "Impossible de vérifier le Pioneer. Veuillez réessayer.",
         "LOAD_MEMBERSHIP_ERROR": "Échec du chargement des données Membership",
         "SAVE": "Save"
       },
