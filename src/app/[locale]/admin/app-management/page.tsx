@@ -49,11 +49,14 @@ const addDays = (date: Date, validity_period: number): Date => {
   return expiry_date;
 }
 
+// The backend sets voucher expiry at 23:59:59 UTC and quotes it in UTC in the
+// automatic voucher review, so show the same instant in UTC, labelled as such.
 const formatDateTime = (date: Date): string => {
-  return date.toLocaleString(undefined, {
+  return `${date.toLocaleString(undefined, {
     month: '2-digit', day: '2-digit', year: 'numeric',
     hour: '2-digit', minute: '2-digit', second: '2-digit',
-  });
+    timeZone: 'UTC',
+  })} UTC`;
 }
 
 // ---- Reusable stats table ----
