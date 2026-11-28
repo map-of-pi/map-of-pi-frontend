@@ -3,7 +3,7 @@
 import { useTranslations, useLocale } from 'next-intl';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import { useState, useEffect, useContext } from 'react';
+import { useState, useEffect, useContext, useMemo, useRef } from 'react';
 import TrustMeter from '@/components/shared/Review/TrustMeter';
 import { OutlineBtn, Button } from '@/components/shared/Forms/Buttons/Buttons';
 import {
@@ -17,7 +17,7 @@ import ConfirmDialog from '@/components/shared/confirm';
 import MembershipIcon from '@/components/shared/membership/MembershipIcon';
 import OnlineShopping from '@/components/shared/Seller/ShopItem';
 import { ListOrder } from '@/components/shared/Seller/OrderList';
-import ToggleCollapse from '@/components/shared/Seller/ToggleCollapse';
+import TabShuttle, { TabItem } from '@/components/shared/tabShuttle/TabShuttle';
 import Skeleton from '@/components/skeleton/skeleton';
 import { itemData } from '@/constants/demoAPI';
 import { IUserSettings, ISeller, FulfillmentType } from '@/constants/types';
@@ -37,6 +37,14 @@ import {
 
 import { AppContext } from '../../../../../context/AppContextProvider';
 import logger from '../../../../../logger.config.mjs';
+
+type TabId = 'details' | 'profile' | 'reviews' | 'contact' | 'items' | 'orders';
+
+// Tabs whose fields are part of the seller form and need the Save button
+const FORM_TABS: TabId[] = ['details', 'profile', 'contact', 'items'];
+
+/** Height (px) of anything fixed/stuck below the page, e.g. a bottom nav bar */
+const BOTTOM_OFFSET = 0;
 
 const SellerRegistrationForm = () => {
   const HEADER = 'font-bold text-lg md:text-2xl';
@@ -89,6 +97,60 @@ const SellerRegistrationForm = () => {
   const [showConfirmDialog, setShowConfirmDialog] = useState(false);
   const [isOnlineShoppingEnabled, setOnlineShoppingEnabled] = useState(false);
   const [linkUrl, setLinkUrl] = useState('');
+  const [selectedTab, setSelectedTab] = useState<TabId>('details');
+
+  // Fit the page to the space actually left under the app shell so the
+  // document itself never scrolls; only the tab body scrolls.
+  // Depends on `loading` because the page div only mounts after loading ends.
+  const pageRef = useRef<HTMLDivElement>(null);
+  const [pageHeight, setPageHeight] = useState<number | null>(null);
+
+  useEffect(() => {
+    if (loading) return;
+
+    const fit = () => {
+      const el = pageRef.current;
+      if (!el) return;
+      const top = el.getBoundingClientRect().top + window.scrollY;
+      setPageHeight(Math.max(window.innerHeight - top - BOTTOM_OFFSET, 0));
+    };
+
+    fit();
+    window.addEventListener('resize', fit);
+    window.addEventListener('orientationchange', fit);
+    return () => {
+      window.removeEventListener('resize', fit);
+      window.removeEventListener('orientationchange', fit);
+    };
+  }, [loading]);
+
+  // ─── Tabs ───────────────────────────────────────────────────────────────────
+  // Short labels for the shuttle; full section headers are shown as the title
+  const tabs: TabItem[] = useMemo(
+    () => [
+      { id: 'details', label: t('SCREEN.SELLER_REGISTRATION.TABS.DETAILS') },
+      ...(isOnlineShoppingEnabled
+        ? [
+            { id: 'items', label: t('SCREEN.SELLER_REGISTRATION.TABS.ITEMS') },
+            { id: 'orders', label: t('SCREEN.SELLER_REGISTRATION.TABS.ORDERS') },
+          ]
+        : []),
+    ],
+    [t, isOnlineShoppingEnabled],
+  );
+
+  const tabTitles: Record<TabId, string> = {
+    details: t('SCREEN.SELLER_REGISTRATION.SELLER_DETAILS_LABEL'),
+    profile: t('SCREEN.SELLER_REGISTRATION.SELLER_ADVANCED_SETTINGS_LABEL'),
+    reviews: t('SCREEN.SELLER_REGISTRATION.REVIEWS_SUMMARY_LABEL'),
+    contact: t('SCREEN.BUY_FROM_SELLER.SELLER_CONTACT_DETAILS_LABEL'),
+    items: t(
+      'SCREEN.SELLER_REGISTRATION.SELLER_ONLINE_SHOPPING_ITEMS_LIST_LABEL',
+    ),
+    orders: t(
+      'SCREEN.SELLER_REGISTRATION.SELLER_ONLINE_SHOPPING_ORDER_FULFILLMENT_LABEL',
+    ),
+  };
 
   // Fetch seller data and user settings on component mount
   useEffect(() => {
@@ -352,247 +414,268 @@ const SellerRegistrationForm = () => {
     return <Skeleton type="seller_registration" />;
   }
 
+  const reviewsHref = dbSeller
+    ? `/${locale}/seller/reviews/${dbSeller.seller_id}?user_name=${currentUser?.pi_username}`
+    : '#';
+
+  // ─── Render ──────────────────────────────────────────────────────────────────
+  // Fixed-height column: the header block (page header, tab shuttle, tab title)
+  // never scrolls; only the body region below it does.
   return (
     <>
-      <div className="w-full md:w-[500px] md:mx-auto p-4">
-        <div className="w-full flex flex-col items-center mb-5">
-          <h3 className="text-gray-400 text-sm flex items-center">
-            {dbSeller ? dbSeller.name : ''} 
-            {userMembership && <MembershipIcon 
-              category={userMembership?.membership_class} 
-              className="ml-1"
-              styleComponent={{
-                display: 'inline-block',
-                objectFit: 'contain',
-                verticalAlign: 'middle',
-              }}
-            />}
-          </h3>
-          <h1 className={HEADER}>
-            {t('SCREEN.SELLER_REGISTRATION.SELLER_REGISTRATION_HEADER')}
-          </h1>
-          <p className="text-gray-400 text-sm text-center">
-            {dbSeller
-              ? dbSeller.isRestricted
-                ? t('SCREEN.SELLER_REGISTRATION.SELLER_RESTRICTION_MESSAGE')
-                : translateSellerCategory(dbSeller.seller_type, t)
-              : ''}
-          </p>
-        </div>
-
-        <div className="mb-4">
-          <h2 className={SUBHEADER}>
-            {t('SCREEN.SELLER_REGISTRATION.SELLER_DETAILS_LABEL')}
-          </h2>
-          <div className="mb-2">
-            <TextArea
-              placeholder={t(
-                'SCREEN.SELLER_REGISTRATION.SELLER_DETAILS_PLACEHOLDER',
-              )}
-              name="sellerDescription"
-              value={formData.sellerDescription}
-              onChange={handleChange}
-              styles={{ height: '200px' }}
-            />
-          </div>
-        </div>
-
-        <div className="mb-4 mt-3 ml-auto w-min">
-          <Button
-            label={t('SHARED.SAVE')}
-            disabled={!isSaveEnabled}
-            styles={{
-              color: '#ffc153',
-              height: '40px',
-              padding: '10px 15px',
-            }}
-            onClick={handleSave}
-          />
-        </div>
-        <Link
-          href={{
-            pathname: `/${locale}/map-center`, // Path to MapCenter component
-            query: { entryType: 'sell' }, // Passing 'sell' as entryType
-          }}>
-          <Button
-            label={t('SCREEN.SELLER_REGISTRATION.SELLER_SELL_CENTER')}
-            styles={{
-              color: '#ffc153',
-              height: '40px',
-              padding: '10px',
-              marginLeft: 'auto',
-            }}
-          />
-        </Link>
-
-        <div className="spacing-7">
-          {/* seller registration form fields toggle */}
-          <ToggleCollapse
-            header={t(
-              'SCREEN.SELLER_REGISTRATION.SELLER_ADVANCED_SETTINGS_LABEL',
-            )}
-            open={true}>
-            <div className="mb-4">
-              <Input
-                label={t(
-                  'SCREEN.SELLER_REGISTRATION.SELLER_RETAIL_OUTLET_NAME',
-                )}
-                name="sellerName"
-                type="text"
-                value={formData.sellerName}
-                onChange={handleChange}
-              />
-
-              {formData.sellerType !== 'restrictedSeller' ? (
-                <Select
-                  label={t(
-                    'SCREEN.SELLER_REGISTRATION.SELLER_TYPE.SELLER_TYPE_LABEL',
-                  )}
-                  name="sellerType"
-                  value={formData.sellerType}
-                  onChange={handleChange}
-                  options={getSellerCategoryOptions(t)}
+      <div
+        ref={pageRef}
+        style={{ height: pageHeight ?? '100dvh' }}
+        className="flex flex-col overflow-hidden w-full md:w-[500px] md:mx-auto p-4">
+        {/* Fixed header: page header + tab shuttle + active tab title */}
+        <div className="shrink-0">
+          <div className="w-full flex flex-col items-center">
+            <h3 className="text-gray-400 text-sm flex items-center">
+              {dbSeller ? dbSeller.name : ''}
+              {userMembership && (
+                <MembershipIcon
+                  category={userMembership?.membership_class}
+                  className="ml-1"
+                  styleComponent={{
+                    display: 'inline-block',
+                    objectFit: 'contain',
+                    verticalAlign: 'middle',
+                  }}
                 />
-              ) : (
+              )}
+            </h3>
+            <h1 className={HEADER}>
+              {t('SCREEN.SELLER_REGISTRATION.SELLER_REGISTRATION_HEADER')}
+            </h1>
+            <p className="text-gray-400 text-sm text-center">
+              {dbSeller
+                ? dbSeller.isRestricted
+                  ? t('SCREEN.SELLER_REGISTRATION.SELLER_RESTRICTION_MESSAGE')
+                  : translateSellerCategory(dbSeller.seller_type, t)
+                : ''}
+            </p>
+          </div>
+
+          <TabShuttle
+            tabs={tabs}
+            selectedTabId={selectedTab}
+            onTabChange={(id) => setSelectedTab(id as TabId)}
+          />
+
+          <h2 className={`${SUBHEADER} mt-4`}>{tabTitles[selectedTab]}</h2>
+        </div>
+
+        {/* Scrollable body. min-h-0 lets this flex child shrink so it scrolls
+            instead of growing the page; key resets scroll when switching tabs. */}
+        <div
+          key={selectedTab}
+          className="flex-1 min-h-0 overflow-y-auto overscroll-contain [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
+          {/* ── Details ── */}
+          {selectedTab === 'details' && (
+            <>
+              <div className="mb-2">
+                <TextArea
+                  placeholder={t(
+                    'SCREEN.SELLER_REGISTRATION.SELLER_DETAILS_PLACEHOLDER',
+                  )}
+                  name="sellerDescription"
+                  value={formData.sellerDescription}
+                  onChange={handleChange}
+                  styles={{ height: '200px' }}
+                />
+              </div>
+
+              <Link
+                href={{
+                  pathname: `/${locale}/map-center`, // Path to MapCenter component
+                  query: { entryType: 'sell' }, // Passing 'sell' as entryType
+                }}>
+                <Button
+                  label={t('SCREEN.SELLER_REGISTRATION.SELLER_SELL_CENTER')}
+                  styles={{
+                    color: '#ffc153',
+                    height: '40px',
+                    padding: '10px',
+                    marginLeft: 'auto',
+                  }}
+                />
+              </Link>
+
+              <div className="mb-4">
                 <Input
                   label={t(
-                    'SCREEN.SELLER_REGISTRATION.SELLER_TYPE.SELLER_TYPE_LABEL',
+                    'SCREEN.SELLER_REGISTRATION.SELLER_RETAIL_OUTLET_NAME',
                   )}
-                  name="sellerType"
-                  value={t(
-                    'SCREEN.SELLER_REGISTRATION.SELLER_TYPE.SELLER_TYPE_OPTIONS.RESTRICTED_SELLER',
-                  )}
-                  style={{
-                    backgroundColor: '#d0d0d0',
-                    cursor: 'not-allowed',
-                  }}
-                  disabled
+                  name="sellerName"
+                  type="text"
+                  value={formData.sellerName}
+                  onChange={handleChange}
                 />
-              )}
-              <TextArea
-                label={t(
-                  'SCREEN.SELLER_REGISTRATION.SELLER_ADDRESS_LOCATION_LABEL',
-                )}
-                placeholder={t(
-                  'SCREEN.SELLER_REGISTRATION.SELLER_ADDRESS_LOCATION_PLACEHOLDER',
-                )}
-                name="sellerAddress"
-                value={formData.sellerAddress}
-                onChange={handleChange}
-              />
-            </div>
-            <div className="mb-4">
-              <FileInput
-                label={t('SHARED.PHOTO.MISC_LABELS.SELLER_IMAGE_LABEL')}
-                imageUrl={previewImage}
-                handleAddImage={handleAddImage}
-              />
-            </div>
-            <div className="mb-4 mt-3 ml-auto w-min">
-              <Button
-                label={t('SHARED.SAVE')}
-                disabled={!isSaveEnabled}
-                styles={{
-                  color: '#ffc153',
-                  height: '40px',
-                  padding: '10px 15px',
-                }}
-                onClick={handleSave}
-              />
-            </div>
-          </ToggleCollapse>
 
-          {/* seller review toggle */}
-          <ToggleCollapse
-            header={t('SCREEN.SELLER_REGISTRATION.REVIEWS_SUMMARY_LABEL')}
-            open={false}>
-            <TrustMeter
-              ratings={
-                dbUserSettings
-                  ? dbUserSettings.trust_meter_rating
-                  : placeholderSeller.trust_meter_rating
-              }
-            />
-            <div className="flex items-center justify-between mt-3 mb-5">
-              <p className="text-sm">
-                {t('SCREEN.BUY_FROM_SELLER.REVIEWS_SCORE_MESSAGE', {
-                  seller_review_rating: dbSeller
-                    ? dbSeller.average_rating.$numberDecimal
-                    : placeholderSeller.average_rating,
-                })}
-              </p>
-              {!isSaveEnabled ? (
-                <Link
-                  href={
-                    dbSeller
-                      ? `/${locale}/seller/reviews/${dbSeller.seller_id}?user_name=${currentUser?.pi_username}`
-                      : '#'
-                  }>
+                {formData.sellerType !== 'restrictedSeller' ? (
+                  <Select
+                    label={t(
+                      'SCREEN.SELLER_REGISTRATION.SELLER_TYPE.SELLER_TYPE_LABEL',
+                    )}
+                    name="sellerType"
+                    value={formData.sellerType}
+                    onChange={handleChange}
+                    options={getSellerCategoryOptions(t)}
+                  />
+                ) : (
+                  <Input
+                    label={t(
+                      'SCREEN.SELLER_REGISTRATION.SELLER_TYPE.SELLER_TYPE_LABEL',
+                    )}
+                    name="sellerType"
+                    value={t(
+                      'SCREEN.SELLER_REGISTRATION.SELLER_TYPE.SELLER_TYPE_OPTIONS.RESTRICTED_SELLER',
+                    )}
+                    style={{
+                      backgroundColor: '#d0d0d0',
+                      cursor: 'not-allowed',
+                    }}
+                    disabled
+                  />
+                )}
+                <TextArea
+                  label={t(
+                    'SCREEN.SELLER_REGISTRATION.SELLER_ADDRESS_LOCATION_LABEL',
+                  )}
+                  placeholder={t(
+                    'SCREEN.SELLER_REGISTRATION.SELLER_ADDRESS_LOCATION_PLACEHOLDER',
+                  )}
+                  name="sellerAddress"
+                  value={formData.sellerAddress}
+                  onChange={handleChange}
+                />
+              </div>
+              <div className="mb-4">
+                <FileInput
+                  label={t('SHARED.PHOTO.MISC_LABELS.SELLER_IMAGE_LABEL')}
+                  imageUrl={previewImage}
+                  handleAddImage={handleAddImage}
+                />
+              </div>
+
+              <TrustMeter
+                ratings={
+                  dbUserSettings
+                    ? dbUserSettings.trust_meter_rating
+                    : placeholderSeller.trust_meter_rating
+                }
+              />
+              <div className="flex items-center justify-between mt-3 mb-5">
+                <p className="text-sm">
+                  {t('SCREEN.BUY_FROM_SELLER.REVIEWS_SCORE_MESSAGE', {
+                    seller_review_rating: dbSeller
+                      ? dbSeller.average_rating.$numberDecimal
+                      : placeholderSeller.average_rating,
+                  })}
+                </p>
+                {!isSaveEnabled ? (
+                  <Link href={reviewsHref}>
+                    <OutlineBtn
+                      disabled={!currentUser}
+                      label={t('SHARED.CHECK_REVIEWS')}
+                    />
+                  </Link>
+                ) : (
                   <OutlineBtn
                     disabled={!currentUser}
                     label={t('SHARED.CHECK_REVIEWS')}
+                    onClick={() => handleNavigation(reviewsHref)}
                   />
-                </Link>
-              ) : (
-                <OutlineBtn
-                  disabled={!currentUser}
-                  label={t('SHARED.CHECK_REVIEWS')}
-                  onClick={() =>
-                    handleNavigation(
-                      dbSeller
-                        ? `/${locale}/seller/reviews/${dbSeller.seller_id}?user_name=${currentUser?.pi_username}`
-                        : '#',
-                    )
-                  }
-                />
-              )}
-            </div>
-          </ToggleCollapse>
+                )}
+              </div>
 
-          {/* contact details info toggle */}
-          <ToggleCollapse
-            header={t('SCREEN.BUY_FROM_SELLER.SELLER_CONTACT_DETAILS_LABEL')}
-            open={false}>
-            <div className="text-sm mb-3">
-              <span className="font-bold">
-                {t('SHARED.USER_INFORMATION.PI_USERNAME_LABEL') + ': '}
-              </span>
-              <span>{currentUser ? currentUser.pi_username : ''}</span>
-            </div>
-            <div className="text-sm mb-3">
-              <span className="font-bold">
-                {t('SHARED.USER_INFORMATION.NAME_LABEL') + ': '}
-              </span>
-              <span>
-                {dbUserSettings
-                  ? dbUserSettings.user_name
-                  : currentUser?.user_name}
-              </span>
-            </div>
-            <div className="mb-4">
-              <TelephoneInput
-                label={t('SCREEN.SELLER_REGISTRATION.PHONE_NUMBER_LABEL')}
-                value={formData.phone_number}
-                name="phone_number"
-                onChange={(value: any) =>
-                  handleChange({ name: 'phone_number', value })
-                }
-                smartCaret={false}
+              <div className="text-sm mb-3">
+                <span className="font-bold">
+                  {t('SHARED.USER_INFORMATION.PI_USERNAME_LABEL') + ': '}
+                </span>
+                <span>{currentUser ? currentUser.pi_username : ''}</span>
+              </div>
+              <div className="text-sm mb-3">
+                <span className="font-bold">
+                  {t('SHARED.USER_INFORMATION.NAME_LABEL') + ': '}
+                </span>
+                <span>
+                  {dbUserSettings
+                    ? dbUserSettings.user_name
+                    : currentUser?.user_name}
+                </span>
+              </div>
+              <div className="mb-4">
+                <TelephoneInput
+                  label={t('SCREEN.SELLER_REGISTRATION.PHONE_NUMBER_LABEL')}
+                  value={formData.phone_number}
+                  name="phone_number"
+                  onChange={(value: any) =>
+                    handleChange({ name: 'phone_number', value })
+                  }
+                  smartCaret={false}
+                />
+              </div>
+              <div className="mb-4">
+                <Input
+                  label={t('SCREEN.SELLER_REGISTRATION.EMAIL_LABEL')}
+                  placeholder=""
+                  type="email"
+                  name="email"
+                  value={formData.email ? formData.email : ''}
+                  onChange={handleChange}
+                />
+              </div>
+              <p className="text-gray-400 text-sm -mt-3 mb-5">
+                {t('SCREEN.SELLER_REGISTRATION.CONTACT_PUBLIC_NOTE')}
+              </p>
+            </>
+          )}
+
+          {/* ── Online shopping: items & fulfillment ── */}
+          {selectedTab === 'items' && isOnlineShoppingEnabled && (
+            <div className="rounded-md">
+              {dbSeller && <OnlineShopping dbSeller={dbSeller} />}
+              <Select
+                label={t(
+                  'SCREEN.SELLER_REGISTRATION.FULFILLMENT_METHOD_TYPE.FULFILLMENT_METHOD_TYPE_LABEL',
+                )}
+                name="fulfillment_method"
+                options={getFulfillmentMethodOptions(t)}
+                value={formData.fulfillment_method}
+                onChange={handleChange}
               />
-            </div>
-            <div className="mb-4">
-              <Input
-                label={t('SCREEN.SELLER_REGISTRATION.EMAIL_LABEL')}
-                placeholder=""
-                type="email"
-                name="email"
-                value={formData.email ? formData.email : ''}
+              <h2 className={SUBHEADER}>
+                {t(
+                  'SCREEN.SELLER_REGISTRATION.FULFILLMENT_METHOD_TYPE.FULFILLMENT_METHOD_TYPE_LABEL',
+                )}
+              </h2>
+              <TextArea
+                label={t(
+                  'SCREEN.SELLER_REGISTRATION.SELLER_TO_BUYER_FULFILLMENT_INSTRUCTIONS_LABEL',
+                )}
+                placeholder={t(
+                  'SCREEN.SELLER_REGISTRATION.SELLER_TO_BUYER_FULFILLMENT_INSTRUCTIONS_PLACEHOLDER',
+                )}
+                name="fulfillment_description"
+                type="text"
+                value={formData.fulfillment_description}
                 onChange={handleChange}
               />
             </div>
-            <p className="text-gray-400 text-sm -mt-3 mb-5">
-              {t('SCREEN.SELLER_REGISTRATION.CONTACT_PUBLIC_NOTE')}
-            </p>
+          )}
+
+          {/* ── Online shopping: order fulfillment ── */}
+          {selectedTab === 'orders' && isOnlineShoppingEnabled && dbSeller && (
+            <ListOrder
+              user_id={dbSeller.seller_id}
+              user_name={dbSeller.name}
+              seller_type={dbSeller.seller_type}
+            />
+          )}
+
+          {/* One shared Save button for every tab that edits the seller form */}
+          {FORM_TABS.includes(selectedTab) && (
             <div className="mb-4 mt-3 ml-auto w-min">
               <Button
                 label={t('SHARED.SAVE')}
@@ -605,65 +688,6 @@ const SellerRegistrationForm = () => {
                 onClick={handleSave}
               />
             </div>
-          </ToggleCollapse>
-
-          {/* List Items | Online Shopping */}
-          {isOnlineShoppingEnabled && (
-            <ToggleCollapse
-              header={t('SCREEN.SELLER_REGISTRATION.SELLER_ONLINE_SHOPPING_ITEMS_LIST_LABEL')}
-              open={true}>
-              
-              <div className='rounded-md'>
-                {dbSeller && <OnlineShopping dbSeller={dbSeller} />}
-                <Select
-                  label={t(
-                    'SCREEN.SELLER_REGISTRATION.FULFILLMENT_METHOD_TYPE.FULFILLMENT_METHOD_TYPE_LABEL',
-                  )}
-                  name="fulfillment_method"
-                  options={getFulfillmentMethodOptions(t)}
-                  value={formData.fulfillment_method}
-                  onChange={handleChange}
-                />
-                <h2 className={SUBHEADER}>
-                  {t(
-                    'SCREEN.SELLER_REGISTRATION.FULFILLMENT_METHOD_TYPE.FULFILLMENT_METHOD_TYPE_LABEL',
-                  )}
-                </h2>
-                <TextArea
-                  label={t(
-                    'SCREEN.SELLER_REGISTRATION.SELLER_TO_BUYER_FULFILLMENT_INSTRUCTIONS_LABEL',
-                  )}
-                  placeholder={t(
-                    'SCREEN.SELLER_REGISTRATION.SELLER_TO_BUYER_FULFILLMENT_INSTRUCTIONS_PLACEHOLDER',
-                  )}
-                  name="fulfillment_description"
-                  type="text"
-                  value={formData.fulfillment_description}
-                  onChange={handleChange}
-                />
-                <div className="mb-4 mt-3 ml-auto w-min">
-                  <Button
-                    label={t('SHARED.SAVE')}
-                    disabled={!isSaveEnabled}
-                    styles={{
-                      color: '#ffc153',
-                      height: '40px',
-                      padding: '10px 15px',
-                    }}
-                    onClick={handleSave}
-                  />
-                </div>
-              </div>
-            </ToggleCollapse>
-          )}
-
-          {/*Order Fulfillment | Online Shopping */}
-          {isOnlineShoppingEnabled && (
-            <ToggleCollapse
-                header={t('SCREEN.SELLER_REGISTRATION.SELLER_ONLINE_SHOPPING_ORDER_FULFILLMENT_LABEL')}
-                open={true}>
-              {dbSeller && <ListOrder user_id={dbSeller.seller_id} user_name={dbSeller.name} seller_type={dbSeller.seller_type}/>}
-            </ToggleCollapse>
           )}
         </div>
 

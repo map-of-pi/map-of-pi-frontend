@@ -69,6 +69,11 @@
         "FAILED_LOAD_MEMBERSHIP_MESSAGE": "Failed to load membership data",
         "FAILED_MEMBERSHIP_PAYMENT_MESSAGE": "Failed membership payment",
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "User must be logged in to make a payment"
+      },
+      "TABS": {
+        "MY_MEMBERSHIP": "My Membership",
+        "PAY_WITH_PI": "Pay with Pi",
+        "REDEEM_VOUCHER": "Redeem Voucher"
       }
     },
     "APP_MANAGEMENT": {
@@ -206,6 +211,11 @@
           "REDUCED_DURATION_BELOW_REMAINING_WEEKS": "Selling duration cannot be reduced below the {remaining_weeks} weeks remaining",
           "DURATION_MINIMUM": "Listing duration must be at least 1 week"
         }
+      },
+      "TABS": {
+        "DETAILS": "My Seller Details",
+        "ITEMS": "My Items",
+        "ORDERS": "My Seller Orders"
       }
     },
     "SELLER_ORDER_FULFILLMENT": {
@@ -263,7 +273,12 @@
         }
       },
       "ORDER_SUCCESSFUL_MESSAGE": "Order placed successfully",
-      "ORDER_FAILED_OR_MAPPI_REQUIRED_MESSAGE": "Order failed to process. Please try again and ensure you have at least 1 mappi."
+      "ORDER_FAILED_OR_MAPPI_REQUIRED_MESSAGE": "Order failed to process. Please try again and ensure you have at least 1 mappi.",
+      "TABS": {
+        "DETAILS": "Seller Details",
+        "ITEMS": "Seller Items",
+        "CONTACT": "Seller Contacts"
+      }
     },
     "REVIEWS": {
       "REVIEWS_HEADER": "Reviews",
@@ -281,6 +296,11 @@
         "TRUST_PROTECT_REVIEW_NOT_DESPAIR": "Trust Protect can only be used on reviews with a [DESPAIR] rating.",
         "TRUST_PROTECT_INSUFFICIENT_MAPPI": "Each use of Trust Protect consumes 1000 mappi. Use the Membership screen to increase your mappi balance.",
         "TRUST_PROTECT_ACTIVATION_FAILED": "Failed to activate Trust Protect."
+      },
+      "TABS": {
+        "GIVE_REVIEW": "Give Review",
+        "RECEIVED_REVIEWS": "Received Reviews",
+        "GIVEN_REVIEWS": "Given Reviews"
       }
     },
     "EDIT_REVIEW": {
