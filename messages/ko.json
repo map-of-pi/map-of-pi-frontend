@@ -72,6 +72,7 @@
       }
     },
     "APP_MANAGEMENT": {
+      "RETRY": "다시 시도",
       "HEADER": "앱 관리",
       "TABS": {
         "STATISTICS": "통계",
@@ -79,6 +80,7 @@
         "ADD_VOUCHERS": "바우처 추가"
       },
       "STATISTICS": {
+        "LOAD_ERROR": "통계를 불러오지 못했습니다. 다시 시도해 주세요.",
         "USAGE_NUMBERS": "사용 현황",
         "CURRENT_MEMBERSHIP_TOTALS": "현재 Membership 총계",
         "REGISTERED_USERS": "등록된 사용자",

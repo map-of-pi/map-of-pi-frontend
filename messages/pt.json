@@ -72,6 +72,7 @@
       }
     },
     "APP_MANAGEMENT": {
+      "RETRY": "Tentar novamente",
       "HEADER": "Gestão da aplicação",
       "TABS": {
         "STATISTICS": "Estatísticas",
@@ -79,6 +80,7 @@
         "ADD_VOUCHERS": "Adicionar vouchers"
       },
       "STATISTICS": {
+        "LOAD_ERROR": "Não foi possível carregar as estatísticas. Tente novamente.",
         "USAGE_NUMBERS": "Números de utilização",
         "CURRENT_MEMBERSHIP_TOTALS": "Totais atuais de Membership",
         "REGISTERED_USERS": "Utilizadores registados",

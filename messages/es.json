@@ -72,6 +72,7 @@
       }
     },
     "APP_MANAGEMENT": {
+      "RETRY": "Reintentar",
       "HEADER": "Gestión de la aplicación",
       "TABS": {
         "STATISTICS": "Estadísticas",
@@ -79,6 +80,7 @@
         "ADD_VOUCHERS": "Añadir cupones"
       },
       "STATISTICS": {
+        "LOAD_ERROR": "No se pudieron cargar las estadísticas. Inténtalo de nuevo.",
         "USAGE_NUMBERS": "Cifras de uso",
         "CURRENT_MEMBERSHIP_TOTALS": "Totales actuales de membresías",
         "REGISTERED_USERS": "Usuarios registrados",
@@ -121,7 +123,8 @@
         "VOUCHER_SAVED": "Cupón guardado",
         "ASSIGN_VOUCHER_ERROR": "No se pudo asignar el cupón",
         "ADD_VOUCHER_ERROR": "Error al añadir el cupón",
-        "LOAD_MEMBERSHIP_ERROR": "No se pudieron cargar los datos de Membership"
+        "LOAD_MEMBERSHIP_ERROR": "No se pudieron cargar los datos de Membership",
+        "SAVE": "Save"
       },
       "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
     },

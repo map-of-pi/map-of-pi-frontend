@@ -72,6 +72,7 @@
       }
     },
     "APP_MANAGEMENT": {
+      "RETRY": "Réessayer",
       "HEADER": "Gestion de l'application",
       "TABS": {
         "STATISTICS": "Statistiques",
@@ -79,6 +80,7 @@
         "ADD_VOUCHERS": "Ajouter des bons"
       },
       "STATISTICS": {
+        "LOAD_ERROR": "Impossible de charger les statistiques. Veuillez réessayer.",
         "USAGE_NUMBERS": "Chiffres d'utilisation",
         "CURRENT_MEMBERSHIP_TOTALS": "Totaux actuels des adhésions",
         "REGISTERED_USERS": "Utilisateurs enregistrés",

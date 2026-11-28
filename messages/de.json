@@ -73,6 +73,7 @@
       }
     },
     "APP_MANAGEMENT": {
+      "RETRY": "Erneut versuchen",
       "HEADER": "App-Verwaltung",
       "TABS": {
         "STATISTICS": "Statistiken",
@@ -80,6 +81,7 @@
         "ADD_VOUCHERS": "Gutscheine hinzufügen"
       },
       "STATISTICS": {
+        "LOAD_ERROR": "Statistiken konnten nicht geladen werden. Bitte versuche es erneut.",
         "USAGE_NUMBERS": "Nutzungszahlen",
         "CURRENT_MEMBERSHIP_TOTALS": "Aktuelle Mitgliedschaftszahlen",
         "REGISTERED_USERS": "Registrierte Benutzer",

@@ -72,6 +72,7 @@
       }
     },
     "APP_MANAGEMENT": {
+      "RETRY": "पुनः प्रयास करें",
       "HEADER": "ऐप प्रबंधन",
       "TABS": {
         "STATISTICS": "आँकड़े",
@@ -79,6 +80,7 @@
         "ADD_VOUCHERS": "वाउचर जोड़ें"
       },
       "STATISTICS": {
+        "LOAD_ERROR": "आँकड़े लोड नहीं किए जा सके। कृपया पुनः प्रयास करें।",
         "USAGE_NUMBERS": "उपयोग के आँकड़े",
         "CURRENT_MEMBERSHIP_TOTALS": "वर्तमान Membership की कुल संख्या",
         "REGISTERED_USERS": "पंजीकृत उपयोगकर्ता",
