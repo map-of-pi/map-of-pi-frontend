@@ -123,6 +123,8 @@
         "VOUCHER_SAVED": "An adana voucher",
         "ASSIGN_VOUCHER_ERROR": "Ba a iya ba da voucher ba",
         "ADD_VOUCHER_ERROR": "An sami kuskure wajen ƙara voucher",
+        "PIONEER_NOT_FOUND": "Pioneer {pioneer} is not a Map of Pi user.",
+        "VERIFY_PIONEER_ERROR": "Unable to verify the Pioneer. Please try again.",
         "LOAD_MEMBERSHIP_ERROR": "An kasa loda bayanan Membership",
         "SAVE": "Save"
       },

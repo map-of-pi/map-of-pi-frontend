@@ -123,6 +123,8 @@
         "VOUCHER_SAVED": "Kupon kaydedildi",
         "ASSIGN_VOUCHER_ERROR": "Kupon atanamadı",
         "ADD_VOUCHER_ERROR": "Kupon eklenirken hata oluştu",
+        "PIONEER_NOT_FOUND": "Pioneer {pioneer} bir Map of Pi kullanıcısı değil.",
+        "VERIFY_PIONEER_ERROR": "Pioneer doğrulanamadı. Lütfen tekrar deneyin.",
         "LOAD_MEMBERSHIP_ERROR": "Membership verileri yüklenemedi",
         "SAVE": "Save"
       },

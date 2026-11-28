@@ -27,7 +27,8 @@ import {
   getAppManagers, 
   addAppManager, 
   deleteAppManager,
-  fetchSummaryStatistics 
+  fetchSummaryStatistics,
+  verifyPioneer
 } from "@/services/appManagerApi";
 import { ConfirmDialogX, Notification } from '@/components/shared/confirm';
 
@@ -415,7 +416,9 @@ const AddVouchersTab = ({
   const [selectedMembership, setSelectedMembership] = useState<MembershipClassType>(MembershipClassType.GREEN);
   const isFormReady = membershipStatus === 'ready';
   const [recipient, setRecipient] = useState('');
-  
+  // Username confirmed by the backend; the voucher is created for exactly this user.
+  const [verifiedRecipient, setVerifiedRecipient] = useState('');
+
   const [voucherCode, setVoucherCode] = useState('GreenForFree');
   const [validityDays, setValidityDays] = useState<string>('20');
   const [showConfirmDialog, setShowConfirmDialog] = useState<boolean>(false);
@@ -425,8 +428,8 @@ const AddVouchersTab = ({
     return newClass === MembershipClassType.SINGLE
   };
 
-  const handleSave = () => {
-    if (!isFormReady) return;
+  const handleSave = async () => {
+    if (!isFormReady || isSaveLoading) return;
 
     const errors: string[] = [];
 
@@ -446,13 +449,32 @@ const AddVouchersTab = ({
       return;
     }
 
+    // Every check must pass before confirming, including that the Pioneer exists.
+    const pioneerUsername = recipient.trim();
+    setIsSaveLoading(true);
+    try {
+      const pioneer = await verifyPioneer(pioneerUsername);
+      if (!pioneer) {
+        setNotificationMessage(t('SCREEN.APP_MANAGEMENT.ADD_VOUCHER.PIONEER_NOT_FOUND', { pioneer: pioneerUsername }));
+        setShowNotification(true);
+        return;
+      }
+      setVerifiedRecipient(pioneer.pi_username);
+    } catch {
+      setNotificationMessage(t('SCREEN.APP_MANAGEMENT.ADD_VOUCHER.VERIFY_PIONEER_ERROR'));
+      setShowNotification(true);
+      return;
+    } finally {
+      setIsSaveLoading(false);
+    }
+
     const validUntil = addDays(new Date(), days);
     const tierLabel = membershipList.find(t => t.value === selectedMembership)?.value ?? selectedMembership;
 
     setDialogueMessage(t('SCREEN.APP_MANAGEMENT.ADD_VOUCHER.CONFIRM_MESSAGE', {
       tier: tierLabel,
       voucherCode,
-      pioneer: recipient.trim(),
+      pioneer: pioneerUsername,
       validUntil: formatDateTime(validUntil),
       days,
       daysLabel: t(`SCREEN.APP_MANAGEMENT.ADD_VOUCHER.${days === 1 ? 'DAY' : 'DAYS'}`),
@@ -465,7 +487,7 @@ const AddVouchersTab = ({
     try {
       const days = Number(validityDays.trim());
       const result = await addVoucher({
-        pi_username: recipient,
+        pi_username: verifiedRecipient,
         voucher_code: voucherCode,
         membership_class: selectedMembership,
         validity_period: days

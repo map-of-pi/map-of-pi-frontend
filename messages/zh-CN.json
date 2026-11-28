@@ -123,6 +123,8 @@
         "VOUCHER_SAVED": "优惠券已保存",
         "ASSIGN_VOUCHER_ERROR": "无法分配优惠券",
         "ADD_VOUCHER_ERROR": "添加优惠券时出错",
+        "PIONEER_NOT_FOUND": "先锋 {pioneer} 不是 Map of Pi 用户。",
+        "VERIFY_PIONEER_ERROR": "无法验证先锋，请重试。",
         "LOAD_MEMBERSHIP_ERROR": "无法加载 Membership 数据",
         "SAVE": "Save"
       },

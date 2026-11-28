@@ -123,6 +123,8 @@
         "VOUCHER_SAVED": "Đã lưu voucher",
         "ASSIGN_VOUCHER_ERROR": "Không thể gán voucher",
         "ADD_VOUCHER_ERROR": "Lỗi khi thêm voucher",
+        "PIONEER_NOT_FOUND": "Pioneer {pioneer} không phải là người dùng Map of Pi.",
+        "VERIFY_PIONEER_ERROR": "Không thể xác minh Pioneer. Vui lòng thử lại.",
         "LOAD_MEMBERSHIP_ERROR": "Không thể tải dữ liệu Membership",
         "SAVE": "Save"
       },

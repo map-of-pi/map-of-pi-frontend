@@ -124,6 +124,8 @@
         "VOUCHER_SAVED": "Gutschein gespeichert",
         "ASSIGN_VOUCHER_ERROR": "Gutschein konnte nicht zugewiesen werden",
         "ADD_VOUCHER_ERROR": "Fehler beim Hinzufügen des Gutscheins",
+        "PIONEER_NOT_FOUND": "Pioneer {pioneer} ist kein Map of Pi-Nutzer.",
+        "VERIFY_PIONEER_ERROR": "Pioneer konnte nicht überprüft werden. Bitte versuche es erneut.",
         "LOAD_MEMBERSHIP_ERROR": "Membership-Daten konnten nicht geladen werden",
         "SAVE": "Save"
       },

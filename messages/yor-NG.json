@@ -123,6 +123,8 @@
         "VOUCHER_SAVED": "A ti fi voucher pamọ́",
         "ASSIGN_VOUCHER_ERROR": "A kò lè fi voucher fún olumulo",
         "ADD_VOUCHER_ERROR": "Àṣìṣe ṣẹlẹ̀ nígbà fífi voucher kún un",
+        "PIONEER_NOT_FOUND": "Pioneer {pioneer} is not a Map of Pi user.",
+        "VERIFY_PIONEER_ERROR": "Unable to verify the Pioneer. Please try again.",
         "LOAD_MEMBERSHIP_ERROR": "A kò lè ṣàkójọpọ̀ data Membership",
         "SAVE": "Save"
       },
