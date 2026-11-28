@@ -72,6 +72,7 @@
       }
     },
     "APP_MANAGEMENT": {
+      "RETRY": "Thử lại",
       "HEADER": "Quản lý ứng dụng",
       "TABS": {
         "STATISTICS": "Thống kê",
@@ -79,6 +80,7 @@
         "ADD_VOUCHERS": "Thêm voucher"
       },
       "STATISTICS": {
+        "LOAD_ERROR": "Không thể tải thống kê. Vui lòng thử lại.",
         "USAGE_NUMBERS": "Số liệu sử dụng",
         "CURRENT_MEMBERSHIP_TOTALS": "Tổng số Membership hiện tại",
         "REGISTERED_USERS": "Người dùng đã đăng ký",

@@ -72,6 +72,7 @@
       }
     },
     "APP_MANAGEMENT": {
+      "RETRY": "Retry",
       "HEADER": "App Management",
       "TABS": {
         "STATISTICS": "Statistics",
@@ -79,6 +80,7 @@
         "ADD_VOUCHERS": "Add vouchers"
       },
       "STATISTICS": {
+        "LOAD_ERROR": "Unable to load statistics. Please try again.",
         "USAGE_NUMBERS": "Usage numbers",
         "CURRENT_MEMBERSHIP_TOTALS": "Current membership totals",
         "REGISTERED_USERS": "Registered users",
@@ -121,7 +123,8 @@
         "VOUCHER_SAVED": "Voucher saved",
         "ASSIGN_VOUCHER_ERROR": "Unable to assign voucher",
         "ADD_VOUCHER_ERROR": "Error adding voucher",
-        "LOAD_MEMBERSHIP_ERROR": "Failed to load Membership data"
+        "LOAD_MEMBERSHIP_ERROR": "Failed to load Membership data",
+        "SAVE": "Save"
       },
       "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
     },

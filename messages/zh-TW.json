@@ -72,6 +72,7 @@
       }
     },
     "APP_MANAGEMENT": {
+      "RETRY": "重試",
       "HEADER": "應用程式管理",
       "TABS": {
         "STATISTICS": "統計",
@@ -79,6 +80,7 @@
         "ADD_VOUCHERS": "新增優惠券"
       },
       "STATISTICS": {
+        "LOAD_ERROR": "無法載入統計資料，請重試。",
         "USAGE_NUMBERS": "使用數據",
         "CURRENT_MEMBERSHIP_TOTALS": "目前 Membership 總數",
         "REGISTERED_USERS": "已註冊使用者",

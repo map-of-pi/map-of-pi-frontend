@@ -72,6 +72,7 @@
       }
     },
     "APP_MANAGEMENT": {
+      "RETRY": "إعادة المحاولة",
       "HEADER": "إدارة التطبيق",
       "TABS": {
         "STATISTICS": "الإحصائيات",
@@ -79,6 +80,7 @@
         "ADD_VOUCHERS": "إضافة قسائم"
       },
       "STATISTICS": {
+        "LOAD_ERROR": "تعذر تحميل الإحصائيات. يرجى المحاولة مرة أخرى.",
         "USAGE_NUMBERS": "أرقام الاستخدام",
         "CURRENT_MEMBERSHIP_TOTALS": "إجمالي العضويات الحالية",
         "REGISTERED_USERS": "المستخدمون المسجلون",

@@ -72,6 +72,7 @@
       }
     },
     "APP_MANAGEMENT": {
+      "RETRY": "Tekrar dene",
       "HEADER": "Uygulama Yönetimi",
       "TABS": {
         "STATISTICS": "İstatistikler",
@@ -79,6 +80,7 @@
         "ADD_VOUCHERS": "Kupon ekle"
       },
       "STATISTICS": {
+        "LOAD_ERROR": "İstatistikler yüklenemedi. Lütfen tekrar deneyin.",
         "USAGE_NUMBERS": "Kullanım sayıları",
         "CURRENT_MEMBERSHIP_TOTALS": "Mevcut Membership toplamları",
         "REGISTERED_USERS": "Kayıtlı kullanıcılar",
