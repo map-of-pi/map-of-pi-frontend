@@ -123,6 +123,8 @@
         "VOUCHER_SAVED": "Voucher hate tomarkirin",
         "ASSIGN_VOUCHER_ERROR": "Voucher nehat veqetandin",
         "ADD_VOUCHER_ERROR": "Di zêdekirina voucherê de çewtî çêbû",
+        "PIONEER_NOT_FOUND": "Pioneer {pioneer} is not a Map of Pi user.",
+        "VERIFY_PIONEER_ERROR": "Unable to verify the Pioneer. Please try again.",
         "LOAD_MEMBERSHIP_ERROR": "Daneyên Membership nehatin barkirin",
         "SAVE": "Save"
       },

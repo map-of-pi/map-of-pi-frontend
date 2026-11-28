@@ -123,6 +123,8 @@
         "VOUCHER_SAVED": "Cupón guardado",
         "ASSIGN_VOUCHER_ERROR": "No se pudo asignar el cupón",
         "ADD_VOUCHER_ERROR": "Error al añadir el cupón",
+        "PIONEER_NOT_FOUND": "El Pioneer {pioneer} no es usuario de Map of Pi.",
+        "VERIFY_PIONEER_ERROR": "No se pudo verificar al Pioneer. Inténtalo de nuevo.",
         "LOAD_MEMBERSHIP_ERROR": "No se pudieron cargar los datos de Membership",
         "SAVE": "Save"
       },

@@ -123,6 +123,8 @@
         "VOUCHER_SAVED": "वाउचर सहेजा गया",
         "ASSIGN_VOUCHER_ERROR": "वाउचर असाइन नहीं किया जा सका",
         "ADD_VOUCHER_ERROR": "वाउचर जोड़ने में त्रुटि",
+        "PIONEER_NOT_FOUND": "पायनियर {pioneer} Map of Pi का उपयोगकर्ता नहीं है।",
+        "VERIFY_PIONEER_ERROR": "पायनियर का सत्यापन नहीं हो सका। कृपया पुनः प्रयास करें।",
         "LOAD_MEMBERSHIP_ERROR": "Membership डेटा लोड नहीं किया जा सका",
         "SAVE": "Save"
       },

@@ -1,3 +1,4 @@
+import axios from "axios";
 import axiosClient from "@/config/client";
 import { getApiError } from "@/utils/getApiError";
 
@@ -28,6 +29,32 @@ export const authenticateAppManager = async () => {
     return response.data;
   } catch (error) {
     throw error;
+  }
+};
+
+export interface VerifiedPioneer {
+  pi_uid: string;
+  pi_username: string;
+  user_name: string;
+}
+
+/**
+ * Check a Pioneer is a Map of Pi user (exact username match, as voucher creation uses).
+ * Resolves to the Pioneer, or null when no such user exists; throws on any other failure.
+ */
+export const verifyPioneer = async (
+  piUsername: string
+): Promise<VerifiedPioneer | null> => {
+  try {
+    const response = await axiosClient.get(
+      `/app-managers/pioneers/${encodeURIComponent(piUsername)}`
+    );
+    return response.data?.data ?? null;
+  } catch (error) {
+    if (axios.isAxiosError(error) && error.response?.status === 404) {
+      return null;
+    }
+    throw new Error(getApiError(error, "Unable to verify pioneer."));
   }
 };
 

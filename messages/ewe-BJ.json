@@ -123,6 +123,8 @@
         "VOUCHER_SAVED": "Woɖo voucher la ɖi",
         "ASSIGN_VOUCHER_ERROR": "Womete ŋu tsɔ voucher la na ame o",
         "ADD_VOUCHER_ERROR": "Vodada va le voucher la tsɔtsɔ kpe ɖe eŋu me",
+        "PIONEER_NOT_FOUND": "Pioneer {pioneer} is not a Map of Pi user.",
+        "VERIFY_PIONEER_ERROR": "Unable to verify the Pioneer. Please try again.",
         "LOAD_MEMBERSHIP_ERROR": "Womete ŋu xɔ Membership data o",
         "SAVE": "Save"
       },

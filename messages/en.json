@@ -123,6 +123,8 @@
         "VOUCHER_SAVED": "Voucher saved",
         "ASSIGN_VOUCHER_ERROR": "Unable to assign voucher",
         "ADD_VOUCHER_ERROR": "Error adding voucher",
+        "PIONEER_NOT_FOUND": "Pioneer {pioneer} is not a Map of Pi user.",
+        "VERIFY_PIONEER_ERROR": "Unable to verify the Pioneer. Please try again.",
         "LOAD_MEMBERSHIP_ERROR": "Failed to load membership data",
         "SAVE": "Save"
       },
