@@ -49,6 +49,11 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "Abɔdeɛ mu",
+      "TABS": {
+        "EXISTING_MEMBERSHIP": "Abɔdeɛ mu a ɛwɔ hɔ",
+        "PAY_WITH_PI": "Tua Pi so",
+        "VOUCHER": "Voucher"
+      },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "Seisei abɔdeɛ mu akyɛdeɛ",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "Seisei abɔdeɛ mu awieeɛ da",
       "CURRENT_MEMBERSHIP_END_DATE_NO_ACTIVE_MEMBERSHIP": "Ɔyɛfoɔ nni hɔ",
@@ -131,6 +136,11 @@
       "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
     },
     "SELLER_REGISTRATION": {
+      "TABS": {
+        "DETAILS": "Me Atɔnfoɔ Nsɛm",
+        "ITEMS": "Me Nneɛma",
+        "ORDERS": "Me Atɔnfoɔ Order"
+      },
       "SELLER_REGISTRATION_HEADER": "Atɔnfoɔ Din Kɔm",
       "SELLER_RESTRICTION_MESSAGE": "Wo Sell Center no wɔ ɔman a Pi Network akyiw no mu, enti w’afidie a ɛda mapa so no bɛkata afi nnipa nyinaa ani so",
       "SELLER_DETAILS_LABEL": "Atɔnfoɔ Nsɛm",
@@ -239,6 +249,11 @@
       "ORDER_DISPATCHED_COLLECTED_LABEL": "Hyɛdeɛ No Asoma/Agye"
     },
     "BUY_FROM_SELLER": {
+      "TABS": {
+        "DETAILS": "Atɔnfoɔ Nsɛm",
+        "ITEMS": "Atɔnfoɔ Nneɛma",
+        "CONTACT": "Atɔnfoɔ Nkitahodie"
+      },
       "BUY_FROM_SELLER_HEADER": "Tɔ Firi Ɔtɔnni Hɔ",
       "SELLER_DETAILS_LABEL": "Ɔtɔnni Nsɛm",
       "SELLER_ADDRESS_POSITION_LABEL": "Ɔtɔnni Fie Anaa Ne Beaeɛ",
@@ -269,6 +284,11 @@
       "ORDER_FAILED_OR_MAPPI_REQUIRED_MESSAGE": "Antumi annye adwuma no. Mesrɛ, san hwɛ bio na hu sɛ wowɔ mappi baako anaa sen bi."
     },
     "REVIEWS": {
+      "TABS": {
+        "GIVE_REVIEW": "Ma Nsɛnkɔm",
+        "RECEIVED_REVIEWS": "Nsɛnkɔm a Wɔnyaeɛ",
+        "GIVEN_REVIEWS": "Nsɛnkɔm a Wɔde Mae"
+      },
       "REVIEWS_HEADER": "Nsɛnkɔm",
       "GIVE_REVIEW_SECTION_HEADER": "Ma pioneer yi nsɛnkɔm",
       "REVIEWS_GIVEN_SECTION_HEADER": "Nsɛnkɔm a pioneer yi de ama afoforɔ",
@@ -458,6 +478,11 @@
     },
     "MAP_CENTER": {
       "SEARCH_BAR_PLACEHOLDER": "Hwehwɛ bea, kurom, anaa adress",
+      "PAGE_TITLE": "Map Mfinimfini",
+      "TABS": {
+        "SEARCH_CENTER": "Search Mfinimfini",
+        "SELL_CENTER": "Tɔn Mfinimfini"
+      },
       "VALIDATION": {
         "MAP_CENTER_SUCCESS_MESSAGE": "Wo center no atɔ so yie",
         "SELL_CENTER_SANCTIONED_MESSAGE": "Beae a wopawɛ no te sɛ ɛwɔ ɛkuo a wɔakyiw no mu. Sɛ ɛyɛ nokware a, w’aguadum nsɛntitiriw no betumi ayɛ sɛ wɔbɛyi no afi map no so."

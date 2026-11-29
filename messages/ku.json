@@ -49,6 +49,11 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "Endamî",
+      "TABS": {
+        "EXISTING_MEMBERSHIP": "Endamtiya Heyî",
+        "PAY_WITH_PI": "Bi bidin Pi",
+        "VOUCHER": "Voucher"
+      },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "Dersa endametiya niha",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "Dîroka dawî ya endametiya niha",
       "CURRENT_MEMBERSHIP_END_DATE_NO_ACTIVE_MEMBERSHIP": "Endamtiya çalak tune",
@@ -131,6 +136,11 @@
       "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
     },
     "SELLER_REGISTRATION": {
+      "TABS": {
+        "DETAILS": "Agahiyên min ên Firoşkar",
+        "ITEMS": "Tiştên min",
+        "ORDERS": "Fermanên min ên Firoşkar"
+      },
       "SELLER_REGISTRATION_HEADER": "Rêveberiya Firoşkar",
       "SELLER_RESTRICTION_MESSAGE": "Navenda Firotina we li herêmek e ku ji hêla Tora Pi ve hatî pejirandin, ji ber vê yekê nîşana nexşeya we dê ji hemî bikarhêneran re veşartî be.",
       "SELLER_DETAILS_LABEL": "Agahiyên Firoşkar",
@@ -239,6 +249,11 @@
       "ORDER_DISPATCHED_COLLECTED_LABEL": "Siparîş Hat Şandin/Hat Wergirtin"
     },
     "BUY_FROM_SELLER": {
+      "TABS": {
+        "DETAILS": "Agahiyên Firoşkar",
+        "ITEMS": "Tiştên Firoşkar",
+        "CONTACT": "Têkiliyên Firoşkar"
+      },
       "BUY_FROM_SELLER_HEADER": "Ji Firoşkar bikirin",
       "SELLER_DETAILS_LABEL": "hûrguliyên firoşkar",
       "SELLER_ADDRESS_POSITION_LABEL": "navnîşana firoşkar an jî helwesta",
@@ -269,6 +284,11 @@
       "ORDER_FAILED_OR_MAPPI_REQUIRED_MESSAGE": "Daxwaz nehat kirin. Ji kerema xwe dîsa biceribînin û piştrast bikin ku we herî kêm heye 1 mappi."
     },
     "REVIEWS": {
+      "TABS": {
+        "GIVE_REVIEW": "Nirxandin bide",
+        "RECEIVED_REVIEWS": "Nirxandinên Wergirtî",
+        "GIVEN_REVIEWS": "Nirxandinên Dayî"
+      },
       "REVIEWS_HEADER": "axaftin",
       "GIVE_REVIEW_SECTION_HEADER": "Nirxandinek bide vî pêşengî",
       "REVIEWS_GIVEN_SECTION_HEADER": "Nirxandinên ku ji hêla vî pêşeng ve hatine dayîn",
@@ -458,6 +478,11 @@
     },
     "MAP_CENTER": {
       "SEARCH_BAR_PLACEHOLDER": "Li cih, bajar, an navnîşanê bigere",
+      "PAGE_TITLE": "Navendên Nexşeyê",
+      "TABS": {
+        "SEARCH_CENTER": "Navenda Lêgerînê",
+        "SELL_CENTER": "Navenda Firotanê"
+      },
       "VALIDATION": {
         "MAP_CENTER_SUCCESS_MESSAGE": "Navenda te bi serkeftî hat tomarkirin",
         "SELL_CENTER_SANCTIONED_MESSAGE": "Cihê ku we hilbijartiye xuya dike ku di herêmeke destûrdayî de ye. Ger were piştrastkirin, nîşana firotanê ya we dibe ku ji nexşeyê were rakirin."

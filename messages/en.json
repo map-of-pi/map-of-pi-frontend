@@ -71,9 +71,9 @@
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "User must be logged in to make a payment"
       },
       "TABS": {
-        "MY_MEMBERSHIP": "My Membership",
+        "EXISTING_MEMBERSHIP": "Existing Membership",
         "PAY_WITH_PI": "Pay with Pi",
-        "REDEEM_VOUCHER": "Redeem Voucher"
+        "VOUCHER": "Voucher"
       }
     },
     "APP_MANAGEMENT": {
@@ -478,6 +478,11 @@
     },
     "MAP_CENTER": {
       "SEARCH_BAR_PLACEHOLDER": "Search a location, city, or address",
+      "PAGE_TITLE": "Map Centers",
+      "TABS": {
+        "SEARCH_CENTER": "Search Center",
+        "SELL_CENTER": "Sell Center"
+      },
       "VALIDATION": {
         "MAP_CENTER_SUCCESS_MESSAGE": "Your center has been saved successfully",
         "SELL_CENTER_SANCTIONED_MESSAGE": "Your selected location appears to be in a sanctioned region. If confirmed, your sell marker may be removed from the map."

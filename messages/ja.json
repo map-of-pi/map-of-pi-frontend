@@ -49,6 +49,11 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "メンバーシップ",
+      "TABS": {
+        "EXISTING_MEMBERSHIP": "現在のメンバーシップ",
+        "PAY_WITH_PI": "Piで支払う",
+        "VOUCHER": "バウチャー"
+      },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "現在のメンバーシップクラス",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "現在のメンバーシップ終了日",
       "CURRENT_MEMBERSHIP_END_DATE_NO_ACTIVE_MEMBERSHIP": "有効なメンバーシップはありません",
@@ -131,6 +136,11 @@
       "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
     },
     "SELLER_REGISTRATION": {
+      "TABS": {
+        "DETAILS": "自分の販売者情報",
+        "ITEMS": "自分の商品",
+        "ORDERS": "自分の販売注文"
+      },
       "SELLER_REGISTRATION_HEADER": "販売者管理",
       "SELLER_RESTRICTION_MESSAGE": "あなたの販売センターはPi Networkによって制裁された地域にあるため、あなたの地図のマーカーはすべてのユーザーから非表示になります",
       "SELLER_DETAILS_LABEL": "販売者の詳細",
@@ -239,6 +249,11 @@
       "ORDER_DISPATCHED_COLLECTED_LABEL": "注文発送／受取済み"
     },
     "BUY_FROM_SELLER": {
+      "TABS": {
+        "DETAILS": "販売者の詳細",
+        "ITEMS": "販売者の商品",
+        "CONTACT": "販売者の連絡先"
+      },
       "BUY_FROM_SELLER_HEADER": "販売者から購入",
       "SELLER_DETAILS_LABEL": "販売者の詳細",
       "SELLER_ADDRESS_POSITION_LABEL": "販売者の住所または位置",
@@ -269,6 +284,11 @@
       "ORDER_FAILED_OR_MAPPI_REQUIRED_MESSAGE": "注文を処理できませんでした。もう一度お試しいただき、少なくとも1 mappiをお持ちであることを確認してください。"
     },
     "REVIEWS": {
+      "TABS": {
+        "GIVE_REVIEW": "レビューする",
+        "RECEIVED_REVIEWS": "受け取ったレビュー",
+        "GIVEN_REVIEWS": "書いたレビュー"
+      },
       "REVIEWS_HEADER": "レビュー",
       "GIVE_REVIEW_SECTION_HEADER": "このパイオニアにレビューを提供",
       "REVIEWS_GIVEN_SECTION_HEADER": "このパイオニアが行ったレビュー",
@@ -458,6 +478,11 @@
     },
     "MAP_CENTER": {
       "SEARCH_BAR_PLACEHOLDER": "場所、都市、住所を検索",
+      "PAGE_TITLE": "マップセンター",
+      "TABS": {
+        "SEARCH_CENTER": "検索センター",
+        "SELL_CENTER": "販売センター"
+      },
       "VALIDATION": {
         "MAP_CENTER_SUCCESS_MESSAGE": "センターが正常に保存されました",
         "SELL_CENTER_SANCTIONED_MESSAGE": "選択した場所は制裁対象地域にあるようです。確認されると、売り手マーカーが地図から削除される場合があります。"

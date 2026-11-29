@@ -5,7 +5,7 @@ import { useContext, useEffect, useMemo, useState } from "react";
 import { Button } from "@/components/shared/Forms/Buttons/Buttons";
 import { Input, Select } from "@/components/shared/Forms/Inputs/Inputs";
 import MembershipIcon from '@/components/shared/membership/MembershipIcon';
-import TabShuttle, { TabItem } from "@/components/shared/tabShuttle/TabShuttle";
+import TabShuttle, { TabItem, useLiveTab } from "@/components/shared/tabShuttle/TabShuttle";
 import { payWithPi } from "@/config/payment";
 import { dummyList } from "@/constants/mock";
 import {
@@ -22,9 +22,11 @@ import { AppContext } from "../../../../../context/AppContextProvider";
 import logger from "../../../../../logger.config.mjs";
 
 // ─── Types & constants ────────────────────────────────────────────────────────
-type TabId = 'myMembership' | 'payWithPi' | 'redeemVoucher';
+const TAB_IDS = ['existingMembership', 'payWithPi', 'voucher'] as const;
+type TabId = typeof TAB_IDS[number];
+// Live Tab: entering Membership (e.g. from the sidebar menu link) shows "Existing Membership"
+const LIVE_TAB: TabId = 'existingMembership';
 
-const HEADER = 'font-bold text-lg md:text-2xl';
 const SUBHEADER = 'font-bold mb-2';
 const ICON_STYLE = {
   display: "inline-block",
@@ -67,27 +69,13 @@ const MembershipRow = ({
   );
 };
 
-// ─── Tab 1: Membership status ────────────────────────────────────────────────
-const MyMembershipTab = () => {
-  const { currentUser, userMembership } = useContext(AppContext);
+// ─── Tab 1: Existing membership status ───────────────────────────────────────
+const ExistingMembershipTab = () => {
+  const { userMembership } = useContext(AppContext);
   const t = useTranslations();
 
   return (
     <div className="w-full h-full">
-      <div className="w-full flex flex-col items-center mb-5">
-        <h3 className="text-gray-400 text-sm flex items-center">
-          {currentUser ? currentUser.user_name : ''}
-          {userMembership && (
-            <MembershipIcon
-              category={userMembership.membership_class}
-              className="ml-1"
-              styleComponent={ICON_STYLE}
-            />
-          )}
-        </h3>
-        <h1 className={HEADER}>{t('SCREEN.MEMBERSHIP.MEMBERSHIP_HEADER')}</h1>
-      </div>
-
       <div className="mb-5">
         <h2 className={SUBHEADER}>{t('SCREEN.MEMBERSHIP.CURRENT_MEMBERSHIP_CLASS_LABEL') + ': '}</h2>
         <p className="text-gray-600 text-sm mt-1">{userMembership?.membership_class}</p>
@@ -297,13 +285,13 @@ const RedeemVoucherTab = ({ membershipList }: RedeemVoucherTabProps) => {
 export default function MembershipPage() {
   const { currentUser, showAlert, userMembership, setUserMembership } = useContext(AppContext);
   const [membershipList, setMembershipList] = useState<MembershipOption[]>(dummyList);
-  const [selectedTab, setSelectedTab] = useState<TabId>('myMembership');
+  const [selectedTab, setSelectedTab] = useLiveTab<TabId>(TAB_IDS, LIVE_TAB);
   const t = useTranslations();
 
   const tabs: TabItem[] = [
-    { id: 'myMembership', label: t('SCREEN.MEMBERSHIP.TABS.MY_MEMBERSHIP') },
-    { id: 'payWithPi',        label: t('SCREEN.MEMBERSHIP.TABS.PAY_WITH_PI') },
-    { id: 'redeemVoucher',    label: t('SCREEN.MEMBERSHIP.TABS.REDEEM_VOUCHER') },
+    { id: 'existingMembership', label: t('SCREEN.MEMBERSHIP.TABS.EXISTING_MEMBERSHIP') },
+    { id: 'payWithPi',          label: t('SCREEN.MEMBERSHIP.TABS.PAY_WITH_PI') },
+    { id: 'voucher',            label: t('SCREEN.MEMBERSHIP.TABS.VOUCHER') },
   ];
 
   const loadMembership = async () => {
@@ -338,13 +326,25 @@ export default function MembershipPage() {
 
   return (
     <div className="w-full h-screen md:w-[500px] md:mx-auto p-4">
+      <h3 className="text-gray-400 text-sm flex items-center justify-center">
+        {currentUser ? currentUser.user_name : ''}
+        {userMembership && (
+          <MembershipIcon
+            category={userMembership.membership_class}
+            className="ml-1"
+            styleComponent={ICON_STYLE}
+          />
+        )}
+      </h3>
+
       <TabShuttle
+        pageTitle={t('SCREEN.MEMBERSHIP.MEMBERSHIP_HEADER')}
         tabs={tabs}
         selectedTabId={selectedTab}
         onTabChange={(id) => setSelectedTab(id as TabId)}
       />
 
-      {selectedTab === 'myMembership' && <MyMembershipTab />}
+      {selectedTab === 'existingMembership' && <ExistingMembershipTab />}
 
       {selectedTab === 'payWithPi' && (
         <PayWithPiTab
@@ -353,7 +353,7 @@ export default function MembershipPage() {
         />
       )}
 
-      {selectedTab === 'redeemVoucher' && (
+      {selectedTab === 'voucher' && (
         <RedeemVoucherTab membershipList={membershipList} />
       )}
     </div>

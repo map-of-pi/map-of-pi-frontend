@@ -49,6 +49,11 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "Adesão",
+      "TABS": {
+        "EXISTING_MEMBERSHIP": "Adesão atual",
+        "PAY_WITH_PI": "Pagar com Pi",
+        "VOUCHER": "Voucher"
+      },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "Classe de adesão atual",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "Data de fim da adesão atual",
       "CURRENT_MEMBERSHIP_END_DATE_NO_ACTIVE_MEMBERSHIP": "Sem adesão ativa",
@@ -131,6 +136,11 @@
       "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
     },
     "SELLER_REGISTRATION": {
+      "TABS": {
+        "DETAILS": "Meus detalhes de vendedor",
+        "ITEMS": "Meus itens",
+        "ORDERS": "Meus pedidos de vendedor"
+      },
       "SELLER_REGISTRATION_HEADER": "Administração do Vendedor",
       "SELLER_RESTRICTION_MESSAGE": "O seu Centro de Venda está numa região sancionada pela Rede Pi, por isso o seu marcador no mapa ficará oculto para todos os utilizadores",
       "SELLER_DETAILS_LABEL": "Detalhes do Vendedor",
@@ -239,6 +249,11 @@
       "ORDER_DISPATCHED_COLLECTED_LABEL": "Encomenda Enviada/Recolhida"
     },
     "BUY_FROM_SELLER": {
+      "TABS": {
+        "DETAILS": "Detalhes do vendedor",
+        "ITEMS": "Itens do vendedor",
+        "CONTACT": "Contatos do vendedor"
+      },
       "BUY_FROM_SELLER_HEADER": "Comprar ao Vendedor",
       "SELLER_DETAILS_LABEL": "Detalhes do Vendedor",
       "SELLER_ADDRESS_POSITION_LABEL": "Endereço ou Posição do Vendedor",
@@ -269,6 +284,11 @@
       "ORDER_FAILED_OR_MAPPI_REQUIRED_MESSAGE": "Falha ao processar encomenda. Por favor tente novamente e certifique-se de que tem pelo menos 1 mappi."
     },
     "REVIEWS": {
+      "TABS": {
+        "GIVE_REVIEW": "Dar avaliação",
+        "RECEIVED_REVIEWS": "Avaliações recebidas",
+        "GIVEN_REVIEWS": "Avaliações dadas"
+      },
       "REVIEWS_HEADER": "Avaliações",
       "GIVE_REVIEW_SECTION_HEADER": "Dar avaliação a este pioneiro",
       "REVIEWS_GIVEN_SECTION_HEADER": "Avaliações dadas por este pioneiro",
@@ -458,6 +478,11 @@
     },
     "MAP_CENTER": {
       "SEARCH_BAR_PLACEHOLDER": "Pesquisar uma localização, cidade ou endereço",
+      "PAGE_TITLE": "Centros do mapa",
+      "TABS": {
+        "SEARCH_CENTER": "Centro de pesquisa",
+        "SELL_CENTER": "Centro de venda"
+      },
       "VALIDATION": {
         "MAP_CENTER_SUCCESS_MESSAGE": "O seu centro foi guardado com sucesso",
         "SELL_CENTER_SANCTIONED_MESSAGE": "A localização selecionada parece estar numa região sancionada. Se confirmada, o seu marcador de venda pode ser removido do mapa."

@@ -18,7 +18,7 @@ import { ReviewCard } from '@/components/shared/Review/ReviewCard';
 import {
   TrustProtectInsufficientMappiDialog,
 } from '@/components/shared/Review/TrustProtect';
-import TabShuttle, { TabItem } from '@/components/shared/tabShuttle/TabShuttle';
+import TabShuttle, { TabItem, useLiveTab } from '@/components/shared/tabShuttle/TabShuttle';
 import Skeleton from '@/components/skeleton/skeleton';
 import { isTrustProtectErrorCode } from '@/constants/errors';
 import { IReviewOutput, ReviewInt } from '@/constants/types';
@@ -34,7 +34,10 @@ import { AppContext } from '../../../../../../context/AppContextProvider';
 const BOTTOM_OFFSET = 0;
 
 // ─── Types ────────────────────────────────────────────────────────────────────
-type TabId = 'giveReview' | 'received' | 'given';
+const TAB_IDS = ['giveReview', 'received', 'given'] as const;
+type TabId = typeof TAB_IDS[number];
+// Live Tab: this screen opens on its leftmost tab
+const LIVE_TAB: TabId = 'giveReview';
 type ReviewDirection = 'given' | 'received';
 
 interface SellerReviewsProps {
@@ -142,9 +145,9 @@ function SellerReviews({ params, searchParams }: SellerReviewsProps) {
   const t = useTranslations();
   const { currentUser, showAlert, refreshUserMembership } = useContext(AppContext);
 
-  const [selectedTab, setSelectedTab] = useState<TabId>('giveReview');
+  const [selectedTab, setSelectedTab] = useLiveTab<TabId>(TAB_IDS, LIVE_TAB);
   const [visitedTabs, setVisitedTabs] = useState<Set<TabId>>(
-    () => new Set<TabId>(['giveReview']),
+    () => new Set<TabId>([LIVE_TAB]),
   );
 
   const [searchInput, setSearchInput] = useState('');

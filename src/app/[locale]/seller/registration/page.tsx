@@ -17,7 +17,7 @@ import ConfirmDialog from '@/components/shared/confirm';
 import MembershipIcon from '@/components/shared/membership/MembershipIcon';
 import OnlineShopping from '@/components/shared/Seller/ShopItem';
 import { ListOrder } from '@/components/shared/Seller/OrderList';
-import TabShuttle, { TabItem } from '@/components/shared/tabShuttle/TabShuttle';
+import TabShuttle, { TabItem, useLiveTab } from '@/components/shared/tabShuttle/TabShuttle';
 import Skeleton from '@/components/skeleton/skeleton';
 import { itemData } from '@/constants/demoAPI';
 import { IUserSettings, ISeller, FulfillmentType } from '@/constants/types';
@@ -38,7 +38,10 @@ import {
 import { AppContext } from '../../../../../context/AppContextProvider';
 import logger from '../../../../../logger.config.mjs';
 
-type TabId = 'details' | 'profile' | 'reviews' | 'contact' | 'items' | 'orders';
+const TAB_IDS = ['details', 'profile', 'reviews', 'contact', 'items', 'orders'] as const;
+type TabId = typeof TAB_IDS[number];
+// Live Tab: this screen opens on its leftmost tab
+const LIVE_TAB: TabId = 'details';
 
 // Tabs whose fields are part of the seller form and need the Save button
 const FORM_TABS: TabId[] = ['details', 'profile', 'contact', 'items'];
@@ -97,7 +100,7 @@ const SellerRegistrationForm = () => {
   const [showConfirmDialog, setShowConfirmDialog] = useState(false);
   const [isOnlineShoppingEnabled, setOnlineShoppingEnabled] = useState(false);
   const [linkUrl, setLinkUrl] = useState('');
-  const [selectedTab, setSelectedTab] = useState<TabId>('details');
+  const [selectedTab, setSelectedTab] = useLiveTab<TabId>(TAB_IDS, LIVE_TAB);
 
   // Fit the page to the space actually left under the app shell so the
   // document itself never scrolls; only the tab body scrolls.

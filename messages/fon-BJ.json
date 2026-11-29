@@ -49,6 +49,11 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "Lidantɔ",
+      "TABS": {
+        "EXISTING_MEMBERSHIP": "Lidantɔ e ɖo te é",
+        "PAY_WITH_PI": "Sɔn Pi",
+        "VOUCHER": "Voucher"
+      },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "Xɔsu lidantɔ to yì",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "Xɔsu lidantɔ to yì ɖeɖe",
       "CURRENT_MEMBERSHIP_END_DATE_NO_ACTIVE_MEMBERSHIP": "Asi kpɔxɔ nɔ we ɖe",
@@ -131,6 +136,11 @@
       "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
     },
     "SELLER_REGISTRATION": {
+      "TABS": {
+        "DETAILS": "Nǔsátɔ́ sín gbigbajemin ce",
+        "ITEMS": "Nǔ ce lɛ",
+        "ORDERS": "Nǔsátɔ́ sín cómandi ce lɛ"
+      },
       "SELLER_REGISTRATION_HEADER": "Dohwɛ ƒɛnu",
       "SELLER_RESTRICTION_MESSAGE": "Wɛ́n nɔn nu wɛ̀ gbà lɛ yì Pi Network tɔ́n sèsin wɛ̀, ɖe ɖò ɖò wɛ́n ɖò sù mapa xó xò wɛ̀ nɔn ɖokàn mì",
       "SELLER_DETAILS_LABEL": "Nǔsátɔ́ sín gbigbajemin",
@@ -239,6 +249,11 @@
       "ORDER_DISPATCHED_COLLECTED_LABEL": "Wɛgbɛ dɔ / tɔn hɔn"
     },
     "BUY_FROM_SELLER": {
+      "TABS": {
+        "DETAILS": "Nǔsátɔ́ sín gbigbajemin",
+        "ITEMS": "Nǔsátɔ́ sín nǔ lɛ",
+        "CONTACT": "Nǔsátɔ́ sín kɔntaki lɛ"
+      },
       "BUY_FROM_SELLER_HEADER": "Xo do sato gon",
       "SELLER_DETAILS_LABEL": "Nǔsatɔ́ sín xo",
       "SELLER_ADDRESS_POSITION_LABEL": "Adlɛsi alo noten he min mi no sa onu te",
@@ -269,6 +284,11 @@
       "ORDER_FAILED_OR_MAPPI_REQUIRED_MESSAGE": "Àyẹ̀wò náà kɔ́ sílẹ̀. Jọ̀wọ́, tún gbìmọ̀ ṣe lẹ́ẹ̀kansi kí o sì ríi dájú pé o ní o kere tán 1 mappi."
     },
     "REVIEWS": {
+      "TABS": {
+        "GIVE_REVIEW": "Na kpondewu",
+        "RECEIVED_REVIEWS": "Kpondewu e è yí lɛ",
+        "GIVEN_REVIEWS": "Kpondewu e è na lɛ"
+      },
       "REVIEWS_HEADER": "Kpondewu",
       "GIVE_REVIEW_SECTION_HEADER": "Na xoxin nu nukonto he lo",
       "REVIEWS_GIVEN_SECTION_HEADER": "Xóɖɔɖókpɔ́ e nukɔntɔ́ élɔ́ ná é",
@@ -458,6 +478,11 @@
     },
     "MAP_CENTER": {
       "SEARCH_BAR_PLACEHOLDER": "Ba oxo ton ɖe, abǐ adlɛsi ɖe",
+      "PAGE_TITLE": "Kàtì sín tito lɛ",
+      "TABS": {
+        "SEARCH_CENTER": "Tɛn e mɛ è nɔ ba nǔ ɖè é",
+        "SELL_CENTER": "Nǔsatɔ́ sín tito"
+      },
       "VALIDATION": {
         "MAP_CENTER_SUCCESS_MESSAGE": "Ŋkɔ́ nì wɛ́ ɖò dàn ná tɔ́n nɔ kplɔ́ mɛ",
         "SELL_CENTER_SANCTIONED_MESSAGE": "Aɖe nu kple aɖe bɔxɔ gbe na to ɖa aɖo. So yè kpli, egbè nu hãɖe ɖa wà map."

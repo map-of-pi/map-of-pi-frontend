@@ -49,6 +49,11 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "Ƙungiya",
+      "TABS": {
+        "EXISTING_MEMBERSHIP": "Ƙungiya ta Yanzu",
+        "PAY_WITH_PI": "Biya da Pi",
+        "VOUCHER": "Voucher"
+      },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "Ajin ƙungiya na yanzu",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "Ranar ƙarewar ƙungiya ta yanzu",
       "CURRENT_MEMBERSHIP_END_DATE_NO_ACTIVE_MEMBERSHIP": "Babu rajistar da take aiki",
@@ -131,6 +136,11 @@
       "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
     },
     "SELLER_REGISTRATION": {
+      "TABS": {
+        "DETAILS": "Bayanin mai sayarwa na",
+        "ITEMS": "Kayayyakina",
+        "ORDERS": "Odar mai sayarwa na"
+      },
       "SELLER_REGISTRATION_HEADER": "Gudanar da Mai Sayarwa",
       "SELLER_RESTRICTION_MESSAGE": "Cibiyar kasuwancinka tana cikin yanki da Pi Network ta takaita, don haka alamarka a taswira za a ɓoye daga duk masu amfani",
       "SELLER_DETAILS_LABEL": "Bayanin mai sayarwa",
@@ -239,6 +249,11 @@
       "ORDER_DISPATCHED_COLLECTED_LABEL": "An tura/karɓi oda"
     },
     "BUY_FROM_SELLER": {
+      "TABS": {
+        "DETAILS": "Bayanin mai sayarwa",
+        "ITEMS": "Kayayyakin mai sayarwa",
+        "CONTACT": "Lambobin mai sayarwa"
+      },
       "BUY_FROM_SELLER_HEADER": "Saya daga Mai Sayarwa",
       "SELLER_DETAILS_LABEL": "Bayanin Mai Sayarwa",
       "SELLER_ADDRESS_POSITION_LABEL": "Adireshin Ko Matsayin Mai Sayarwa",
@@ -269,6 +284,11 @@
       "ORDER_FAILED_OR_MAPPI_REQUIRED_MESSAGE": "Bai yiwu a sarrafa odar ba. Da fatan za a sake gwadawa kuma ku tabbatar kuna da aƙalla 1 mappi."
     },
     "REVIEWS": {
+      "TABS": {
+        "GIVE_REVIEW": "Ba da bita",
+        "RECEIVED_REVIEWS": "Bitocin da aka karɓa",
+        "GIVEN_REVIEWS": "Bitocin da aka bayar"
+      },
       "REVIEWS_HEADER": "Bita",
       "GIVE_REVIEW_SECTION_HEADER": "Ba wa wannan jagora sharhi",
       "REVIEWS_GIVEN_SECTION_HEADER": "Sharhi da aka ba wannan jagora",
@@ -458,6 +478,11 @@
     },
     "MAP_CENTER": {
       "SEARCH_BAR_PLACEHOLDER": "Nema wuri, birni, ko adireshi",
+      "PAGE_TITLE": "Cibiyoyin Taswira",
+      "TABS": {
+        "SEARCH_CENTER": "Cibiyar Bincike",
+        "SELL_CENTER": "Cibiyar Sayarwa"
+      },
       "VALIDATION": {
         "MAP_CENTER_SUCCESS_MESSAGE": "An adana cibiyar ku cikin nasara",
         "SELL_CENTER_SANCTIONED_MESSAGE": "Yankin da ka zaɓa yana bayyana a cikin yanki da aka haramta. Idan an tabbatar, alamar sayarwarka na iya ɓacewa daga taswira."

@@ -49,6 +49,11 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "Nudɔwɔlaƒe",
+      "TABS": {
+        "EXISTING_MEMBERSHIP": "Nudɔwɔlaƒe si li",
+        "PAY_WITH_PI": "Tɔ Pi",
+        "VOUCHER": "Voucher"
+      },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "Ƒe nudɔwɔlaƒe klasi si le egbe",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "Ƒe nudɔwɔlaƒe gbeɖeɖe ƒe ɣeyiɣi",
       "CURRENT_MEMBERSHIP_END_DATE_NO_ACTIVE_MEMBERSHIP": "Míele nyaɖe me le ɖoɖo la ta",
@@ -131,6 +136,11 @@
       "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
     },
     "SELLER_REGISTRATION": {
+      "TABS": {
+        "DETAILS": "Nye Nudzrala ƒe Nyatakakawo",
+        "ITEMS": "Nye Nuwo",
+        "ORDERS": "Nye Nudzrala ƒe Ɖoɖowo"
+      },
       "SELLER_REGISTRATION_HEADER": "ƒeƒeɖoɖoɖoɖo ƒe Nyɔnu",
       "SELLER_RESTRICTION_MESSAGE": "Wo ƒe Sell Center le region si Pi Network le be nye be menya ɖe, eye wò map marker la katã be ɖo ɖe amedzrowo nu",
       "SELLER_DETAILS_LABEL": "Nudzrala ƒe Nyatakakawo",
@@ -239,6 +249,11 @@
       "ORDER_DISPATCHED_COLLECTED_LABEL": "Nusɔɔsi dzi tɔ̃wo / gbeɖeɖewo"
     },
     "BUY_FROM_SELLER": {
+      "TABS": {
+        "DETAILS": "Nudzrala ƒe Nyatakakawo",
+        "ITEMS": "Nudzrala ƒe Nuwo",
+        "CONTACT": "Nudzrala ƒe Kadodowo"
+      },
       "BUY_FROM_SELLER_HEADER": "Ƒle nu tso Nudzrala gbɔ",
       "SELLER_DETAILS_LABEL": "Nudzrala ƒe Nyatakakawo",
       "SELLER_ADDRESS_POSITION_LABEL": "Nudzrala ƒe Adrɛs alo Ðoƒe",
@@ -269,6 +284,11 @@
       "ORDER_FAILED_OR_MAPPI_REQUIRED_MESSAGE": "Adzɔgbe la nɔ nyuie. Mesrɛ, san ɖo edzi kple hu be wòwɔ mappi ɖeka kple nyuie."
     },
     "REVIEWS": {
+      "TABS": {
+        "GIVE_REVIEW": "Na Totoɖeme",
+        "RECEIVED_REVIEWS": "Totoɖeme Siwo Woxɔ",
+        "GIVEN_REVIEWS": "Totoɖeme Siwo Wona"
+      },
       "REVIEWS_HEADER": "Totoɖemewo",
       "GIVE_REVIEW_SECTION_HEADER": "Na numetoto na mɔɖela sia",
       "REVIEWS_GIVEN_SECTION_HEADER": "Ŋkuléleɖenuŋu siwo mɔɖela sia na Pionnier",
@@ -458,6 +478,11 @@
     },
     "MAP_CENTER": {
       "SEARCH_BAR_PLACEHOLDER": "Nemo wuri, gari ko adireshi",
+      "PAGE_TITLE": "Anyigbatata ƒe Titinawo",
+      "TABS": {
+        "SEARCH_CENTER": "Didi ƒe Titina",
+        "SELL_CENTER": "Dzadzra ƒe Titina"
+      },
       "VALIDATION": {
         "MAP_CENTER_SUCCESS_MESSAGE": "Woƒe xɔ sia le afisi mɔ na mi",
         "SELL_CENTER_SANCTIONED_MESSAGE": "Wɔwɔ nuŋlɔdɔwɔwɔ ƒe agbleme la, eye wòkɔ nyuie, wo be wo toɖe ƒe akɔdɔ gblɔ ƒe map."

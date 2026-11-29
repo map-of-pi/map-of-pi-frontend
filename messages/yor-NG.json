@@ -49,6 +49,11 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "Ìṣọkan",
+      "TABS": {
+        "EXISTING_MEMBERSHIP": "Ìṣọkan tó wà",
+        "PAY_WITH_PI": "Sanwo pẹlu Pi",
+        "VOUCHER": "Voucher"
+      },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "Ìpele ìṣọkan lọ́wọ́lọ́wọ́",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "Ọjọ́ ìparí ìṣọkan lọ́wọ́lọ́wọ́",
       "CURRENT_MEMBERSHIP_END_DATE_NO_ACTIVE_MEMBERSHIP": "Ko si ìdárúpọ̀ tó ń ṣiṣẹ́",
@@ -131,6 +136,11 @@
       "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
     },
     "SELLER_REGISTRATION": {
+      "TABS": {
+        "DETAILS": "Àwọn alaye Olùtajà mi",
+        "ITEMS": "Àwọn ọjà mi",
+        "ORDERS": "Àwọn àṣẹ Olùtajà mi"
+      },
       "SELLER_REGISTRATION_HEADER": "Isakoso Onisowo",
       "SELLER_RESTRICTION_MESSAGE": "Ile-iṣẹ tita rẹ wà ní agbègbè tí Pi Network ti ṣe àtìlẹyìn sí, nítorí náà a máa títìpa ami àtẹ̀jáde rẹ látinú maapu fún gbogbo àwọn onílo",
       "SELLER_DETAILS_LABEL": "Awọn alaye Olutaja",
@@ -239,6 +249,11 @@
       "ORDER_DISPATCHED_COLLECTED_LABEL": "Àṣẹ ránṣẹ́ / ti gba"
     },
     "BUY_FROM_SELLER": {
+      "TABS": {
+        "DETAILS": "Àwọn alaye Olùtajà",
+        "ITEMS": "Àwọn ọjà Olùtajà",
+        "CONTACT": "Àwọn olùbásọ̀rọ̀ Olùtajà"
+      },
       "BUY_FROM_SELLER_HEADER": "Ra oja ni owo olutaja",
       "SELLER_DETAILS_LABEL": "Awọn alaye Olutaja",                  
       "SELLER_ADDRESS_POSITION_LABEL": "Adirẹsi Olutaja tabi Ibi to wa",
@@ -269,6 +284,11 @@
       "ORDER_FAILED_OR_MAPPI_REQUIRED_MESSAGE": "A kò lè ṣe ìṣẹ̀lẹ̀ àṣẹ náà. Jọwọ tún gbìmọ̀ ṣe, kí o sì rí i dájú pé o ní o kere tán 1 mappi."
     },
     "REVIEWS": {
+      "TABS": {
+        "GIVE_REVIEW": "Fún ni àtúnyẹ̀wò",
+        "RECEIVED_REVIEWS": "Àwọn àtúnyẹ̀wò tí a gbà",
+        "GIVEN_REVIEWS": "Àwọn àtúnyẹ̀wò tí a fún"
+      },
       "REVIEWS_HEADER": "Atunyẹwo",
       "GIVE_REVIEW_SECTION_HEADER": "Fún àtúnyẹ̀wò sí aṣáájú-ọ̀nà yìí", 
       "REVIEWS_GIVEN_SECTION_HEADER": "Àwọn àyẹ̀wò tí aṣáájú-ọ̀nà yìí fi fún Pionnier yi", 
@@ -458,6 +478,11 @@
     },
     "MAP_CENTER": {
       "SEARCH_BAR_PLACEHOLDER": "Ṣawari ipo kan, ilu, tabi adirẹsi",
+      "PAGE_TITLE": "Àwọn Àárín Màpù",
+      "TABS": {
+        "SEARCH_CENTER": "Àárín Wíwá",
+        "SELL_CENTER": "Àárín Títà"
+      },
       "VALIDATION": {
         "MAP_CENTER_SUCCESS_MESSAGE": "A ti fipamọ ile-iṣẹ rẹ dara dada",
         "SELL_CENTER_SANCTIONED_MESSAGE": "Ibi ti o yan dabi pe o wa ninu agbegbe ti a fi idiwọ si. Ti a ba fọwọsi, a le yọ aami tita rẹ kuro lori maapu."

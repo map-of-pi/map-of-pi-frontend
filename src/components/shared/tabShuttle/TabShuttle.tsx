@@ -5,6 +5,7 @@ import React, {
   useRef,
   useEffect,
   useCallback,
+  useState,
 } from 'react';
 
 // ─── Types ────────────────────────────────────────────────────────────────────
@@ -16,8 +17,11 @@ export interface TabItem {
 
 export interface TabShuttleProps {
   tabs: TabItem[];
+  /** Currently selected tab id; initialise it with `useLiveTab` so the screen opens on its Live Tab. */
   selectedTabId: string;
   onTabChange: (id: string) => void;
+  /** Optional page title, displayed centred above the shuttle. */
+  pageTitle?: string;
 }
 
 // ─── Constants ────────────────────────────────────────────────────────────────
@@ -64,17 +68,52 @@ function animateScroll(
   return () => cancelAnimationFrame(raf);
 }
 
+// ─── Live Tab ─────────────────────────────────────────────────────────────────
+
+/**
+ * Resolves the "Live Tab" (the tab pre-selected when a screen is entered).
+ * Falls back to the leftmost tab when no valid live tab id is nominated.
+ */
+export function resolveLiveTab<T extends string>(tabIds: readonly T[], liveTabId?: string): T {
+  return (tabIds as readonly string[]).includes(liveTabId ?? '')
+    ? (liveTabId as T)
+    : tabIds[0];
+}
+
+/**
+ * Selected-tab state for a Tab Shuttle screen, starting on the nominated Live Tab.
+ * If the calling context nominates a different Live Tab while the screen is
+ * mounted (e.g. navigating to the same screen from another origin), the
+ * selection follows it. The tab order is unaffected by the Live Tab.
+ */
+export function useLiveTab<T extends string>(
+  tabIds: readonly T[],
+  liveTabId?: T,
+): [T, (id: T) => void] {
+  const [selectedTabId, setSelectedTabId] = useState<T>(() => resolveLiveTab(tabIds, liveTabId));
+
+  useEffect(() => {
+    setSelectedTabId(resolveLiveTab(tabIds, liveTabId));
+    // Re-resolve only when the nominated live tab changes, not on every new tabIds array
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [liveTabId]);
+
+  return [selectedTabId, setSelectedTabId];
+}
+
 // ─── Component ────────────────────────────────────────────────────────────────
 
 export default function TabShuttle({
   tabs,
   selectedTabId,
   onTabChange,
+  pageTitle,
 }: TabShuttleProps) {
   const trackRef    = useRef<HTMLDivElement>(null);
   const pillRefs    = useRef<(HTMLButtonElement | null)[]>([]);
   const cancelAnim  = useRef<(() => void) | null>(null);
   const isAnimating = useRef(false);
+  const hasCentred  = useRef(false);
 
   const centreSelected = useCallback(() => {
     const track = trackRef.current;
@@ -98,6 +137,14 @@ export default function TabShuttle({
     const clamped   = Math.max(0, Math.min(target, maxScroll));
 
     cancelAnim.current?.();
+
+    // On entry, show the live tab already centred rather than sliding to it
+    if (!hasCentred.current) {
+      hasCentred.current = true;
+      track.scrollLeft = clamped;
+      return;
+    }
+
     isAnimating.current = true;
     cancelAnim.current = animateScroll(track, clamped, SCROLL_DURATION_MS, () => {
       isAnimating.current = false;
@@ -128,6 +175,9 @@ export default function TabShuttle({
 
   return (
     <div className={`${styles.tab_shuttle_wrapper} mb-5`}>
+      {pageTitle && (
+        <h1 className="font-bold text-lg md:text-2xl text-center mb-1">{pageTitle}</h1>
+      )}
       <div
         className={`${styles.tab_shuttle_track}`}
         ref={trackRef}

@@ -49,6 +49,11 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "會員",
+      "TABS": {
+        "EXISTING_MEMBERSHIP": "現有會員",
+        "PAY_WITH_PI": "使用 Pi 付款",
+        "VOUCHER": "優惠券"
+      },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "當前會員等級",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "當前會員結束日期",
       "CURRENT_MEMBERSHIP_END_DATE_NO_ACTIVE_MEMBERSHIP": "沒有有效的會員資格",
@@ -131,6 +136,11 @@
       "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
     },
     "SELLER_REGISTRATION": {
+      "TABS": {
+        "DETAILS": "我的賣家詳細資訊",
+        "ITEMS": "我的商品",
+        "ORDERS": "我的賣家訂單"
+      },
       "SELLER_REGISTRATION_HEADER": "賣家管理",
       "SELLER_RESTRICTION_MESSAGE": "您的銷售中心位於 Pi Network 制裁的地區，因此您的地圖標記將對所有使用者隱藏",
       "SELLER_DETAILS_LABEL": "賣家詳細資訊",
@@ -239,6 +249,11 @@
       "ORDER_DISPATCHED_COLLECTED_LABEL": "訂單已發貨/已收取"
     },
     "BUY_FROM_SELLER": {
+      "TABS": {
+        "DETAILS": "賣家詳細資訊",
+        "ITEMS": "賣家商品",
+        "CONTACT": "賣家聯絡方式"
+      },
       "BUY_FROM_SELLER_HEADER": "從賣家購買",
       "SELLER_DETAILS_LABEL": "賣家詳細資訊",
       "SELLER_ADDRESS_POSITION_LABEL": "賣家地址或位置",
@@ -269,6 +284,11 @@
       "ORDER_FAILED_OR_MAPPI_REQUIRED_MESSAGE": "訂單處理失敗。請重試，並確保您至少擁有 1 mappi。"
     },
     "REVIEWS": {
+      "TABS": {
+        "GIVE_REVIEW": "發表評論",
+        "RECEIVED_REVIEWS": "收到的評論",
+        "GIVEN_REVIEWS": "發出的評論"
+      },
       "REVIEWS_HEADER": "評論",
       "GIVE_REVIEW_SECTION_HEADER": "給這位先鋒的評論",
       "REVIEWS_GIVEN_SECTION_HEADER": "該先鋒給出的評論",
@@ -458,6 +478,11 @@
     },
     "MAP_CENTER": {
       "SEARCH_BAR_PLACEHOLDER": "搜索位置、城市或地址",
+      "PAGE_TITLE": "地圖中心",
+      "TABS": {
+        "SEARCH_CENTER": "搜尋中心",
+        "SELL_CENTER": "銷售中心"
+      },
       "VALIDATION": {
         "MAP_CENTER_SUCCESS_MESSAGE": "中心点保存成功",
         "SELL_CENTER_SANCTIONED_MESSAGE": "您選擇的位置似乎位於受限區域。如果確認，您的銷售標記可能會從地圖中移除。"

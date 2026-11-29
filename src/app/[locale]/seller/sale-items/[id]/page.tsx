@@ -18,7 +18,7 @@ import { Select, TextArea } from '@/components/shared/Forms/Inputs/Inputs';
 import MembershipIcon from '@/components/shared/membership/MembershipIcon';
 import TrustMeter from '@/components/shared/Review/TrustMeter';
 import { ListItem } from '@/components/shared/Seller/ShopItem';
-import TabShuttle, { TabItem } from '@/components/shared/tabShuttle/TabShuttle';
+import TabShuttle, { TabItem, useLiveTab } from '@/components/shared/tabShuttle/TabShuttle';
 import Skeleton from '@/components/skeleton/skeleton';
 import {
   ISeller,
@@ -43,7 +43,10 @@ import {
 import { AppContext } from '../../../../../../context/AppContextProvider';
 import logger from '../../../../../../logger.config.mjs';
 
-type TabId = 'details' | 'items' | 'contact';
+const TAB_IDS = ['details', 'items', 'contact'] as const;
+type TabId = typeof TAB_IDS[number];
+// Live Tab: this screen opens on its leftmost tab
+const LIVE_TAB: TabId = 'details';
 
 /** Height (px) of anything fixed/stuck below the page, e.g. a bottom nav bar */
 const BOTTOM_OFFSET = 0;
@@ -80,7 +83,7 @@ export default function BuyFromSellerForm({
   const [isOnlineShoppingEnabled, setOnlineShoppingEnabled] = useState(false);
   const [showCheckoutStatus, setShowCheckoutStatus] = useState(false);
   const [checkoutStatusMessage, setCheckoutStatusMessage] = useState<string>('');
-  const [selectedTab, setSelectedTab] = useState<TabId>('details');
+  const [selectedTab, setSelectedTab] = useLiveTab<TabId>(TAB_IDS, LIVE_TAB);
 
   const observer = useRef<IntersectionObserver | null>(null);
 

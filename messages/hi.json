@@ -49,6 +49,11 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "सदस्यता",
+      "TABS": {
+        "EXISTING_MEMBERSHIP": "मौजूदा सदस्यता",
+        "PAY_WITH_PI": "Pi के साथ भुगतान करें",
+        "VOUCHER": "वाउचर"
+      },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "वर्तमान सदस्यता श्रेणी",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "वर्तमान सदस्यता समाप्ति तिथि",
       "CURRENT_MEMBERSHIP_END_DATE_NO_ACTIVE_MEMBERSHIP": "कोई सक्रिय सदस्यता नहीं",
@@ -131,6 +136,11 @@
       "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
     },
     "SELLER_REGISTRATION": {
+      "TABS": {
+        "DETAILS": "मेरा विक्रेता विवरण",
+        "ITEMS": "मेरी वस्तुएँ",
+        "ORDERS": "मेरे विक्रेता ऑर्डर"
+      },
       "SELLER_REGISTRATION_HEADER": "विक्रेता प्रशासन",
       "SELLER_RESTRICTION_MESSAGE": "आपका विक्रय केंद्र ऐसे क्षेत्र में है जो Pi Network द्वारा प्रतिबंधित है, इसलिए आपका मानचित्र मार्कर सभी उपयोगकर्ताओं से छिपा रहेगा",
       "SELLER_DETAILS_LABEL": "विक्रेता विवरण",
@@ -239,6 +249,11 @@
       "ORDER_DISPATCHED_COLLECTED_LABEL": "आदेश भेजा गया/संग्रहित"
     },
     "BUY_FROM_SELLER": {
+      "TABS": {
+        "DETAILS": "विक्रेता विवरण",
+        "ITEMS": "विक्रेता की वस्तुएँ",
+        "CONTACT": "विक्रेता संपर्क"
+      },
       "BUY_FROM_SELLER_HEADER": "विक्रेता से ख़रीदें",
       "SELLER_DETAILS_LABEL": "विक्रेता विवरण",
       "SELLER_ADDRESS_POSITION_LABEL": "विक्रेता का पता या स्थिति",
@@ -269,6 +284,11 @@
       "ORDER_FAILED_OR_MAPPI_REQUIRED_MESSAGE": "ऑर्डर प्रोसेस नहीं हो सकी। कृपया फिर से प्रयास करें और सुनिश्चित करें कि आपके पास कम से कम 1 mappi है।"
     },
     "REVIEWS": {
+      "TABS": {
+        "GIVE_REVIEW": "समीक्षा दें",
+        "RECEIVED_REVIEWS": "प्राप्त समीक्षाएँ",
+        "GIVEN_REVIEWS": "दी गई समीक्षाएँ"
+      },
       "REVIEWS_HEADER": "समीक्षा",
       "GIVE_REVIEW_SECTION_HEADER": "इस अग्रणी को समीक्षा दें",
       "REVIEWS_GIVEN_SECTION_HEADER": "इस अग्रणी द्वारा दी गई समीक्षाएं",
@@ -458,6 +478,11 @@
     },
     "MAP_CENTER": {
       "SEARCH_BAR_PLACEHOLDER": "स्थान, शहर या पता खोजें",
+      "PAGE_TITLE": "मानचित्र केंद्र",
+      "TABS": {
+        "SEARCH_CENTER": "खोज केंद्र",
+        "SELL_CENTER": "सेल सेंटर"
+      },
       "VALIDATION": {
         "MAP_CENTER_SUCCESS_MESSAGE": "आपका केंद्र सफलतापूर्वक सहेजा गया है",
         "SELL_CENTER_SANCTIONED_MESSAGE": "Yहमारा चयनित स्थान एक स्वीकृत क्षेत्र में प्रतीत होता है। यदि पुष्टि की जाती है, तो आपका बिक्री मार्कर मानचित्र से हटाया जा सकता है."

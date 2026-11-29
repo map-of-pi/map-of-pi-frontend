@@ -49,6 +49,11 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "Adhésion",
+      "TABS": {
+        "EXISTING_MEMBERSHIP": "Adhésion actuelle",
+        "PAY_WITH_PI": "Payer avec Pi",
+        "VOUCHER": "Bon"
+      },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "Classe d’adhésion actuelle",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "Date de fin d’adhésion actuelle",
       "CURRENT_MEMBERSHIP_END_DATE_NO_ACTIVE_MEMBERSHIP": "Aucune adhésion active",
@@ -131,6 +136,11 @@
       "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
     },
     "SELLER_REGISTRATION": {
+      "TABS": {
+        "DETAILS": "Mes données vendeur",
+        "ITEMS": "Mes articles",
+        "ORDERS": "Mes commandes vendeur"
+      },
       "SELLER_REGISTRATION_HEADER": "Administration du Vendeur",
       "SELLER_RESTRICTION_MESSAGE": "Votre centre de vente se trouve dans une région sanctionnée par Pi Network, votre repère sur la carte sera donc caché pour tous les utilisateurs",
       "SELLER_DETAILS_LABEL": "Données vendeur",
@@ -239,6 +249,11 @@
       "ORDER_DISPATCHED_COLLECTED_LABEL": "Commande expédiée/collectée"
     },
     "BUY_FROM_SELLER": {
+      "TABS": {
+        "DETAILS": "Données vendeur",
+        "ITEMS": "Articles du vendeur",
+        "CONTACT": "Contacts du vendeur"
+      },
       "BUY_FROM_SELLER_HEADER": "Acheter chez le vendeur",
       "SELLER_DETAILS_LABEL": "Détails du vendeur",
       "SELLER_ADDRESS_POSITION_LABEL": "Adresse ou position du vendeur",
@@ -269,6 +284,11 @@
       "ORDER_FAILED_OR_MAPPI_REQUIRED_MESSAGE": "La commande n’a pas pu être traitée. Veuillez réessayer et assurez-vous d’avoir au moins 1 mappi."
     },
     "REVIEWS": {
+      "TABS": {
+        "GIVE_REVIEW": "Donner un avis",
+        "RECEIVED_REVIEWS": "Avis reçus",
+        "GIVEN_REVIEWS": "Avis donnés"
+      },
       "REVIEWS_HEADER": "Avis",
       "GIVE_REVIEW_SECTION_HEADER": "Donner un avis à ce pionnier",
       "REVIEWS_GIVEN_SECTION_HEADER": "Avis donnés par ce pionnier",
@@ -458,6 +478,11 @@
     },
     "MAP_CENTER": {
       "SEARCH_BAR_PLACEHOLDER": "Recherchez un lieu, une ville ou une adresse",
+      "PAGE_TITLE": "Centres de la carte",
+      "TABS": {
+        "SEARCH_CENTER": "Centre de recherche",
+        "SELL_CENTER": "Centre de vente"
+      },
       "VALIDATION": {
         "MAP_CENTER_SUCCESS_MESSAGE": "Votre localisation a été enregistrée avec succès",
         "SELL_CENTER_SANCTIONED_MESSAGE": "Il semble que l'emplacement sélectionné se trouve dans une région sanctionnée. Si cela est confirmé, votre marqueur de vente pourrait être retiré de la carte."

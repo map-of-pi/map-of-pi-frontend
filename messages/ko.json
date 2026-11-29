@@ -49,6 +49,11 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "멤버십",
+      "TABS": {
+        "EXISTING_MEMBERSHIP": "현재 멤버십",
+        "PAY_WITH_PI": "Pi로 결제",
+        "VOUCHER": "바우처"
+      },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "현재 멤버십 등급",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "현재 멤버십 종료일",
       "CURRENT_MEMBERSHIP_END_DATE_NO_ACTIVE_MEMBERSHIP": "활성 멤버십 없음",
@@ -131,6 +136,11 @@
       "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
     },
     "SELLER_REGISTRATION": {
+      "TABS": {
+        "DETAILS": "내 판매자 정보",
+        "ITEMS": "내 상품",
+        "ORDERS": "내 판매 주문"
+      },
       "SELLER_REGISTRATION_HEADER": "판매자 관리",
       "SELLER_RESTRICTION_MESSAGE": "귀하의 판매 센터가 Pi Network에서 제재한 지역에 있으므로 지도 표시가 모든 사용자에게 숨겨집니다",
       "SELLER_DETAILS_LABEL": "판매자 세부 정보",
@@ -239,6 +249,11 @@
       "ORDER_DISPATCHED_COLLECTED_LABEL": "주문 발송/수령"
     },
     "BUY_FROM_SELLER": {
+      "TABS": {
+        "DETAILS": "판매자 세부 정보",
+        "ITEMS": "판매자 상품",
+        "CONTACT": "판매자 연락처"
+      },
       "BUY_FROM_SELLER_HEADER": "판매자로부터 구매",
       "SELLER_DETAILS_LABEL": "판매자 세부 정보",
       "SELLER_ADDRESS_POSITION_LABEL": "판매자 주소 또는 위치",
@@ -269,6 +284,11 @@
       "ORDER_FAILED_OR_MAPPI_REQUIRED_MESSAGE": "주문을 처리하지 못했습니다. 다시 시도하고 최소 1 mappi가 있는지 확인해주세요."
     },
     "REVIEWS": {
+      "TABS": {
+        "GIVE_REVIEW": "리뷰 작성",
+        "RECEIVED_REVIEWS": "받은 리뷰",
+        "GIVEN_REVIEWS": "작성한 리뷰"
+      },
       "REVIEWS_HEADER": "리뷰",
       "GIVE_REVIEW_SECTION_HEADER": "이 개척자에게 리뷰 남기기",
       "REVIEWS_GIVEN_SECTION_HEADER": "이 개척자가 남긴 리뷰",
@@ -458,6 +478,11 @@
     },
     "MAP_CENTER": {
       "SEARCH_BAR_PLACEHOLDER": "위치, 도시 또는 주소 검색",
+      "PAGE_TITLE": "지도 센터",
+      "TABS": {
+        "SEARCH_CENTER": "검색 센터",
+        "SELL_CENTER": "판매 센터"
+      },
       "VALIDATION": {
         "MAP_CENTER_SUCCESS_MESSAGE": "귀하의 센터가 성공적으로 저장되었습니다",
         "SELL_CENTER_SANCTIONED_MESSAGE": "선택한 위치가 제재 지역에 있는 것으로 보입니다. 확인되면 판매 마커가 지도에서 제거될 수 있습니다."

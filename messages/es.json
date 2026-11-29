@@ -49,6 +49,11 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "Membresía",
+      "TABS": {
+        "EXISTING_MEMBERSHIP": "Membresía actual",
+        "PAY_WITH_PI": "Pagar con Pi",
+        "VOUCHER": "Cupón"
+      },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "Clase de membresía actual",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "Fecha de finalización de la membresía actual",
       "CURRENT_MEMBERSHIP_END_DATE_NO_ACTIVE_MEMBERSHIP": "No hay membresía activa",
@@ -131,6 +136,11 @@
       "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
     },
     "SELLER_REGISTRATION": {
+      "TABS": {
+        "DETAILS": "Mis detalles de vendedor",
+        "ITEMS": "Mis artículos",
+        "ORDERS": "Mis pedidos de vendedor"
+      },
       "SELLER_REGISTRATION_HEADER": "Administración del Vendedor",
       "SELLER_RESTRICTION_MESSAGE": "Tu centro de ventas está en una región sancionada por Pi Network, por lo que tu marcador en el mapa estará oculto para todos los usuarios",
       "SELLER_DETAILS_LABEL": "Detalles del vendedor",
@@ -239,6 +249,11 @@
       "ORDER_DISPATCHED_COLLECTED_LABEL": "Pedido despachado/recogido"
     },
     "BUY_FROM_SELLER": {
+      "TABS": {
+        "DETAILS": "Detalles del vendedor",
+        "ITEMS": "Artículos del vendedor",
+        "CONTACT": "Contactos del vendedor"
+      },
       "BUY_FROM_SELLER_HEADER": "Comprar del Vendedor",
       "SELLER_DETAILS_LABEL": "Detalles del Vendedor",
       "SELLER_ADDRESS_POSITION_LABEL": "Dirección o Posición del Vendedor",
@@ -269,6 +284,11 @@
       "ORDER_FAILED_OR_MAPPI_REQUIRED_MESSAGE": "No se pudo procesar el pedido. Por favor, inténtalo de nuevo y asegúrate de tener al menos 1 mappi."
     },
     "REVIEWS": {
+      "TABS": {
+        "GIVE_REVIEW": "Dar reseña",
+        "RECEIVED_REVIEWS": "Reseñas recibidas",
+        "GIVEN_REVIEWS": "Reseñas dadas"
+      },
       "REVIEWS_HEADER": "Reseñas",
       "GIVE_REVIEW_SECTION_HEADER": "Dar una reseña a este pionero",
       "REVIEWS_GIVEN_SECTION_HEADER": "Reseñas dadas por este pionero",
@@ -458,6 +478,11 @@
     },
     "MAP_CENTER": {
       "SEARCH_BAR_PLACEHOLDER": "Buscar una ubicación, ciudad o dirección",
+      "PAGE_TITLE": "Centros del mapa",
+      "TABS": {
+        "SEARCH_CENTER": "Centro de búsqueda",
+        "SELL_CENTER": "Centro de venta"
+      },
       "VALIDATION": {
         "MAP_CENTER_SUCCESS_MESSAGE": "Su centro ha sido guardado con éxito",
         "SELL_CENTER_SANCTIONED_MESSAGE": "Parece que la ubicación seleccionada está en una región sancionada. Si se confirma, es posible que se elimine tu marcador de venta del mapa."
