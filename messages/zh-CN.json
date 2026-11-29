@@ -49,10 +49,43 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "会员",
+      "STACK_FILL": {
+        "SELECT_MEMBERSHIP_LABEL": "想要的会员",
+        "STACKED_VOUCHERS_VALUE_LABEL": "叠加优惠券价值",
+        "FILL_BY_PAY_WITH_PI_LABEL": "用 Pi 支付补足",
+        "STACKABLE_VOUCHERS_LABEL": "可叠加的优惠券",
+        "NO_VOUCHERS_MESSAGE": "您没有任何优惠券，请使用其他标签页",
+        "NO_STACKABLE_VOUCHERS_MESSAGE": "您没有可叠加的优惠券，请使用优惠券标签页兑换 Triple Gold 优惠券",
+        "EXPIRES_LABEL": "{date} 到期",
+        "NO_EXPIRY_LABEL": "无到期日",
+        "PAYMENT_CANCELLED_MESSAGE": "支付已取消",
+        "MEMBERSHIP_ACTIVATED_MESSAGE": "新会员已激活",
+        "REDEEM_FAILED_MESSAGE": "兑换失败，请重试"
+      },
+      "GIFT": {
+        "RECEIVER_LABEL": "先锋",
+        "RECEIVER_PLACEHOLDER": "谁将收到您的礼物",
+        "PICK_GIFT_LABEL": "选择要赠送的会员或 mappi",
+        "SEND": "发送",
+        "REVIEW_LABEL": "随礼物附上的评论",
+        "DEFAULT_REVIEW_COMMENT": "谢谢，一切都很好。我赠送您一张优惠券作为奖励",
+        "RECEIVER_REQUIRED_MESSAGE": "请输入接收礼物的先锋的 Pi 用户名",
+        "SELF_GIFT_MESSAGE": "您不能给自己发送礼物",
+        "PAYMENT_CANCELLED_MESSAGE": "礼物支付已取消，请重试",
+        "FAILED_MESSAGE": "礼物发送失败，请重试",
+        "SUCCESS_MESSAGE": "您的礼物已成功发送。优惠券代码 {voucher_code}。您的先锋朋友可以在 Map of Pi 应用的会员页面兑换礼物，访问地址为 “{url}”。"
+      },
+      "POPUP": {
+        "COPY": "复制",
+        "COPIED": "已复制",
+        "CLOSE": "关闭"
+      },
       "TABS": {
         "EXISTING_MEMBERSHIP": "现有会员",
         "PAY_WITH_PI": "使用 Pi 支付",
-        "VOUCHER": "优惠券"
+        "VOUCHER": "优惠券",
+        "STACK_FILL": "叠加与补足",
+        "GIFT": "礼物"
       },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "当前会员等级",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "当前会员结束日期",

@@ -49,10 +49,43 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "Nudɔwɔlaƒe",
+      "STACK_FILL": {
+        "SELECT_MEMBERSHIP_LABEL": "Nudɔwɔlaƒe si dim nèle",
+        "STACKED_VOUCHERS_VALUE_LABEL": "Voucher siwo nèƒo ƒu ƒe asixɔxɔ",
+        "FILL_BY_PAY_WITH_PI_LABEL": "Tsɔ Pi xe fe susɔea",
+        "STACKABLE_VOUCHERS_LABEL": "Wò voucher siwo àte ŋu aƒo ƒu",
+        "NO_VOUCHERS_MESSAGE": "Voucher aɖeke mele asiwò o, zã tab bubu",
+        "NO_STACKABLE_VOUCHERS_MESSAGE": "Voucher aɖeke si àte ŋu aƒo ƒu mele asiwò o, zã Voucher tab la nàxɔ triple gold voucher",
+        "EXPIRES_LABEL": "Nuwuwu {date}",
+        "NO_EXPIRY_LABEL": "Nuwuwu meli o",
+        "PAYMENT_CANCELLED_MESSAGE": "Wotɔ te fexexe la",
+        "MEMBERSHIP_ACTIVATED_MESSAGE": "Nudɔwɔlaƒe yeye dze egɔme",
+        "REDEEM_FAILED_MESSAGE": "Xɔxɔ la medze edzi o, gagbugbɔ dze agbagba"
+      },
+      "GIFT": {
+        "RECEIVER_LABEL": "Pioneer",
+        "RECEIVER_PLACEHOLDER": "Ameka xɔa wò Nunana",
+        "PICK_GIFT_LABEL": "Tia nudɔwɔlaƒe alo mappi nàna",
+        "SEND": "Ɖoe ɖa",
+        "REVIEW_LABEL": "Totoɖeme si nèna kple wò Nunana",
+        "DEFAULT_REVIEW_COMMENT": "Akpe na wò, nusianu nyo. Mena voucher wò abe fetu ene",
+        "RECEIVER_REQUIRED_MESSAGE": "Ŋlɔ pioneer si xɔa wò Nunana la ƒe Pi ŋkɔ",
+        "SELF_GIFT_MESSAGE": "Màte ŋu aɖo Nunana ɖe ɖokuiwò o",
+        "PAYMENT_CANCELLED_MESSAGE": "Wotɔ te Nunana ƒe fexexe, Gagbugbɔ dze agbagba",
+        "FAILED_MESSAGE": "Nunana la medze edzi o, gagbugbɔ dze agbagba",
+        "SUCCESS_MESSAGE": "Wò Nunana dze edzi. Voucher code {voucher_code}. Wò pioneer xɔlɔ̃ ate ŋu axɔ eƒe Nunana le Map of Pi app ƒe membership screen dzi le url “{url}”."
+      },
+      "POPUP": {
+        "COPY": "Kɔpi",
+        "COPIED": "Wokɔpii",
+        "CLOSE": "Tu"
+      },
       "TABS": {
         "EXISTING_MEMBERSHIP": "Nudɔwɔlaƒe si li",
         "PAY_WITH_PI": "Tɔ Pi",
-        "VOUCHER": "Voucher"
+        "VOUCHER": "Voucher",
+        "STACK_FILL": "Ƒoƒu & Yɔ Ɖe Edzi",
+        "GIFT": "Nunana"
       },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "Ƒe nudɔwɔlaƒe klasi si le egbe",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "Ƒe nudɔwɔlaƒe gbeɖeɖe ƒe ɣeyiɣi",

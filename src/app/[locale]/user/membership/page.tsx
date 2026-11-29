@@ -5,6 +5,8 @@ import { useContext, useEffect, useMemo, useState } from "react";
 import { Button } from "@/components/shared/Forms/Buttons/Buttons";
 import { Input, Select } from "@/components/shared/Forms/Inputs/Inputs";
 import MembershipIcon from '@/components/shared/membership/MembershipIcon';
+import GiftTab from '@/components/shared/membership/GiftTab';
+import StackFillTab from '@/components/shared/membership/StackFillTab';
 import TabShuttle, { TabItem, useLiveTab } from "@/components/shared/tabShuttle/TabShuttle";
 import { payWithPi } from "@/config/payment";
 import { dummyList } from "@/constants/mock";
@@ -22,7 +24,7 @@ import { AppContext } from "../../../../../context/AppContextProvider";
 import logger from "../../../../../logger.config.mjs";
 
 // ─── Types & constants ────────────────────────────────────────────────────────
-const TAB_IDS = ['existingMembership', 'payWithPi', 'voucher'] as const;
+const TAB_IDS = ['existingMembership', 'payWithPi', 'voucher', 'stackFill', 'gift'] as const;
 type TabId = typeof TAB_IDS[number];
 // Live Tab: entering Membership (e.g. from the sidebar menu link) shows "Existing Membership"
 const LIVE_TAB: TabId = 'existingMembership';
@@ -292,6 +294,8 @@ export default function MembershipPage() {
     { id: 'existingMembership', label: t('SCREEN.MEMBERSHIP.TABS.EXISTING_MEMBERSHIP') },
     { id: 'payWithPi',          label: t('SCREEN.MEMBERSHIP.TABS.PAY_WITH_PI') },
     { id: 'voucher',            label: t('SCREEN.MEMBERSHIP.TABS.VOUCHER') },
+    { id: 'stackFill',          label: t('SCREEN.MEMBERSHIP.TABS.STACK_FILL') },
+    { id: 'gift',               label: t('SCREEN.MEMBERSHIP.TABS.GIFT') },
   ];
 
   const loadMembership = async () => {
@@ -355,6 +359,17 @@ export default function MembershipPage() {
 
       {selectedTab === 'voucher' && (
         <RedeemVoucherTab membershipList={membershipList} />
+      )}
+
+      {selectedTab === 'stackFill' && (
+        <StackFillTab
+          membershipList={membershipList}
+          onMembershipActivated={loadMembership}
+        />
+      )}
+
+      {selectedTab === 'gift' && (
+        <GiftTab membershipList={membershipList} />
       )}
     </div>
   );

@@ -49,6 +49,37 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "Membership",
+      "STACK_FILL": {
+        "SELECT_MEMBERSHIP_LABEL": "Membership you want",
+        "STACKED_VOUCHERS_VALUE_LABEL": "Stacked Vouchers Value",
+        "FILL_BY_PAY_WITH_PI_LABEL": "Fill by Pay With Pi",
+        "STACKABLE_VOUCHERS_LABEL": "Your stackable vouchers",
+        "NO_VOUCHERS_MESSAGE": "You don't have any vouchers, use a different tab",
+        "NO_STACKABLE_VOUCHERS_MESSAGE": "You don't have any stackable vouchers, use the Voucher tab to redeem triple gold vouchers",
+        "EXPIRES_LABEL": "Expires {date}",
+        "NO_EXPIRY_LABEL": "No expiry",
+        "PAYMENT_CANCELLED_MESSAGE": "The payment was cancelled",
+        "MEMBERSHIP_ACTIVATED_MESSAGE": "New Membership Activated",
+        "REDEEM_FAILED_MESSAGE": "Redemption failed, please retry"
+      },
+      "GIFT": {
+        "RECEIVER_LABEL": "Pioneer",
+        "RECEIVER_PLACEHOLDER": "Who's receiving your Gift",
+        "PICK_GIFT_LABEL": "Pick the membership or mappi to gift",
+        "SEND": "Send",
+        "REVIEW_LABEL": "Review given with your Gift",
+        "DEFAULT_REVIEW_COMMENT": "Thank you, everything is good. I've gifted you a voucher as a reward",
+        "RECEIVER_REQUIRED_MESSAGE": "Enter the Pi username of the pioneer receiving your Gift",
+        "SELF_GIFT_MESSAGE": "You can't send a Gift to yourself",
+        "PAYMENT_CANCELLED_MESSAGE": "Gift payment cancelled, Try again",
+        "FAILED_MESSAGE": "Gift failed, please try again",
+        "SUCCESS_MESSAGE": "Your Gift is successful. Voucher code {voucher_code}. Your pioneer friend can redeem their Gift in the membership screen of the Map of Pi app which can be accessed at url “{url}”."
+      },
+      "POPUP": {
+        "COPY": "Copy",
+        "COPIED": "Copied",
+        "CLOSE": "Close"
+      },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "Current membership class",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "Current membership end date",
       "CURRENT_MEMBERSHIP_END_DATE_NO_ACTIVE_MEMBERSHIP": "No active membership",
@@ -73,7 +104,9 @@
       "TABS": {
         "EXISTING_MEMBERSHIP": "Existing Membership",
         "PAY_WITH_PI": "Pay with Pi",
-        "VOUCHER": "Voucher"
+        "VOUCHER": "Voucher",
+        "STACK_FILL": "Stack & Fill",
+        "GIFT": "Gift"
       }
     },
     "APP_MANAGEMENT": {

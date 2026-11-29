@@ -49,10 +49,43 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "Membresía",
+      "STACK_FILL": {
+        "SELECT_MEMBERSHIP_LABEL": "Membresía que deseas",
+        "STACKED_VOUCHERS_VALUE_LABEL": "Valor de cupones acumulados",
+        "FILL_BY_PAY_WITH_PI_LABEL": "Completar con pago en Pi",
+        "STACKABLE_VOUCHERS_LABEL": "Tus cupones acumulables",
+        "NO_VOUCHERS_MESSAGE": "No tienes cupones, usa otra pestaña",
+        "NO_STACKABLE_VOUCHERS_MESSAGE": "No tienes cupones acumulables, usa la pestaña Cupón para canjear cupones Triple Gold",
+        "EXPIRES_LABEL": "Vence el {date}",
+        "NO_EXPIRY_LABEL": "Sin vencimiento",
+        "PAYMENT_CANCELLED_MESSAGE": "El pago fue cancelado",
+        "MEMBERSHIP_ACTIVATED_MESSAGE": "Nueva membresía activada",
+        "REDEEM_FAILED_MESSAGE": "El canje falló, inténtalo de nuevo"
+      },
+      "GIFT": {
+        "RECEIVER_LABEL": "Pionero",
+        "RECEIVER_PLACEHOLDER": "¿Quién recibe tu regalo?",
+        "PICK_GIFT_LABEL": "Elige la membresía o mappi para regalar",
+        "SEND": "Enviar",
+        "REVIEW_LABEL": "Reseña enviada con tu regalo",
+        "DEFAULT_REVIEW_COMMENT": "Gracias, todo está bien. Te he regalado un cupón como recompensa",
+        "RECEIVER_REQUIRED_MESSAGE": "Introduce el nombre de usuario Pi del pionero que recibe tu regalo",
+        "SELF_GIFT_MESSAGE": "No puedes enviarte un regalo a ti mismo",
+        "PAYMENT_CANCELLED_MESSAGE": "Pago del regalo cancelado, inténtalo de nuevo",
+        "FAILED_MESSAGE": "El regalo falló, inténtalo de nuevo",
+        "SUCCESS_MESSAGE": "Tu regalo se envió con éxito. Código de cupón {voucher_code}. Tu amigo pionero puede canjear su regalo en la pantalla de membresía de la app Map of Pi, disponible en la url “{url}”."
+      },
+      "POPUP": {
+        "COPY": "Copiar",
+        "COPIED": "Copiado",
+        "CLOSE": "Cerrar"
+      },
       "TABS": {
         "EXISTING_MEMBERSHIP": "Membresía actual",
         "PAY_WITH_PI": "Pagar con Pi",
-        "VOUCHER": "Cupón"
+        "VOUCHER": "Cupón",
+        "STACK_FILL": "Acumular y Completar",
+        "GIFT": "Regalo"
       },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "Clase de membresía actual",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "Fecha de finalización de la membresía actual",

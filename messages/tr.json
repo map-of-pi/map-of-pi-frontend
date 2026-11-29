@@ -49,10 +49,43 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "Üyelik",
+      "STACK_FILL": {
+        "SELECT_MEMBERSHIP_LABEL": "İstediğin üyelik",
+        "STACKED_VOUCHERS_VALUE_LABEL": "Biriktirilen kupon değeri",
+        "FILL_BY_PAY_WITH_PI_LABEL": "Pi ödemesiyle tamamla",
+        "STACKABLE_VOUCHERS_LABEL": "Biriktirilebilir kuponların",
+        "NO_VOUCHERS_MESSAGE": "Hiç kuponun yok, başka bir sekme kullan",
+        "NO_STACKABLE_VOUCHERS_MESSAGE": "Biriktirilebilir kuponun yok, Triple Gold kuponlarını kullanmak için Kupon sekmesini kullan",
+        "EXPIRES_LABEL": "{date} tarihinde sona erer",
+        "NO_EXPIRY_LABEL": "Süresiz",
+        "PAYMENT_CANCELLED_MESSAGE": "Ödeme iptal edildi",
+        "MEMBERSHIP_ACTIVATED_MESSAGE": "Yeni üyelik etkinleştirildi",
+        "REDEEM_FAILED_MESSAGE": "Kullanım başarısız, lütfen tekrar dene"
+      },
+      "GIFT": {
+        "RECEIVER_LABEL": "Öncü",
+        "RECEIVER_PLACEHOLDER": "Hediyeni kim alıyor",
+        "PICK_GIFT_LABEL": "Hediye edilecek üyeliği veya mappi seç",
+        "SEND": "Gönder",
+        "REVIEW_LABEL": "Hediyenle birlikte verilen inceleme",
+        "DEFAULT_REVIEW_COMMENT": "Teşekkürler, her şey yolunda. Ödül olarak sana bir kupon hediye ettim",
+        "RECEIVER_REQUIRED_MESSAGE": "Hediyeni alacak öncünün Pi kullanıcı adını gir",
+        "SELF_GIFT_MESSAGE": "Kendine hediye gönderemezsin",
+        "PAYMENT_CANCELLED_MESSAGE": "Hediye ödemesi iptal edildi, tekrar dene",
+        "FAILED_MESSAGE": "Hediye başarısız, lütfen tekrar dene",
+        "SUCCESS_MESSAGE": "Hediyen başarılı. Kupon kodu {voucher_code}. Öncü arkadaşın hediyesini “{url}” adresinden erişilebilen Map of Pi uygulamasının üyelik ekranında kullanabilir."
+      },
+      "POPUP": {
+        "COPY": "Kopyala",
+        "COPIED": "Kopyalandı",
+        "CLOSE": "Kapat"
+      },
       "TABS": {
         "EXISTING_MEMBERSHIP": "Mevcut Üyelik",
         "PAY_WITH_PI": "Pi ile öde",
-        "VOUCHER": "Kupon"
+        "VOUCHER": "Kupon",
+        "STACK_FILL": "Biriktir & Tamamla",
+        "GIFT": "Hediye"
       },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "Mevcut üyelik sınıfı",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "Mevcut üyelik bitiş tarihi",

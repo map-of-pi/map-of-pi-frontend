@@ -49,10 +49,43 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "멤버십",
+      "STACK_FILL": {
+        "SELECT_MEMBERSHIP_LABEL": "원하는 멤버십",
+        "STACKED_VOUCHERS_VALUE_LABEL": "스택한 바우처 가치",
+        "FILL_BY_PAY_WITH_PI_LABEL": "Pi 결제로 채우기",
+        "STACKABLE_VOUCHERS_LABEL": "스택 가능한 바우처",
+        "NO_VOUCHERS_MESSAGE": "바우처가 없습니다. 다른 탭을 사용하세요",
+        "NO_STACKABLE_VOUCHERS_MESSAGE": "스택 가능한 바우처가 없습니다. Triple Gold 바우처는 바우처 탭에서 사용하세요",
+        "EXPIRES_LABEL": "{date} 만료",
+        "NO_EXPIRY_LABEL": "만료 없음",
+        "PAYMENT_CANCELLED_MESSAGE": "결제가 취소되었습니다",
+        "MEMBERSHIP_ACTIVATED_MESSAGE": "새 멤버십이 활성화되었습니다",
+        "REDEEM_FAILED_MESSAGE": "사용에 실패했습니다. 다시 시도하세요"
+      },
+      "GIFT": {
+        "RECEIVER_LABEL": "파이오니어",
+        "RECEIVER_PLACEHOLDER": "선물을 받을 사람",
+        "PICK_GIFT_LABEL": "선물할 멤버십 또는 mappi를 선택하세요",
+        "SEND": "보내기",
+        "REVIEW_LABEL": "선물과 함께 남기는 리뷰",
+        "DEFAULT_REVIEW_COMMENT": "감사합니다, 모든 것이 좋습니다. 보상으로 바우처를 선물했습니다",
+        "RECEIVER_REQUIRED_MESSAGE": "선물을 받을 파이오니어의 Pi 사용자 이름을 입력하세요",
+        "SELF_GIFT_MESSAGE": "자신에게 선물을 보낼 수 없습니다",
+        "PAYMENT_CANCELLED_MESSAGE": "선물 결제가 취소되었습니다. 다시 시도하세요",
+        "FAILED_MESSAGE": "선물에 실패했습니다. 다시 시도하세요",
+        "SUCCESS_MESSAGE": "선물이 완료되었습니다. 바우처 코드 {voucher_code}. 파이오니어 친구는 url “{url}”에서 접속할 수 있는 Map of Pi 앱의 멤버십 화면에서 선물을 사용할 수 있습니다."
+      },
+      "POPUP": {
+        "COPY": "복사",
+        "COPIED": "복사됨",
+        "CLOSE": "닫기"
+      },
       "TABS": {
         "EXISTING_MEMBERSHIP": "현재 멤버십",
         "PAY_WITH_PI": "Pi로 결제",
-        "VOUCHER": "바우처"
+        "VOUCHER": "바우처",
+        "STACK_FILL": "스택 & 필",
+        "GIFT": "선물"
       },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "현재 멤버십 등급",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "현재 멤버십 종료일",

@@ -49,10 +49,43 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "Abɔdeɛ mu",
+      "STACK_FILL": {
+        "SELECT_MEMBERSHIP_LABEL": "Abɔdeɛ mu a wopɛ",
+        "STACKED_VOUCHERS_VALUE_LABEL": "Voucher a woaboaboa ho bo",
+        "FILL_BY_PAY_WITH_PI_LABEL": "Fa Pi tua nea aka",
+        "STACKABLE_VOUCHERS_LABEL": "Wo voucher a wobɛtumi aboaboa",
+        "NO_VOUCHERS_MESSAGE": "Wonni voucher biara, fa tab foforo",
+        "NO_STACKABLE_VOUCHERS_MESSAGE": "Wonni voucher a wobɛtumi aboaboa, fa Voucher tab no gye triple gold voucher",
+        "EXPIRES_LABEL": "Ɛbɛba awieeɛ {date}",
+        "NO_EXPIRY_LABEL": "Ɛnni awieeɛ",
+        "PAYMENT_CANCELLED_MESSAGE": "Wɔagyae akatua no",
+        "MEMBERSHIP_ACTIVATED_MESSAGE": "Abɔdeɛ mu foforo ayɛ adwuma",
+        "REDEEM_FAILED_MESSAGE": "Ɛgyeɛ no anyɛ yie, san sɔ hwɛ"
+      },
+      "GIFT": {
+        "RECEIVER_LABEL": "Pioneer",
+        "RECEIVER_PLACEHOLDER": "Hwan na ɔregye wo Akyɛdeɛ",
+        "PICK_GIFT_LABEL": "Yi abɔdeɛ mu anaa mappi a wobɛkyɛ",
+        "SEND": "Soma",
+        "REVIEW_LABEL": "Nsɛnkɔm a wode ka wo Akyɛdeɛ ho",
+        "DEFAULT_REVIEW_COMMENT": "Meda wo ase, biribiara yɛ. Mede voucher akyɛ wo sɛ akatua",
+        "RECEIVER_REQUIRED_MESSAGE": "Kyerɛw pioneer a ɔregye wo Akyɛdeɛ no Pi din",
+        "SELF_GIFT_MESSAGE": "Worentumi mfa Akyɛdeɛ mma wo ho",
+        "PAYMENT_CANCELLED_MESSAGE": "Wɔagyae Akyɛdeɛ akatua no, San sɔ hwɛ",
+        "FAILED_MESSAGE": "Akyɛdeɛ no anyɛ yie, san sɔ hwɛ",
+        "SUCCESS_MESSAGE": "Wo Akyɛdeɛ no ayɛ yie. Voucher code {voucher_code}. Wo pioneer adamfo betumi agye ne Akyɛdeɛ wɔ Map of Pi app no membership screen so a wobɛtumi akɔ hɔ wɔ url “{url}”."
+      },
+      "POPUP": {
+        "COPY": "Fa kɔ",
+        "COPIED": "Wɔafa",
+        "CLOSE": "To mu"
+      },
       "TABS": {
         "EXISTING_MEMBERSHIP": "Abɔdeɛ mu a ɛwɔ hɔ",
         "PAY_WITH_PI": "Tua Pi so",
-        "VOUCHER": "Voucher"
+        "VOUCHER": "Voucher",
+        "STACK_FILL": "Boaboa & Hyɛ Ma",
+        "GIFT": "Akyɛdeɛ"
       },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "Seisei abɔdeɛ mu akyɛdeɛ",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "Seisei abɔdeɛ mu awieeɛ da",

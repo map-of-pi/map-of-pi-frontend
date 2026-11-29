@@ -49,10 +49,43 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "العضوية",
+      "STACK_FILL": {
+        "SELECT_MEMBERSHIP_LABEL": "العضوية التي تريدها",
+        "STACKED_VOUCHERS_VALUE_LABEL": "قيمة القسائم المجمعة",
+        "FILL_BY_PAY_WITH_PI_LABEL": "الإكمال بالدفع بواسطة Pi",
+        "STACKABLE_VOUCHERS_LABEL": "قسائمك القابلة للتجميع",
+        "NO_VOUCHERS_MESSAGE": "ليس لديك أي قسائم، استخدم علامة تبويب أخرى",
+        "NO_STACKABLE_VOUCHERS_MESSAGE": "ليس لديك أي قسائم قابلة للتجميع، استخدم علامة تبويب القسيمة لاسترداد قسائم Triple Gold",
+        "EXPIRES_LABEL": "تنتهي في {date}",
+        "NO_EXPIRY_LABEL": "بدون انتهاء",
+        "PAYMENT_CANCELLED_MESSAGE": "تم إلغاء الدفع",
+        "MEMBERSHIP_ACTIVATED_MESSAGE": "تم تفعيل عضوية جديدة",
+        "REDEEM_FAILED_MESSAGE": "فشل الاسترداد، يرجى المحاولة مرة أخرى"
+      },
+      "GIFT": {
+        "RECEIVER_LABEL": "الرائد",
+        "RECEIVER_PLACEHOLDER": "من سيستلم هديتك",
+        "PICK_GIFT_LABEL": "اختر العضوية أو mappi لإهدائها",
+        "SEND": "إرسال",
+        "REVIEW_LABEL": "التقييم المرسل مع هديتك",
+        "DEFAULT_REVIEW_COMMENT": "شكرًا لك، كل شيء جيد. لقد أهديتك قسيمة كمكافأة",
+        "RECEIVER_REQUIRED_MESSAGE": "أدخل اسم مستخدم Pi للرائد الذي سيستلم هديتك",
+        "SELF_GIFT_MESSAGE": "لا يمكنك إرسال هدية لنفسك",
+        "PAYMENT_CANCELLED_MESSAGE": "تم إلغاء دفع الهدية، حاول مرة أخرى",
+        "FAILED_MESSAGE": "فشلت الهدية، يرجى المحاولة مرة أخرى",
+        "SUCCESS_MESSAGE": "تم إرسال هديتك بنجاح. رمز القسيمة {voucher_code}. يمكن لصديقك الرائد استرداد هديته في شاشة العضوية في تطبيق Map of Pi على الرابط “{url}”."
+      },
+      "POPUP": {
+        "COPY": "نسخ",
+        "COPIED": "تم النسخ",
+        "CLOSE": "إغلاق"
+      },
       "TABS": {
         "EXISTING_MEMBERSHIP": "العضوية الحالية",
         "PAY_WITH_PI": "الدفع بواسطة Pi",
-        "VOUCHER": "قسيمة"
+        "VOUCHER": "قسيمة",
+        "STACK_FILL": "التجميع والإكمال",
+        "GIFT": "هدية"
       },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "فئة العضوية الحالية",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "تاريخ انتهاء العضوية الحالية",

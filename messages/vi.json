@@ -49,10 +49,43 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "Tư cách thành viên",
+      "STACK_FILL": {
+        "SELECT_MEMBERSHIP_LABEL": "Tư cách thành viên bạn muốn",
+        "STACKED_VOUCHERS_VALUE_LABEL": "Giá trị voucher đã gộp",
+        "FILL_BY_PAY_WITH_PI_LABEL": "Bù bằng thanh toán Pi",
+        "STACKABLE_VOUCHERS_LABEL": "Voucher có thể gộp của bạn",
+        "NO_VOUCHERS_MESSAGE": "Bạn không có voucher nào, hãy dùng tab khác",
+        "NO_STACKABLE_VOUCHERS_MESSAGE": "Bạn không có voucher có thể gộp, hãy dùng tab Voucher để đổi voucher Triple Gold",
+        "EXPIRES_LABEL": "Hết hạn {date}",
+        "NO_EXPIRY_LABEL": "Không hết hạn",
+        "PAYMENT_CANCELLED_MESSAGE": "Thanh toán đã bị hủy",
+        "MEMBERSHIP_ACTIVATED_MESSAGE": "Đã kích hoạt tư cách thành viên mới",
+        "REDEEM_FAILED_MESSAGE": "Đổi thất bại, vui lòng thử lại"
+      },
+      "GIFT": {
+        "RECEIVER_LABEL": "Pioneer",
+        "RECEIVER_PLACEHOLDER": "Ai sẽ nhận quà của bạn",
+        "PICK_GIFT_LABEL": "Chọn tư cách thành viên hoặc mappi để tặng",
+        "SEND": "Gửi",
+        "REVIEW_LABEL": "Đánh giá gửi kèm quà của bạn",
+        "DEFAULT_REVIEW_COMMENT": "Cảm ơn bạn, mọi thứ đều tốt. Tôi đã tặng bạn một voucher như phần thưởng",
+        "RECEIVER_REQUIRED_MESSAGE": "Nhập tên người dùng Pi của pioneer nhận quà của bạn",
+        "SELF_GIFT_MESSAGE": "Bạn không thể tự gửi quà cho mình",
+        "PAYMENT_CANCELLED_MESSAGE": "Thanh toán quà tặng đã bị hủy, hãy thử lại",
+        "FAILED_MESSAGE": "Gửi quà thất bại, vui lòng thử lại",
+        "SUCCESS_MESSAGE": "Quà của bạn đã được gửi thành công. Mã voucher {voucher_code}. Bạn pioneer của bạn có thể đổi quà trong màn hình thành viên của ứng dụng Map of Pi tại url “{url}”."
+      },
+      "POPUP": {
+        "COPY": "Sao chép",
+        "COPIED": "Đã sao chép",
+        "CLOSE": "Đóng"
+      },
       "TABS": {
         "EXISTING_MEMBERSHIP": "Tư cách thành viên hiện tại",
         "PAY_WITH_PI": "Thanh toán bằng Pi",
-        "VOUCHER": "Voucher"
+        "VOUCHER": "Voucher",
+        "STACK_FILL": "Gộp & Bù",
+        "GIFT": "Quà tặng"
       },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "Hạng thành viên hiện tại",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "Ngày kết thúc tư cách thành viên hiện tại",

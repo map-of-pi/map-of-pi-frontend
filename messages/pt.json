@@ -49,10 +49,43 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "Adesão",
+      "STACK_FILL": {
+        "SELECT_MEMBERSHIP_LABEL": "Adesão desejada",
+        "STACKED_VOUCHERS_VALUE_LABEL": "Valor dos vouchers acumulados",
+        "FILL_BY_PAY_WITH_PI_LABEL": "Completar com pagamento em Pi",
+        "STACKABLE_VOUCHERS_LABEL": "Seus vouchers acumuláveis",
+        "NO_VOUCHERS_MESSAGE": "Você não tem vouchers, use outra aba",
+        "NO_STACKABLE_VOUCHERS_MESSAGE": "Você não tem vouchers acumuláveis, use a aba Voucher para resgatar vouchers Triple Gold",
+        "EXPIRES_LABEL": "Expira em {date}",
+        "NO_EXPIRY_LABEL": "Sem expiração",
+        "PAYMENT_CANCELLED_MESSAGE": "O pagamento foi cancelado",
+        "MEMBERSHIP_ACTIVATED_MESSAGE": "Nova adesão ativada",
+        "REDEEM_FAILED_MESSAGE": "O resgate falhou, tente novamente"
+      },
+      "GIFT": {
+        "RECEIVER_LABEL": "Pioneiro",
+        "RECEIVER_PLACEHOLDER": "Quem vai receber o seu presente",
+        "PICK_GIFT_LABEL": "Escolha a adesão ou mappi para presentear",
+        "SEND": "Enviar",
+        "REVIEW_LABEL": "Avaliação enviada com o seu presente",
+        "DEFAULT_REVIEW_COMMENT": "Obrigado, está tudo bem. Presenteei você com um voucher como recompensa",
+        "RECEIVER_REQUIRED_MESSAGE": "Digite o nome de usuário Pi do pioneiro que vai receber o seu presente",
+        "SELF_GIFT_MESSAGE": "Você não pode enviar um presente para si mesmo",
+        "PAYMENT_CANCELLED_MESSAGE": "Pagamento do presente cancelado, tente novamente",
+        "FAILED_MESSAGE": "O presente falhou, tente novamente",
+        "SUCCESS_MESSAGE": "Seu presente foi enviado com sucesso. Código do voucher {voucher_code}. Seu amigo pioneiro pode resgatar o presente na tela de adesão do app Map of Pi, acessível na url “{url}”."
+      },
+      "POPUP": {
+        "COPY": "Copiar",
+        "COPIED": "Copiado",
+        "CLOSE": "Fechar"
+      },
       "TABS": {
         "EXISTING_MEMBERSHIP": "Adesão atual",
         "PAY_WITH_PI": "Pagar com Pi",
-        "VOUCHER": "Voucher"
+        "VOUCHER": "Voucher",
+        "STACK_FILL": "Acumular & Completar",
+        "GIFT": "Presente"
       },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "Classe de adesão atual",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "Data de fim da adesão atual",

@@ -49,10 +49,43 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "Ƙungiya",
+      "STACK_FILL": {
+        "SELECT_MEMBERSHIP_LABEL": "Ƙungiyar da kake so",
+        "STACKED_VOUCHERS_VALUE_LABEL": "Darajar voucher da aka tara",
+        "FILL_BY_PAY_WITH_PI_LABEL": "Cika da biyan Pi",
+        "STACKABLE_VOUCHERS_LABEL": "Voucher ɗinka da za a iya tarawa",
+        "NO_VOUCHERS_MESSAGE": "Ba ka da wani voucher, yi amfani da wani tab",
+        "NO_STACKABLE_VOUCHERS_MESSAGE": "Ba ka da voucher da za a iya tarawa, yi amfani da tab ɗin Voucher don karɓar voucher na Triple Gold",
+        "EXPIRES_LABEL": "Zai ƙare {date}",
+        "NO_EXPIRY_LABEL": "Ba ya ƙarewa",
+        "PAYMENT_CANCELLED_MESSAGE": "An soke biyan kuɗin",
+        "MEMBERSHIP_ACTIVATED_MESSAGE": "An kunna sabuwar ƙungiya",
+        "REDEEM_FAILED_MESSAGE": "Karɓa ya kasa, sake gwadawa"
+      },
+      "GIFT": {
+        "RECEIVER_LABEL": "Pioneer",
+        "RECEIVER_PLACEHOLDER": "Wa zai karɓi Kyautarka",
+        "PICK_GIFT_LABEL": "Zaɓi ƙungiya ko mappi don bayarwa",
+        "SEND": "Aika",
+        "REVIEW_LABEL": "Bitar da aka bayar tare da Kyautarka",
+        "DEFAULT_REVIEW_COMMENT": "Na gode, komai yana da kyau. Na ba ka voucher a matsayin lada",
+        "RECEIVER_REQUIRED_MESSAGE": "Shigar da sunan mai amfani na Pi na pioneer da zai karɓi Kyautarka",
+        "SELF_GIFT_MESSAGE": "Ba za ka iya aika Kyauta ga kanka ba",
+        "PAYMENT_CANCELLED_MESSAGE": "An soke biyan Kyauta, Sake gwadawa",
+        "FAILED_MESSAGE": "Kyautar ta kasa, sake gwadawa",
+        "SUCCESS_MESSAGE": "Kyautarka ta yi nasara. Lambar voucher {voucher_code}. Abokinka pioneer zai iya karɓar Kyautarsa a shafin ƙungiya na manhajar Map of Pi a url “{url}”."
+      },
+      "POPUP": {
+        "COPY": "Kwafa",
+        "COPIED": "An kwafa",
+        "CLOSE": "Rufe"
+      },
       "TABS": {
         "EXISTING_MEMBERSHIP": "Ƙungiya ta Yanzu",
         "PAY_WITH_PI": "Biya da Pi",
-        "VOUCHER": "Voucher"
+        "VOUCHER": "Voucher",
+        "STACK_FILL": "Tara & Cika",
+        "GIFT": "Kyauta"
       },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "Ajin ƙungiya na yanzu",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "Ranar ƙarewar ƙungiya ta yanzu",

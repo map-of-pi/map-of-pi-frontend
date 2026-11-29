@@ -1,6 +1,6 @@
 import axios from "axios";
 import axiosClient from "@/config/client";
-import { IMembership, IVoucher, MembershipClassType } from "@/constants/types";
+import { IGift, IMembership, IVoucher, MembershipClassType } from "@/constants/types";
 import logger from "../../logger.config.mjs"
 import { getApiError } from "@/utils/getApiError";
 
@@ -111,5 +111,76 @@ export const addVoucher = async (body: {
       success: false,
       error: message
     };
+  }
+};
+
+export interface IVoucherStackResult {
+  success: boolean;
+  membership?: IMembership;
+  cost?: number;
+  stacked_value?: number;
+  fill?: number;
+  error?: string;
+}
+
+// Redeem a fully-covered voucher stack (Stack & Fill with no Pay with Pi fill)
+export const redeemVoucherStack = async (
+  voucher_ids: string[],
+  membership_class: MembershipClassType
+): Promise<IVoucherStackResult> => {
+  try {
+    logger.info('Redeeming voucher stack');
+    const response = await axiosClient.post("/voucher/stack-redeem", { voucher_ids, membership_class });
+    return response.data;
+  } catch (error) {
+    const message = getApiError(error, "Unexpected error redeeming vouchers. Please try again later.");
+    logger.error('Redeem voucher stack encountered an error:', message);
+    return { success: false, error: message };
+  }
+};
+
+export interface IGiftResult {
+  success: boolean;
+  gift?: IGift;
+  error?: string;
+}
+
+// Create a pending gift; the Gift Pi payment references the returned gift _id
+export const createGift = async (body: {
+  receiver_username: string,
+  membership_class: MembershipClassType,
+  rating: number,
+  comment: string,
+  image?: File | null,
+}): Promise<IGiftResult> => {
+  try {
+    logger.info('Creating gift');
+    const formData = new FormData();
+    formData.append('receiver_username', body.receiver_username);
+    formData.append('membership_class', body.membership_class);
+    formData.append('rating', String(body.rating));
+    formData.append('comment', body.comment);
+    if (body.image) formData.append('image', body.image);
+
+    const response = await axiosClient.post("/voucher/gift", formData, {
+      headers: { 'Content-Type': 'multipart/form-data' },
+    });
+    return response.data;
+  } catch (error) {
+    const message = getApiError(error, "Unexpected error creating gift. Please try again later.");
+    logger.error('Create gift encountered an error:', message);
+    return { success: false, error: message };
+  }
+};
+
+// Fetch a gift created by the current user (its voucher code is set once the payment completes)
+export const fetchGift = async (gift_id: string): Promise<IGiftResult> => {
+  try {
+    const response = await axiosClient.get(`/voucher/gift/${gift_id}`);
+    return response.data;
+  } catch (error) {
+    const message = getApiError(error, "Unexpected error getting gift. Please try again later.");
+    logger.error('Fetch gift encountered an error:', message);
+    return { success: false, error: message };
   }
 };

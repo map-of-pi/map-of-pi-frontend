@@ -49,10 +49,43 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "Adhésion",
+      "STACK_FILL": {
+        "SELECT_MEMBERSHIP_LABEL": "Adhésion souhaitée",
+        "STACKED_VOUCHERS_VALUE_LABEL": "Valeur des bons cumulés",
+        "FILL_BY_PAY_WITH_PI_LABEL": "Complément par paiement en Pi",
+        "STACKABLE_VOUCHERS_LABEL": "Vos bons cumulables",
+        "NO_VOUCHERS_MESSAGE": "Vous n'avez aucun bon, utilisez un autre onglet",
+        "NO_STACKABLE_VOUCHERS_MESSAGE": "Vous n'avez aucun bon cumulable, utilisez l'onglet Bon pour utiliser les bons Triple Gold",
+        "EXPIRES_LABEL": "Expire le {date}",
+        "NO_EXPIRY_LABEL": "Pas d'expiration",
+        "PAYMENT_CANCELLED_MESSAGE": "Le paiement a été annulé",
+        "MEMBERSHIP_ACTIVATED_MESSAGE": "Nouvelle adhésion activée",
+        "REDEEM_FAILED_MESSAGE": "L'utilisation a échoué, veuillez réessayer"
+      },
+      "GIFT": {
+        "RECEIVER_LABEL": "Pioneer",
+        "RECEIVER_PLACEHOLDER": "Qui reçoit votre cadeau",
+        "PICK_GIFT_LABEL": "Choisissez l'adhésion ou le mappi à offrir",
+        "SEND": "Envoyer",
+        "REVIEW_LABEL": "Avis envoyé avec votre cadeau",
+        "DEFAULT_REVIEW_COMMENT": "Merci, tout va bien. Je vous ai offert un bon en récompense",
+        "RECEIVER_REQUIRED_MESSAGE": "Saisissez le nom d'utilisateur Pi du Pioneer qui reçoit votre cadeau",
+        "SELF_GIFT_MESSAGE": "Vous ne pouvez pas vous offrir un cadeau",
+        "PAYMENT_CANCELLED_MESSAGE": "Paiement du cadeau annulé, réessayez",
+        "FAILED_MESSAGE": "Le cadeau a échoué, veuillez réessayer",
+        "SUCCESS_MESSAGE": "Votre cadeau a réussi. Code du bon {voucher_code}. Votre ami Pioneer peut utiliser son cadeau dans l'écran d'adhésion de l'app Map of Pi accessible à l'url “{url}”."
+      },
+      "POPUP": {
+        "COPY": "Copier",
+        "COPIED": "Copié",
+        "CLOSE": "Fermer"
+      },
       "TABS": {
         "EXISTING_MEMBERSHIP": "Adhésion actuelle",
         "PAY_WITH_PI": "Payer avec Pi",
-        "VOUCHER": "Bon"
+        "VOUCHER": "Bon",
+        "STACK_FILL": "Cumuler & Compléter",
+        "GIFT": "Cadeau"
       },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "Classe d’adhésion actuelle",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "Date de fin d’adhésion actuelle",

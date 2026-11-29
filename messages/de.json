@@ -50,10 +50,43 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "Mitgliedschaft",
+      "STACK_FILL": {
+        "SELECT_MEMBERSHIP_LABEL": "Gewünschte Mitgliedschaft",
+        "STACKED_VOUCHERS_VALUE_LABEL": "Wert der gestapelten Gutscheine",
+        "FILL_BY_PAY_WITH_PI_LABEL": "Auffüllen mit Pi-Zahlung",
+        "STACKABLE_VOUCHERS_LABEL": "Deine stapelbaren Gutscheine",
+        "NO_VOUCHERS_MESSAGE": "Du hast keine Gutscheine, nutze einen anderen Tab",
+        "NO_STACKABLE_VOUCHERS_MESSAGE": "Du hast keine stapelbaren Gutscheine, nutze den Gutschein-Tab, um Triple-Gold-Gutscheine einzulösen",
+        "EXPIRES_LABEL": "Läuft ab am {date}",
+        "NO_EXPIRY_LABEL": "Kein Ablaufdatum",
+        "PAYMENT_CANCELLED_MESSAGE": "Die Zahlung wurde abgebrochen",
+        "MEMBERSHIP_ACTIVATED_MESSAGE": "Neue Mitgliedschaft aktiviert",
+        "REDEEM_FAILED_MESSAGE": "Einlösung fehlgeschlagen, bitte erneut versuchen"
+      },
+      "GIFT": {
+        "RECEIVER_LABEL": "Pionier",
+        "RECEIVER_PLACEHOLDER": "Wer erhält dein Geschenk",
+        "PICK_GIFT_LABEL": "Wähle die Mitgliedschaft oder Mappi zum Verschenken",
+        "SEND": "Senden",
+        "REVIEW_LABEL": "Bewertung zu deinem Geschenk",
+        "DEFAULT_REVIEW_COMMENT": "Danke, alles ist gut. Ich habe dir einen Gutschein als Belohnung geschenkt",
+        "RECEIVER_REQUIRED_MESSAGE": "Gib den Pi-Benutzernamen des Pioniers ein, der dein Geschenk erhält",
+        "SELF_GIFT_MESSAGE": "Du kannst dir selbst kein Geschenk senden",
+        "PAYMENT_CANCELLED_MESSAGE": "Geschenkzahlung abgebrochen, versuche es erneut",
+        "FAILED_MESSAGE": "Geschenk fehlgeschlagen, bitte erneut versuchen",
+        "SUCCESS_MESSAGE": "Dein Geschenk war erfolgreich. Gutscheincode {voucher_code}. Dein Pionier-Freund kann sein Geschenk im Mitgliedschaftsbereich der Map of Pi App unter der URL “{url}” einlösen."
+      },
+      "POPUP": {
+        "COPY": "Kopieren",
+        "COPIED": "Kopiert",
+        "CLOSE": "Schließen"
+      },
       "TABS": {
         "EXISTING_MEMBERSHIP": "Bestehende Mitgliedschaft",
         "PAY_WITH_PI": "Mit Pi bezahlen",
-        "VOUCHER": "Gutschein"
+        "VOUCHER": "Gutschein",
+        "STACK_FILL": "Stapeln & Auffüllen",
+        "GIFT": "Geschenk"
       },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "Aktuelle Mitgliedsklasse",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "Enddatum der aktuellen Mitgliedschaft",
