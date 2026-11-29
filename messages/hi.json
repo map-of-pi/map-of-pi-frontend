@@ -99,8 +99,7 @@
         "ADD": "जोड़ें",
         "REMOVE": "हटाएँ",
         "LIST_OF_ADMINS": "एडमिन की सूची:",
-        "ADMIN_ADDED": "एडमिन सफलतापूर्वक जोड़ा गया।",
-        "ADMIN_REMOVED": "एडमिन सफलतापूर्वक हटाया गया।",
+        "ADMIN_TABLE_UPDATED": "एडमिन तालिका अपडेट की गई",
         "PIONEER_NOT_ADMIN": "Pioneer एडमिन नहीं है।",
         "FETCH_ADMINS_ERROR": "एडमिन की सूची प्राप्त नहीं की जा सकी।",
         "ADD_ADMIN_ERROR": "एडमिन को जोड़ा नहीं जा सका।",
@@ -125,6 +124,7 @@
         "ADD_VOUCHER_ERROR": "वाउचर जोड़ने में त्रुटि",
         "PIONEER_NOT_FOUND": "पायनियर {pioneer} Map of Pi का उपयोगकर्ता नहीं है।",
         "VERIFY_PIONEER_ERROR": "पायनियर का सत्यापन नहीं हो सका। कृपया पुनः प्रयास करें।",
+        "DUPLICATE_UNUSED_VOUCHER": "इस पायनियर के पास यह वाउचर पहले से है, और यह अप्रयुक्त है।",
         "LOAD_MEMBERSHIP_ERROR": "Membership डेटा लोड नहीं किया जा सका",
         "SAVE": "Save"
       },

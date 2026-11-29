@@ -99,8 +99,7 @@
         "ADD": "Lê zêde bike",
         "REMOVE": "Rake",
         "LIST_OF_ADMINS": "Lîsteya adminan:",
-        "ADMIN_ADDED": "Admin bi serkeftî hate zêdekirin.",
-        "ADMIN_REMOVED": "Admin bi serkeftî hate rakirin.",
+        "ADMIN_TABLE_UPDATED": "Admin table updated",
         "PIONEER_NOT_ADMIN": "Pioneer ne admin e.",
         "FETCH_ADMINS_ERROR": "Admin nehatin wergirtin.",
         "ADD_ADMIN_ERROR": "Admin nehat zêdekirin.",
@@ -125,6 +124,7 @@
         "ADD_VOUCHER_ERROR": "Di zêdekirina voucherê de çewtî çêbû",
         "PIONEER_NOT_FOUND": "Pioneer {pioneer} is not a Map of Pi user.",
         "VERIFY_PIONEER_ERROR": "Unable to verify the Pioneer. Please try again.",
+        "DUPLICATE_UNUSED_VOUCHER": "This pioneer already has this voucher, and it's unused.",
         "LOAD_MEMBERSHIP_ERROR": "Daneyên Membership nehatin barkirin",
         "SAVE": "Save"
       },

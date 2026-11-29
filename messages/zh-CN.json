@@ -99,8 +99,7 @@
         "ADD": "添加",
         "REMOVE": "移除",
         "LIST_OF_ADMINS": "管理员列表：",
-        "ADMIN_ADDED": "管理员添加成功。",
-        "ADMIN_REMOVED": "管理员移除成功。",
+        "ADMIN_TABLE_UPDATED": "管理员列表已更新",
         "PIONEER_NOT_ADMIN": "Pioneer 不是管理员。",
         "FETCH_ADMINS_ERROR": "无法获取管理员列表。",
         "ADD_ADMIN_ERROR": "无法添加管理员。",
@@ -125,6 +124,7 @@
         "ADD_VOUCHER_ERROR": "添加优惠券时出错",
         "PIONEER_NOT_FOUND": "先锋 {pioneer} 不是 Map of Pi 用户。",
         "VERIFY_PIONEER_ERROR": "无法验证先锋，请重试。",
+        "DUPLICATE_UNUSED_VOUCHER": "该先锋已拥有此优惠券，且尚未使用。",
         "LOAD_MEMBERSHIP_ERROR": "无法加载 Membership 数据",
         "SAVE": "Save"
       },

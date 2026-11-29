@@ -99,8 +99,7 @@
         "ADD": "Ajouter",
         "REMOVE": "Supprimer",
         "LIST_OF_ADMINS": "Liste des administrateurs :",
-        "ADMIN_ADDED": "Administrateur ajouté avec succès.",
-        "ADMIN_REMOVED": "Administrateur supprimé avec succès.",
+        "ADMIN_TABLE_UPDATED": "Table des administrateurs mise à jour",
         "PIONEER_NOT_ADMIN": "Pioneer n'est pas administrateur.",
         "FETCH_ADMINS_ERROR": "Impossible de récupérer les administrateurs.",
         "ADD_ADMIN_ERROR": "Impossible d'ajouter l'administrateur.",
@@ -125,6 +124,7 @@
         "ADD_VOUCHER_ERROR": "Erreur lors de l'ajout du bon",
         "PIONEER_NOT_FOUND": "Le Pioneer {pioneer} n'est pas un utilisateur de Map of Pi.",
         "VERIFY_PIONEER_ERROR": "Impossible de vérifier le Pioneer. Veuillez réessayer.",
+        "DUPLICATE_UNUSED_VOUCHER": "Ce Pioneer possède déjà ce bon, et il n'est pas utilisé.",
         "LOAD_MEMBERSHIP_ERROR": "Échec du chargement des données Membership",
         "SAVE": "Save"
       },

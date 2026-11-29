@@ -99,8 +99,7 @@
         "ADD": "Add",
         "REMOVE": "Remove",
         "LIST_OF_ADMINS": "List of admins:",
-        "ADMIN_ADDED": "Admin added successfully.",
-        "ADMIN_REMOVED": "Admin removed successfully.",
+        "ADMIN_TABLE_UPDATED": "Admin table updated",
         "PIONEER_NOT_ADMIN": "Pioneer is not an admin.",
         "FETCH_ADMINS_ERROR": "Unable to fetch admins.",
         "ADD_ADMIN_ERROR": "Unable to add admin.",
@@ -125,6 +124,7 @@
         "ADD_VOUCHER_ERROR": "Error adding voucher",
         "PIONEER_NOT_FOUND": "Pioneer {pioneer} is not a Map of Pi user.",
         "VERIFY_PIONEER_ERROR": "Unable to verify the Pioneer. Please try again.",
+        "DUPLICATE_UNUSED_VOUCHER": "This pioneer already has this voucher, and it's unused.",
         "LOAD_MEMBERSHIP_ERROR": "Failed to load Membership data",
         "SAVE": "Save"
       },

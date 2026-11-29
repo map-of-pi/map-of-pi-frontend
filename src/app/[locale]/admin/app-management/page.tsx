@@ -21,7 +21,7 @@ import { Input } from '@/components/shared/Forms/Inputs/Inputs';
 import { Button } from '@/components/shared/Forms/Buttons/Buttons';
 import { AppContext } from '../../../../../context/AppContextProvider';
 import { fetchMembershipList } from "@/services/membershipApi"
-import { addVoucher } from '@/services/voucherApi';
+import { addVoucher, checkUnusedDuplicateVoucher } from '@/services/voucherApi';
 import { 
   getAppManagers, 
   addAppManager, 
@@ -303,7 +303,7 @@ const AdminRegisterTab = ({
           return exists ? prev : [...prev, result.data];
         });
         setPiUsernameInput("");
-        showAlert(t('SCREEN.APP_MANAGEMENT.ADMIN_REGISTER.ADMIN_ADDED'));
+        showAlert(t('SCREEN.APP_MANAGEMENT.ADMIN_REGISTER.ADMIN_TABLE_UPDATED'));
       }
     } catch (error: any) {
       setNotificationMessage(
@@ -342,7 +342,8 @@ const AdminRegisterTab = ({
         );
 
         setPiUsernameInput("");
-        showAlert(result.message || t('SCREEN.APP_MANAGEMENT.ADMIN_REGISTER.ADMIN_REMOVED'));
+        // Spec: both Add and Remove show "Admin table updated" in the navbar for 5s.
+        showAlert(t('SCREEN.APP_MANAGEMENT.ADMIN_REGISTER.ADMIN_TABLE_UPDATED'));
       }
     } catch (error: any) {
       setNotificationMessage(
@@ -471,6 +472,7 @@ const AddVouchersTab = ({
 
     // Every check must pass before confirming, including that the Pioneer exists.
     const pioneerUsername = recipient.trim();
+    let hasUnusedDuplicate = false;
     setIsSaveLoading(true);
     try {
       const pioneer = await verifyPioneer(pioneerUsername);
@@ -480,6 +482,18 @@ const AddVouchersTab = ({
         return;
       }
       setVerifiedRecipient(pioneer.pi_username);
+
+      // Spec: warn (without blocking) if the same unused, unexpired voucher already
+      // exists. If the check itself fails, still allow confirming, just without the note.
+      try {
+        hasUnusedDuplicate = await checkUnusedDuplicateVoucher({
+          pi_username: pioneer.pi_username,
+          voucher_code: voucherCode.trim(),
+          membership_class: selectedMembership,
+        });
+      } catch {
+        hasUnusedDuplicate = false;
+      }
     } catch {
       setNotificationMessage(t('SCREEN.APP_MANAGEMENT.ADD_VOUCHER.VERIFY_PIONEER_ERROR'));
       setShowNotification(true);
@@ -491,15 +505,21 @@ const AddVouchersTab = ({
     const validUntil = addDays(new Date(), days);
     const tierLabel = membershipList.find(t => t.value === selectedMembership)?.value ?? selectedMembership;
 
-    setDialogueMessage(t('SCREEN.APP_MANAGEMENT.ADD_VOUCHER.CONFIRM_MESSAGE', {
+    const confirmMessage = t('SCREEN.APP_MANAGEMENT.ADD_VOUCHER.CONFIRM_MESSAGE', {
       tier: tierLabel,
       voucherCode,
       pioneer: pioneerUsername,
       validUntil: formatDateTime(validUntil),
       days,
       daysLabel: t(`SCREEN.APP_MANAGEMENT.ADD_VOUCHER.${days === 1 ? 'DAY' : 'DAYS'}`),
-    }));
-    setShowConfirmDialog(true);    
+    });
+
+    setDialogueMessage(
+      hasUnusedDuplicate
+        ? `${confirmMessage}\n\n${t('SCREEN.APP_MANAGEMENT.ADD_VOUCHER.DUPLICATE_UNUSED_VOUCHER')}`
+        : confirmMessage
+    );
+    setShowConfirmDialog(true);
   };
 
   const handleConfirm = async () => {
