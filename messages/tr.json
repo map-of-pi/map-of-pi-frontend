@@ -137,8 +137,7 @@
         "ADD": "Ekle",
         "REMOVE": "Kaldır",
         "LIST_OF_ADMINS": "Yönetici listesi:",
-        "ADMIN_ADDED": "Yönetici başarıyla eklendi.",
-        "ADMIN_REMOVED": "Yönetici başarıyla kaldırıldı.",
+        "ADMIN_TABLE_UPDATED": "Yönetici tablosu güncellendi",
         "PIONEER_NOT_ADMIN": "Pioneer bir yönetici değil.",
         "FETCH_ADMINS_ERROR": "Yöneticiler alınamadı.",
         "ADD_ADMIN_ERROR": "Yönetici eklenemedi.",
@@ -163,6 +162,7 @@
         "ADD_VOUCHER_ERROR": "Kupon eklenirken hata oluştu",
         "PIONEER_NOT_FOUND": "Pioneer {pioneer} bir Map of Pi kullanıcısı değil.",
         "VERIFY_PIONEER_ERROR": "Pioneer doğrulanamadı. Lütfen tekrar deneyin.",
+        "DUPLICATE_UNUSED_VOUCHER": "Bu Pioneer bu kupona zaten sahip ve henüz kullanılmadı.",
         "LOAD_MEMBERSHIP_ERROR": "Membership verileri yüklenemedi",
         "SAVE": "Save"
       },
@@ -475,6 +475,7 @@
     "CONFIRM_DELETE": "Bu öğeyi gerçekten silmek istiyor musunuz? Bu işlem geri alınamaz.",
     "SAVE": "Korumak",
     "CONFIRM": "Doğrulamak",
+    "CANCEL": "İptal",
     "CONFIRM_DIALOG": "Kaydedilmemiş değişiklikleriniz var. Gerçekten gitmek istiyor musun?",
     "USER_INFORMATION": {
       "PI_USERNAME_LABEL": "Pi kullanıcı adı",

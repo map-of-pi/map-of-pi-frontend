@@ -137,8 +137,7 @@
         "ADD": "Sɔ kpe ɖe eŋu",
         "REMOVE": "Ɖe ɖa",
         "LIST_OF_ADMINS": "Admin lɛ:",
-        "ADMIN_ADDED": "Admin yin kpe ɖe eŋu ganji.",
-        "ADMIN_REMOVED": "Admin yin ɖe ɖa ganji.",
+        "ADMIN_TABLE_UPDATED": "Admin table updated",
         "PIONEER_NOT_ADMIN": "Pioneer ɔ ma nyi Admin.",
         "FETCH_ADMINS_ERROR": "Ma sixu mɔ Admin lɛ.",
         "ADD_ADMIN_ERROR": "Ma sixu sɔ Admin kpe ɖe eŋu.",
@@ -163,6 +162,7 @@
         "ADD_VOUCHER_ERROR": "Vodada wá le voucher ɔ kpekpe ɖe eŋu mɛ",
         "PIONEER_NOT_FOUND": "Pioneer {pioneer} is not a Map of Pi user.",
         "VERIFY_PIONEER_ERROR": "Unable to verify the Pioneer. Please try again.",
+        "DUPLICATE_UNUSED_VOUCHER": "This pioneer already has this voucher, and it's unused.",
         "LOAD_MEMBERSHIP_ERROR": "Ma sixu xɔ Membership data ɔ",
         "SAVE": "Save"
       },
@@ -473,6 +473,7 @@
     "CONFIRM_DELETE": "A ka ganjɛwu ɖɔ a jló na súnsún nǔ élɔ́ nugbo à? Bonú è súsun nǔ élɔ́ vɔ , ye sɔ na mo à.",
     "SAVE": "Hɛn",
     "CONFIRM": "Ganmɛ",
+    "CANCEL": "Cancel",
     "CONFIRM_DIALOG": "A ɖo ɖyɔɖyɔ e ma ko hɛn ɖ'ayi ǎ lɛ. A jlo na gosin nugbo a?",
     "USER_INFORMATION": {
       "PI_USERNAME_LABEL": "Pi nyikɔ mitɔn",

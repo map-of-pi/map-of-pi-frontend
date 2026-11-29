@@ -138,8 +138,7 @@
         "ADD": "Hinzufügen",
         "REMOVE": "Entfernen",
         "LIST_OF_ADMINS": "Liste der Admins:",
-        "ADMIN_ADDED": "Admin erfolgreich hinzugefügt.",
-        "ADMIN_REMOVED": "Admin erfolgreich entfernt.",
+        "ADMIN_TABLE_UPDATED": "Admin-Tabelle aktualisiert",
         "PIONEER_NOT_ADMIN": "Pioneer ist kein Admin.",
         "FETCH_ADMINS_ERROR": "Admins konnten nicht abgerufen werden.",
         "ADD_ADMIN_ERROR": "Admin konnte nicht hinzugefügt werden.",
@@ -164,6 +163,7 @@
         "ADD_VOUCHER_ERROR": "Fehler beim Hinzufügen des Gutscheins",
         "PIONEER_NOT_FOUND": "Pioneer {pioneer} ist kein Map of Pi-Nutzer.",
         "VERIFY_PIONEER_ERROR": "Pioneer konnte nicht überprüft werden. Bitte versuche es erneut.",
+        "DUPLICATE_UNUSED_VOUCHER": "Dieser Pioneer hat diesen Gutschein bereits, und er ist unbenutzt.",
         "LOAD_MEMBERSHIP_ERROR": "Membership-Daten konnten nicht geladen werden",
         "SAVE": "Save"
       },
@@ -474,6 +474,7 @@
     "CONFIRM_DELETE": "Möchten Sie diesen Artikel wirklich löschen? Diese Aktion kann nicht rückgängig gemacht werden.",
     "SAVE": "Sparen",
     "CONFIRM": "Bestätigen",
+    "CANCEL": "Abbrechen",
     "CONFIRM_DIALOG": "Sie haben nicht gespeicherte Änderungen. Willst du wirklich gehen?",
     "USER_INFORMATION": {
       "PI_USERNAME_LABEL": "Pi-Benutzername",

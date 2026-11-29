@@ -11,9 +11,8 @@ import { useRouter } from 'next/navigation';
 import TabShuttle, { TabItem, useLiveTab } from '@/components/shared/tabShuttle/TabShuttle';
 import { 
   AdminType, 
-  AppManagerRoleType, 
-  IUser, 
-  MembershipClassType, 
+  AppManagerRoleType,
+  MembershipClassType,
   MembershipOption 
 } from '@/constants/types';
 import { StatsData, SUBHEADER } from '@/constants/mock';
@@ -22,10 +21,11 @@ import { Input } from '@/components/shared/Forms/Inputs/Inputs';
 import { Button } from '@/components/shared/Forms/Buttons/Buttons';
 import { AppContext } from '../../../../../context/AppContextProvider';
 import { fetchMembershipList } from "@/services/membershipApi"
-import { addVoucher } from '@/services/voucherApi';
+import { addVoucher, checkUnusedDuplicateVoucher } from '@/services/voucherApi';
 import { 
   getAppManagers, 
   addAppManager, 
+  authenticateAppManager,
   deleteAppManager,
   fetchSummaryStatistics,
   verifyPioneer
@@ -38,6 +38,7 @@ type TabId = typeof TAB_IDS[number];
 // Live Tab: App Management always opens on its leftmost tab
 const LIVE_TAB: TabId = 'statistics';
 const PERMANENT_ADMINS = new Set(['peejenn', 'swoocn']);
+const ADMIN_PAGE_SIZE = 100; // backend maximum per page
 
 // ─── Helpers ─────────────────────────────────────────────────────────────────
 
@@ -52,14 +53,12 @@ const addDays = (date: Date, validity_period: number): Date => {
   return expiry_date;
 }
 
-// The backend sets voucher expiry at 23:59:59 UTC and quotes it in UTC in the
-// automatic voucher review, so show the same instant in UTC, labelled as such.
+// Spec: show <month/day/year hh:mm:ss> in local time, i.e. the local equivalent
+// of the end-of-day UTC expiry the backend stores.
 const formatDateTime = (date: Date): string => {
-  return `${date.toLocaleString(undefined, {
-    month: '2-digit', day: '2-digit', year: 'numeric',
-    hour: '2-digit', minute: '2-digit', second: '2-digit',
-    timeZone: 'UTC',
-  })} UTC`;
+  const pad = (n: number) => String(n).padStart(2, '0');
+  return `${pad(date.getMonth() + 1)}/${pad(date.getDate())}/${date.getFullYear()} ` +
+    `${pad(date.getHours())}:${pad(date.getMinutes())}:${pad(date.getSeconds())}`;
 }
 
 // ---- Reusable stats table ----
@@ -238,31 +237,47 @@ const AdminRegisterTab = ({
   useEffect(() => {
     if (!currentUser || isSigningInUser) return;
 
-    loadManagers(currentUser);
+    loadManagers();
   }, [currentUser, isSigningInUser]);
 
-  const loadManagers = async (user: IUser) => {
+  // The spec requires the list to show every admin record, so fetch all pages
+  // (the backend caps each page at 100 and sorts newest first).
+  const fetchAllAppManagers = async (): Promise<AdminType[]> => {
+    const all: AdminType[] = [];
+    let page = 1;
+    let totalPages = 1;
+
+    do {
+      const result = await getAppManagers({ page, limit: ADMIN_PAGE_SIZE });
+      if (!result?.success) {
+        throw new Error(t('SCREEN.APP_MANAGEMENT.ADMIN_REGISTER.FETCH_ADMINS_ERROR'));
+      }
+      all.push(...((result.data ?? []) as AdminType[]));
+      totalPages = result.pagination?.totalPages ?? 1;
+      page += 1;
+    } while (page <= totalPages);
+
+    return all;
+  };
+
+  const loadManagers = async () => {
     setIsSaveLoading(true);
 
     try {
-      const result = await getAppManagers({
-        page: 1,
-        limit: 100,
-      });
+      // Take the current user's role from /app-managers/me, not from the list,
+      // so it never depends on which records a list page happens to contain.
+      const [allAdmins, me] = await Promise.all([
+        fetchAllAppManagers(),
+        authenticateAppManager(),
+      ]);
 
-      if (result.success) {
-        const admins: AdminType[] = result.data ?? [];
+      setAdmins(allAdmins);
 
-        setAdmins(admins);
-
-        const admin = admins.find(
-          (item) =>
-            item.pi_uid === user.pi_uid &&
-            item.username === user.pi_username
-        );
-
-        setIsPermanentAdmin(admin?.role === AppManagerRoleType.permanentAdmin)
-      }
+      const myRecord = me?.data as AdminType | undefined;
+      setIsPermanentAdmin(
+        myRecord?.role === AppManagerRoleType.permanentAdmin ||
+        (!!myRecord?.username && PERMANENT_ADMINS.has(myRecord.username))
+      );
     } catch (error: any) {
 
       setNotificationMessage(
@@ -291,7 +306,7 @@ const AdminRegisterTab = ({
           return exists ? prev : [...prev, result.data];
         });
         setPiUsernameInput("");
-        showAlert(t('SCREEN.APP_MANAGEMENT.ADMIN_REGISTER.ADMIN_ADDED'));
+        showAlert(t('SCREEN.APP_MANAGEMENT.ADMIN_REGISTER.ADMIN_TABLE_UPDATED'));
       }
     } catch (error: any) {
       setNotificationMessage(
@@ -314,7 +329,9 @@ const AdminRegisterTab = ({
     );
 
     if (!admin) {
-      showAlert(t('SCREEN.APP_MANAGEMENT.ADMIN_REGISTER.PIONEER_NOT_ADMIN'));
+      // Validation failures go in the popup (per spec), not the navbar alert.
+      setNotificationMessage(t('SCREEN.APP_MANAGEMENT.ADMIN_REGISTER.PIONEER_NOT_ADMIN'));
+      setShowNotification(true);
       return;
     }
 
@@ -328,7 +345,8 @@ const AdminRegisterTab = ({
         );
 
         setPiUsernameInput("");
-        showAlert(result.message || t('SCREEN.APP_MANAGEMENT.ADMIN_REGISTER.ADMIN_REMOVED'));
+        // Spec: both Add and Remove show "Admin table updated" in the navbar for 5s.
+        showAlert(t('SCREEN.APP_MANAGEMENT.ADMIN_REGISTER.ADMIN_TABLE_UPDATED'));
       }
     } catch (error: any) {
       setNotificationMessage(
@@ -383,7 +401,7 @@ const AdminRegisterTab = ({
 
       <h1 className="font-bold mb-2">{t('SCREEN.APP_MANAGEMENT.ADMIN_REGISTER.LIST_OF_ADMINS')}</h1>
 
-      <div className="relative border border-primary rounded-lg mb-7 p-4">
+      <div className="relative border border-primary rounded-lg mb-7 p-4 max-h-[40vh] overflow-y-auto">
         <ul className="amp-admin-list">
           {admins.map((admin) => (
             <li
@@ -457,6 +475,7 @@ const AddVouchersTab = ({
 
     // Every check must pass before confirming, including that the Pioneer exists.
     const pioneerUsername = recipient.trim();
+    let hasUnusedDuplicate = false;
     setIsSaveLoading(true);
     try {
       const pioneer = await verifyPioneer(pioneerUsername);
@@ -466,6 +485,18 @@ const AddVouchersTab = ({
         return;
       }
       setVerifiedRecipient(pioneer.pi_username);
+
+      // Spec: warn (without blocking) if the same unused, unexpired voucher already
+      // exists. If the check itself fails, still allow confirming, just without the note.
+      try {
+        hasUnusedDuplicate = await checkUnusedDuplicateVoucher({
+          pi_username: pioneer.pi_username,
+          voucher_code: voucherCode.trim(),
+          membership_class: selectedMembership,
+        });
+      } catch {
+        hasUnusedDuplicate = false;
+      }
     } catch {
       setNotificationMessage(t('SCREEN.APP_MANAGEMENT.ADD_VOUCHER.VERIFY_PIONEER_ERROR'));
       setShowNotification(true);
@@ -477,15 +508,21 @@ const AddVouchersTab = ({
     const validUntil = addDays(new Date(), days);
     const tierLabel = membershipList.find(t => t.value === selectedMembership)?.value ?? selectedMembership;
 
-    setDialogueMessage(t('SCREEN.APP_MANAGEMENT.ADD_VOUCHER.CONFIRM_MESSAGE', {
+    const confirmMessage = t('SCREEN.APP_MANAGEMENT.ADD_VOUCHER.CONFIRM_MESSAGE', {
       tier: tierLabel,
       voucherCode,
       pioneer: pioneerUsername,
       validUntil: formatDateTime(validUntil),
       days,
       daysLabel: t(`SCREEN.APP_MANAGEMENT.ADD_VOUCHER.${days === 1 ? 'DAY' : 'DAYS'}`),
-    }));
-    setShowConfirmDialog(true);    
+    });
+
+    setDialogueMessage(
+      hasUnusedDuplicate
+        ? `${confirmMessage}\n\n${t('SCREEN.APP_MANAGEMENT.ADD_VOUCHER.DUPLICATE_UNUSED_VOUCHER')}`
+        : confirmMessage
+    );
+    setShowConfirmDialog(true);
   };
 
   const handleConfirm = async () => {
@@ -650,10 +687,12 @@ const AddVouchersTab = ({
 
       {/* Confirm popup */}
       {showConfirmDialog && (
-        <ConfirmDialogX 
-          toggle={() => setShowConfirmDialog(false)}  
+        <ConfirmDialogX
+          toggle={() => setShowConfirmDialog(false)}
           handleClicked={handleConfirm}
           message={dialogueMessage}
+          showCancel
+          centered
         />
       )}
     </div>
@@ -730,6 +769,7 @@ export default function AppManagementPage() {
         message={notificationMessage}
         showDialog={showNotification}
         setShowDialog={setShowNotification}
+        showCancel
       />
     </div>
   );

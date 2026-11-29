@@ -72,6 +72,24 @@ export const redeemVoucher = async (voucher_id: string): Promise<IVoucherRedempt
   }
 };
 
+/**
+ * Whether the Pioneer already holds an unused, unexpired voucher with the same
+ * code and reward. Informational only (duplicates are allowed); throws on failure.
+ */
+export const checkUnusedDuplicateVoucher = async (params: {
+  pi_username: string,
+  voucher_code: string,
+  membership_class: MembershipClassType,
+}): Promise<boolean> => {
+  try {
+    const response = await axiosClient.get("/voucher/unused-duplicate", { params });
+    return response.data?.exists === true;
+  } catch (error) {
+    logger.error('Unused duplicate voucher check encountered an error:', getApiError(error));
+    throw new Error(getApiError(error, "Unable to check existing vouchers."));
+  }
+};
+
 export interface IAddVoucherResult {
   success: boolean;
   voucher?: IVoucher;
