@@ -420,6 +420,7 @@
     "CONFIRM_DELETE": "정말로 이 항목을 삭제하시겠습니까? 이 작업은 취소할 수 없습니다.",
     "SAVE": "저장",
     "CONFIRM": "확인",
+    "CANCEL": "취소",
     "CONFIRM_DIALOG": "저장되지 않은 변경 사항이 있습니다. 정말 나가시겠습니까?",
     "USER_INFORMATION": {
       "PI_USERNAME_LABEL": "Pi 사용자 이름",

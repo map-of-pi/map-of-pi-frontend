@@ -420,6 +420,7 @@
     "CONFIRM_DELETE": "您確定要刪除此項目嗎？此操作無法撤銷。",
     "SAVE": "保存",
     "CONFIRM": "確認",
+    "CANCEL": "取消",
     "CONFIRM_DIALOG": "您有未保存的更改。确定要离开吗？",
     "USER_INFORMATION": {
       "PI_USERNAME_LABEL": "Pi 用户名",

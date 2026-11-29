@@ -420,6 +420,7 @@
     "CONFIRM_DELETE": "Voulez-vous vraiment supprimer cet élément? Cette action est irréversible.",
     "SAVE": "Enregistrer",
     "CONFIRM": "Confirmer",
+    "CANCEL": "Annuler",
     "CONFIRM_DIALOG": "Vos modifications ne sont pas enregistrées. Voulez-vous vraiment quitter?",
     "USER_INFORMATION": {
       "PI_USERNAME_LABEL": "Nom d'utilisateur Pi",

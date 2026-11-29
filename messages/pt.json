@@ -420,6 +420,7 @@
     "CONFIRM_DELETE": "Tem a certeza que quer eliminar este artigo? Esta ação não pode ser desfeita.",
     "SAVE": "Guardar",
     "CONFIRM": "Confirmar",
+    "CANCEL": "Cancelar",
     "CONFIRM_DIALOG": "Tem alterações não guardadas. Tem a certeza que quer sair?",
     "USER_INFORMATION": {
       "PI_USERNAME_LABEL": "Nome de utilizador Pi",

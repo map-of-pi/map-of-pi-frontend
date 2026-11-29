@@ -420,6 +420,7 @@
     "CONFIRM_DELETE": "您确定要删除此项目吗？此操作无法撤销。",
     "SAVE": "保存",
     "CONFIRM": "确认",
+    "CANCEL": "取消",
     "CONFIRM_DIALOG": "您有未保存的更改。确定要离开吗？",
     "USER_INFORMATION": {
       "PI_USERNAME_LABEL": "Pi 用户名",

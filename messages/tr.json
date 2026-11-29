@@ -422,6 +422,7 @@
     "CONFIRM_DELETE": "Bu öğeyi gerçekten silmek istiyor musunuz? Bu işlem geri alınamaz.",
     "SAVE": "Korumak",
     "CONFIRM": "Doğrulamak",
+    "CANCEL": "İptal",
     "CONFIRM_DIALOG": "Kaydedilmemiş değişiklikleriniz var. Gerçekten gitmek istiyor musun?",
     "USER_INFORMATION": {
       "PI_USERNAME_LABEL": "Pi kullanıcı adı",
