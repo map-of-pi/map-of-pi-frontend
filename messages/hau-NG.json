@@ -99,8 +99,7 @@
         "ADD": "Ƙara",
         "REMOVE": "Cire",
         "LIST_OF_ADMINS": "Jerin admins:",
-        "ADMIN_ADDED": "An ƙara admin cikin nasara.",
-        "ADMIN_REMOVED": "An cire admin cikin nasara.",
+        "ADMIN_TABLE_UPDATED": "Admin table updated",
         "PIONEER_NOT_ADMIN": "Pioneer ba admin ba ne.",
         "FETCH_ADMINS_ERROR": "Ba a iya samun jerin admins ba.",
         "ADD_ADMIN_ERROR": "Ba a iya ƙara admin ba.",
@@ -125,6 +124,7 @@
         "ADD_VOUCHER_ERROR": "An sami kuskure wajen ƙara voucher",
         "PIONEER_NOT_FOUND": "Pioneer {pioneer} is not a Map of Pi user.",
         "VERIFY_PIONEER_ERROR": "Unable to verify the Pioneer. Please try again.",
+        "DUPLICATE_UNUSED_VOUCHER": "This pioneer already has this voucher, and it's unused.",
         "LOAD_MEMBERSHIP_ERROR": "An kasa loda bayanan Membership",
         "SAVE": "Save"
       },
@@ -420,6 +420,7 @@
     "CONFIRM_DELETE": "Shin da gaske kake son share wannan abu? Wannan aiki ba zai iya dawowa ba.",
     "SAVE": "Ajiye",
     "CONFIRM": "Tabbatar",
+    "CANCEL": "Cancel",
     "CONFIRM_DIALOG": "Kuna da canje-canje marasa ajiya. Da gaske kuna son barin?",
     "USER_INFORMATION": {
       "PI_USERNAME_LABEL": "Sunan mai amfani na Pi",

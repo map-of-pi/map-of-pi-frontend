@@ -99,8 +99,7 @@
         "ADD": "Fa ka ho",
         "REMOVE": "Yi fi hɔ",
         "LIST_OF_ADMINS": "Admin ahorow:",
-        "ADMIN_ADDED": "Wɔde Admin no aka ho yiye.",
-        "ADMIN_REMOVED": "Wɔayi Admin no afi hɔ yiye.",
+        "ADMIN_TABLE_UPDATED": "Admin table updated",
         "PIONEER_NOT_ADMIN": "Pioneer no nyɛ Admin.",
         "FETCH_ADMINS_ERROR": "Antumi annya Admin ahorow no.",
         "ADD_ADMIN_ERROR": "Antumi amfa Admin no anka ho.",
@@ -125,6 +124,7 @@
         "ADD_VOUCHER_ERROR": "Mfomso bae bere a wɔde voucher no reka ho",
         "PIONEER_NOT_FOUND": "Pioneer {pioneer} is not a Map of Pi user.",
         "VERIFY_PIONEER_ERROR": "Unable to verify the Pioneer. Please try again.",
+        "DUPLICATE_UNUSED_VOUCHER": "This pioneer already has this voucher, and it's unused.",
         "LOAD_MEMBERSHIP_ERROR": "Antumi ankɔfa Membership data no",
         "SAVE": "Save"
       },
@@ -420,6 +420,7 @@
     "CONFIRM_DELETE": "Wopɛ sɛ wopopa saa item yi? Saa nsɛm no rentumi mfa.",
     "SAVE": "Sie",
     "CONFIRM": "Kyerɛw",
+    "CANCEL": "Cancel",
     "CONFIRM_DIALOG": "Woadi nkɔmɔ a wode si ho. Wopɛ sɛ wopɛ nkɔ faako no?",
     "USER_INFORMATION": {
       "PI_USERNAME_LABEL": "Pi username",

@@ -99,8 +99,7 @@
         "ADD": "追加",
         "REMOVE": "削除",
         "LIST_OF_ADMINS": "管理者一覧:",
-        "ADMIN_ADDED": "管理者が正常に追加されました。",
-        "ADMIN_REMOVED": "管理者が正常に削除されました。",
+        "ADMIN_TABLE_UPDATED": "管理者テーブルを更新しました",
         "PIONEER_NOT_ADMIN": "Pioneerは管理者ではありません。",
         "FETCH_ADMINS_ERROR": "管理者一覧を取得できませんでした。",
         "ADD_ADMIN_ERROR": "管理者を追加できませんでした。",
@@ -125,6 +124,7 @@
         "ADD_VOUCHER_ERROR": "バウチャーの追加中にエラーが発生しました",
         "PIONEER_NOT_FOUND": "パイオニア {pioneer} は Map of Pi のユーザーではありません。",
         "VERIFY_PIONEER_ERROR": "パイオニアを確認できませんでした。もう一度お試しください。",
+        "DUPLICATE_UNUSED_VOUCHER": "このパイオニアはすでにこのバウチャーを持っており、未使用です。",
         "LOAD_MEMBERSHIP_ERROR": "Membershipデータを読み込めませんでした",
         "SAVE": "Save"
       },
@@ -420,6 +420,7 @@
     "CONFIRM_DELETE": "本当にこのアイテムを削除しますか？この操作は元に戻せません。",
     "SAVE": "保存",
     "CONFIRM": "確認",
+    "CANCEL": "キャンセル",
     "CONFIRM_DIALOG": "保存されていない変更があります。本当に離れますか？",
     "USER_INFORMATION": {
       "PI_USERNAME_LABEL": "Piユーザー名",

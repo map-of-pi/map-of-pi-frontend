@@ -99,8 +99,7 @@
         "ADD": "Tsɔ kpe ɖe eŋu",
         "REMOVE": "Ɖe le eme",
         "LIST_OF_ADMINS": "Adminwo ƒe xexlẽme:",
-        "ADMIN_ADDED": "Wotsɔ Admin la kpe ɖe eŋu dzidzedzetɔe.",
-        "ADMIN_REMOVED": "Woɖe Admin la le eme dzidzedzetɔe.",
+        "ADMIN_TABLE_UPDATED": "Admin table updated",
         "PIONEER_NOT_ADMIN": "Pioneer la menye Admin o.",
         "FETCH_ADMINS_ERROR": "Womete ŋu xɔ Adminwo ƒe xexlẽme o.",
         "ADD_ADMIN_ERROR": "Womete ŋu tsɔ Admin la kpe ɖe eŋu o.",
@@ -125,6 +124,7 @@
         "ADD_VOUCHER_ERROR": "Vodada va le voucher la tsɔtsɔ kpe ɖe eŋu me",
         "PIONEER_NOT_FOUND": "Pioneer {pioneer} is not a Map of Pi user.",
         "VERIFY_PIONEER_ERROR": "Unable to verify the Pioneer. Please try again.",
+        "DUPLICATE_UNUSED_VOUCHER": "This pioneer already has this voucher, and it's unused.",
         "LOAD_MEMBERSHIP_ERROR": "Womete ŋu xɔ Membership data o",
         "SAVE": "Save"
       },
@@ -420,6 +420,7 @@
     "CONFIRM_DELETE": "Míe nya dzɔ aɖe be woanɔ anyi sia dzi nyuie? Woate ŋu kɔ woanɔ anyiŋú gɔme o.",
     "SAVE": "Ŋutɔ",
     "CONFIRM": "Tsi me",
+    "CANCEL": "Cancel",
     "CONFIRM_DIALOG": "Ɖe si kple alo ɖe be si ɖe ɖe ɖe siaɖiwo. Wò be wo kple agbe?",
     "USER_INFORMATION": {
       "PI_USERNAME_LABEL": "Nuxlɔ̃tɔ ŋkɔ Pi",

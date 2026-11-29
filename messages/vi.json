@@ -99,8 +99,7 @@
         "ADD": "Thêm",
         "REMOVE": "Xóa",
         "LIST_OF_ADMINS": "Danh sách quản trị viên:",
-        "ADMIN_ADDED": "Đã thêm quản trị viên thành công.",
-        "ADMIN_REMOVED": "Đã xóa quản trị viên thành công.",
+        "ADMIN_TABLE_UPDATED": "Đã cập nhật bảng quản trị viên",
         "PIONEER_NOT_ADMIN": "Pioneer không phải là quản trị viên.",
         "FETCH_ADMINS_ERROR": "Không thể tải danh sách quản trị viên.",
         "ADD_ADMIN_ERROR": "Không thể thêm quản trị viên.",
@@ -125,6 +124,7 @@
         "ADD_VOUCHER_ERROR": "Lỗi khi thêm voucher",
         "PIONEER_NOT_FOUND": "Pioneer {pioneer} không phải là người dùng Map of Pi.",
         "VERIFY_PIONEER_ERROR": "Không thể xác minh Pioneer. Vui lòng thử lại.",
+        "DUPLICATE_UNUSED_VOUCHER": "Pioneer này đã có voucher này và chưa sử dụng.",
         "LOAD_MEMBERSHIP_ERROR": "Không thể tải dữ liệu Membership",
         "SAVE": "Save"
       },
@@ -420,6 +420,7 @@
     "CONFIRM_DELETE": "Bạn có thực sự muốn xóa mục này không? Hành động này không thể hoàn tác.",
     "SAVE": "Lưu",
     "CONFIRM": "Xác nhận",
+    "CANCEL": "Hủy",
     "CONFIRM_DIALOG": "Bạn có thay đổi chưa lưu. Bạn thực sự muốn rời đi?",
     "USER_INFORMATION": {
       "PI_USERNAME_LABEL": "Tên người dùng Pi",

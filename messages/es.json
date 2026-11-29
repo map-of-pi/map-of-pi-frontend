@@ -99,8 +99,7 @@
         "ADD": "Añadir",
         "REMOVE": "Eliminar",
         "LIST_OF_ADMINS": "Lista de administradores:",
-        "ADMIN_ADDED": "Administrador añadido correctamente.",
-        "ADMIN_REMOVED": "Administrador eliminado correctamente.",
+        "ADMIN_TABLE_UPDATED": "Tabla de administradores actualizada",
         "PIONEER_NOT_ADMIN": "Pioneer no es administrador.",
         "FETCH_ADMINS_ERROR": "No se pudieron obtener los administradores.",
         "ADD_ADMIN_ERROR": "No se pudo añadir el administrador.",
@@ -125,6 +124,7 @@
         "ADD_VOUCHER_ERROR": "Error al añadir el cupón",
         "PIONEER_NOT_FOUND": "El Pioneer {pioneer} no es usuario de Map of Pi.",
         "VERIFY_PIONEER_ERROR": "No se pudo verificar al Pioneer. Inténtalo de nuevo.",
+        "DUPLICATE_UNUSED_VOUCHER": "Este Pioneer ya tiene este cupón y aún no lo ha usado.",
         "LOAD_MEMBERSHIP_ERROR": "No se pudieron cargar los datos de Membership",
         "SAVE": "Save"
       },
@@ -420,6 +420,7 @@
     "CONFIRM_DELETE": "¿Realmente quieres eliminar este elemento? Esta acción no se puede deshacer.",
     "SAVE": "Guardar",
     "CONFIRM": "Confirmar",
+    "CANCEL": "Cancelar",
     "CONFIRM_DIALOG": "Tienes cambios sin guardar. Realmente quieres salir?",
     "USER_INFORMATION": {
       "PI_USERNAME_LABEL": "Nombre de usuario Pi",

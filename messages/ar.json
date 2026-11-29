@@ -99,8 +99,7 @@
         "ADD": "إضافة",
         "REMOVE": "إزالة",
         "LIST_OF_ADMINS": "قائمة المسؤولين:",
-        "ADMIN_ADDED": "تمت إضافة المسؤول بنجاح.",
-        "ADMIN_REMOVED": "تمت إزالة المسؤول بنجاح.",
+        "ADMIN_TABLE_UPDATED": "تم تحديث جدول المسؤولين",
         "PIONEER_NOT_ADMIN": "Pioneer ليس مسؤولاً.",
         "FETCH_ADMINS_ERROR": "تعذر جلب قائمة المسؤولين.",
         "ADD_ADMIN_ERROR": "تعذر إضافة المسؤول.",
@@ -125,6 +124,7 @@
         "ADD_VOUCHER_ERROR": "حدث خطأ أثناء إضافة القسيمة",
         "PIONEER_NOT_FOUND": "الرائد {pioneer} ليس مستخدمًا في Map of Pi.",
         "VERIFY_PIONEER_ERROR": "تعذر التحقق من الرائد. يرجى المحاولة مرة أخرى.",
+        "DUPLICATE_UNUSED_VOUCHER": "هذا الرائد لديه هذه القسيمة بالفعل، ولم تُستخدم بعد.",
         "LOAD_MEMBERSHIP_ERROR": "فشل تحميل بيانات Membership",
         "SAVE": "Save"
       },
@@ -420,6 +420,7 @@
     "CONFIRM_DELETE": "هل تريد حقًا حذف هذا المنتج؟ لا يمكن التراجع عن هذا الإجراء.",
     "SAVE": "حفظ",
     "CONFIRM": "تأكيد",
+    "CANCEL": "إلغاء",
     "CONFIRM_DIALOG": "لديك تغييرات غير محفوظة. هل تريد مغادرة الصفحة حقًا؟",
     "USER_INFORMATION": {
       "PI_USERNAME_LABEL": "اسم مستخدم Pi",
