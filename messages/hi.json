@@ -124,11 +124,12 @@
         "ADD_VOUCHER_ERROR": "वाउचर जोड़ने में त्रुटि",
         "PIONEER_NOT_FOUND": "पायनियर {pioneer} Map of Pi का उपयोगकर्ता नहीं है।",
         "VERIFY_PIONEER_ERROR": "पायनियर का सत्यापन नहीं हो सका। कृपया पुनः प्रयास करें।",
+        "DUPLICATE_CHECK_ERROR": "मौजूदा वाउचर की जाँच नहीं की जा सकी। कृपया पुनः प्रयास करें।",
         "DUPLICATE_UNUSED_VOUCHER": "इस पायनियर के पास यह वाउचर पहले से है, और यह अप्रयुक्त है।",
         "LOAD_MEMBERSHIP_ERROR": "Membership डेटा लोड नहीं किया जा सका",
-        "SAVE": "Save"
+        "SAVE": "सहेजें"
       },
-      "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
+      "AUTH_REQUIRED": "आपकी पहचान प्रमाणित नहीं है। कृपया पेज को रीफ़्रेश करें।"
     },
     "SELLER_REGISTRATION": {
       "SELLER_REGISTRATION_HEADER": "विक्रेता प्रशासन",

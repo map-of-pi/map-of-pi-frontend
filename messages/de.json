@@ -125,11 +125,12 @@
         "ADD_VOUCHER_ERROR": "Fehler beim Hinzufügen des Gutscheins",
         "PIONEER_NOT_FOUND": "Pioneer {pioneer} ist kein Map of Pi-Nutzer.",
         "VERIFY_PIONEER_ERROR": "Pioneer konnte nicht überprüft werden. Bitte versuche es erneut.",
+        "DUPLICATE_CHECK_ERROR": "Vorhandene Gutscheine konnten nicht überprüft werden. Bitte versuche es erneut.",
         "DUPLICATE_UNUSED_VOUCHER": "Dieser Pioneer hat diesen Gutschein bereits, und er ist unbenutzt.",
         "LOAD_MEMBERSHIP_ERROR": "Membership-Daten konnten nicht geladen werden",
-        "SAVE": "Save"
+        "SAVE": "Speichern"
       },
-      "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
+      "AUTH_REQUIRED": "Du bist nicht authentifiziert. Bitte aktualisiere die Seite."
     },
     "SELLER_REGISTRATION": {
       "SELLER_REGISTRATION_HEADER": "Verkäuferverwaltung",

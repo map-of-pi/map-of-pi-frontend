@@ -483,8 +483,7 @@ const AddVouchersTab = ({
       }
       setVerifiedRecipient(pioneer.pi_username);
 
-      // Spec: warn (without blocking) if the same unused, unexpired voucher already
-      // exists. If the check itself fails, still allow confirming, just without the note.
+      // Spec: warn (without blocking) if the same unused, unexpired voucher already exists.
       try {
         hasUnusedDuplicate = await checkUnusedDuplicateVoucher({
           pi_username: pioneer.pi_username,
@@ -492,7 +491,9 @@ const AddVouchersTab = ({
           membership_class: selectedMembership,
         });
       } catch {
-        hasUnusedDuplicate = false;
+        setNotificationMessage(t('SCREEN.APP_MANAGEMENT.ADD_VOUCHER.DUPLICATE_CHECK_ERROR'));
+        setShowNotification(true);
+        return;
       }
     } catch {
       setNotificationMessage(t('SCREEN.APP_MANAGEMENT.ADD_VOUCHER.VERIFY_PIONEER_ERROR'));

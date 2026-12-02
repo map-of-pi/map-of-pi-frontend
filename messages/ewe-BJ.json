@@ -72,7 +72,7 @@
       }
     },
     "APP_MANAGEMENT": {
-      "RETRY": "Retry",
+      "RETRY": "Ga te kpɔ",
       "HEADER": "App dzikpɔkpɔ",
       "TABS": {
         "STATISTICS": "Xexlẽme",
@@ -80,7 +80,7 @@
         "ADD_VOUCHERS": "Tsɔ voucherwo kpe ɖe eŋu"
       },
       "STATISTICS": {
-        "LOAD_ERROR": "Unable to load statistics. Please try again.",
+        "LOAD_ERROR": "Womete ŋu xɔ xexlẽmeawo o. Taflatse, ga te kpɔ.",
         "USAGE_NUMBERS": "Zãzã ƒe xexlẽme",
         "CURRENT_MEMBERSHIP_TOTALS": "Membership ƒe xexlẽme le fifia",
         "REGISTERED_USERS": "Zãlawo siwo ŋlɔ ŋkɔ",
@@ -99,7 +99,7 @@
         "ADD": "Tsɔ kpe ɖe eŋu",
         "REMOVE": "Ɖe le eme",
         "LIST_OF_ADMINS": "Adminwo ƒe xexlẽme:",
-        "ADMIN_TABLE_UPDATED": "Admin table updated",
+        "ADMIN_TABLE_UPDATED": "Wotrɔ asi le Adminwo ƒe xexlẽme la ŋu",
         "PIONEER_NOT_ADMIN": "Pioneer la menye Admin o.",
         "FETCH_ADMINS_ERROR": "Womete ŋu xɔ Adminwo ƒe xexlẽme o.",
         "ADD_ADMIN_ERROR": "Womete ŋu tsɔ Admin la kpe ɖe eŋu o.",
@@ -122,13 +122,14 @@
         "VOUCHER_SAVED": "Woɖo voucher la ɖi",
         "ASSIGN_VOUCHER_ERROR": "Womete ŋu tsɔ voucher la na ame o",
         "ADD_VOUCHER_ERROR": "Vodada va le voucher la tsɔtsɔ kpe ɖe eŋu me",
-        "PIONEER_NOT_FOUND": "Pioneer {pioneer} is not a Map of Pi user.",
-        "VERIFY_PIONEER_ERROR": "Unable to verify the Pioneer. Please try again.",
-        "DUPLICATE_UNUSED_VOUCHER": "This pioneer already has this voucher, and it's unused.",
+        "PIONEER_NOT_FOUND": "Pioneer {pioneer} menye Map of Pi zãla o.",
+        "VERIFY_PIONEER_ERROR": "Womete ŋu ɖo kpe edzi be Pioneer la nye ame si wògblɔ be yenye o. Taflatse, ga te kpɔ.",
+        "DUPLICATE_CHECK_ERROR": "Womete ŋu dzro voucher siwo li xoxo la me o. Taflatse, ga te kpɔ.",
+        "DUPLICATE_UNUSED_VOUCHER": "Pioneer sia si voucher sia le xoxo, eye mezae haɖe o.",
         "LOAD_MEMBERSHIP_ERROR": "Womete ŋu xɔ Membership data o",
-        "SAVE": "Save"
+        "SAVE": "Dzra ɖo"
       },
-      "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
+      "AUTH_REQUIRED": "Womeɖo kpe edzi be wòenye ame si nègblɔ be ènye o. Taflatse, ga ʋu axa la."
     },
     "SELLER_REGISTRATION": {
       "SELLER_REGISTRATION_HEADER": "ƒeƒeɖoɖoɖoɖo ƒe Nyɔnu",

@@ -72,7 +72,7 @@
       }
     },
     "APP_MANAGEMENT": {
-      "RETRY": "Retry",
+      "RETRY": "Sake gwadawa",
       "HEADER": "Gudanar da App",
       "TABS": {
         "STATISTICS": "Ƙididdiga",
@@ -80,7 +80,7 @@
         "ADD_VOUCHERS": "Ƙara vouchers"
       },
       "STATISTICS": {
-        "LOAD_ERROR": "Unable to load statistics. Please try again.",
+        "LOAD_ERROR": "Ba a iya loda ƙididdiga ba. Da fatan za a sake gwadawa.",
         "USAGE_NUMBERS": "Adadin amfani",
         "CURRENT_MEMBERSHIP_TOTALS": "Jimillar Membership na yanzu",
         "REGISTERED_USERS": "Masu amfani da suka yi rajista",
@@ -99,7 +99,7 @@
         "ADD": "Ƙara",
         "REMOVE": "Cire",
         "LIST_OF_ADMINS": "Jerin admins:",
-        "ADMIN_TABLE_UPDATED": "Admin table updated",
+        "ADMIN_TABLE_UPDATED": "An sabunta jadawalin admins",
         "PIONEER_NOT_ADMIN": "Pioneer ba admin ba ne.",
         "FETCH_ADMINS_ERROR": "Ba a iya samun jerin admins ba.",
         "ADD_ADMIN_ERROR": "Ba a iya ƙara admin ba.",
@@ -122,13 +122,14 @@
         "VOUCHER_SAVED": "An adana voucher",
         "ASSIGN_VOUCHER_ERROR": "Ba a iya ba da voucher ba",
         "ADD_VOUCHER_ERROR": "An sami kuskure wajen ƙara voucher",
-        "PIONEER_NOT_FOUND": "Pioneer {pioneer} is not a Map of Pi user.",
-        "VERIFY_PIONEER_ERROR": "Unable to verify the Pioneer. Please try again.",
-        "DUPLICATE_UNUSED_VOUCHER": "This pioneer already has this voucher, and it's unused.",
+        "PIONEER_NOT_FOUND": "Pioneer {pioneer} ba mai amfani da Map of Pi ba ne.",
+        "VERIFY_PIONEER_ERROR": "Ba a iya tabbatar da Pioneer ba. Da fatan za a sake gwadawa.",
+        "DUPLICATE_CHECK_ERROR": "Ba a iya duba vouchers da ake da su ba. Da fatan za a sake gwadawa.",
+        "DUPLICATE_UNUSED_VOUCHER": "Wannan Pioneer yana da wannan voucher tun da farko, kuma bai yi amfani da shi ba tukuna.",
         "LOAD_MEMBERSHIP_ERROR": "An kasa loda bayanan Membership",
-        "SAVE": "Save"
+        "SAVE": "Adana"
       },
-      "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
+      "AUTH_REQUIRED": "Ba a tabbatar da shaidarka ba. Da fatan za a sabunta shafin."
     },
     "SELLER_REGISTRATION": {
       "SELLER_REGISTRATION_HEADER": "Gudanar da Mai Sayarwa",

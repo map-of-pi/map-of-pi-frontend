@@ -124,11 +124,12 @@
         "ADD_VOUCHER_ERROR": "Erreur lors de l'ajout du bon",
         "PIONEER_NOT_FOUND": "Le Pioneer {pioneer} n'est pas un utilisateur de Map of Pi.",
         "VERIFY_PIONEER_ERROR": "Impossible de vérifier le Pioneer. Veuillez réessayer.",
+        "DUPLICATE_CHECK_ERROR": "Impossible de vérifier les bons existants. Veuillez réessayer.",
         "DUPLICATE_UNUSED_VOUCHER": "Ce Pioneer possède déjà ce bon, et il n'est pas utilisé.",
         "LOAD_MEMBERSHIP_ERROR": "Échec du chargement des données Membership",
-        "SAVE": "Save"
+        "SAVE": "Enregistrer"
       },
-      "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
+      "AUTH_REQUIRED": "Vous n'êtes pas authentifié. Veuillez actualiser la page."
     },
     "SELLER_REGISTRATION": {
       "SELLER_REGISTRATION_HEADER": "Administration du Vendeur",

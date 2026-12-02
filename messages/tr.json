@@ -124,11 +124,12 @@
         "ADD_VOUCHER_ERROR": "Kupon eklenirken hata oluştu",
         "PIONEER_NOT_FOUND": "Pioneer {pioneer} bir Map of Pi kullanıcısı değil.",
         "VERIFY_PIONEER_ERROR": "Pioneer doğrulanamadı. Lütfen tekrar deneyin.",
+        "DUPLICATE_CHECK_ERROR": "Mevcut kuponlar kontrol edilemedi. Lütfen tekrar deneyin.",
         "DUPLICATE_UNUSED_VOUCHER": "Bu Pioneer bu kupona zaten sahip ve henüz kullanılmadı.",
         "LOAD_MEMBERSHIP_ERROR": "Membership verileri yüklenemedi",
-        "SAVE": "Save"
+        "SAVE": "Kaydet"
       },
-      "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
+      "AUTH_REQUIRED": "Kimliğiniz doğrulanmamış. Lütfen sayfayı yenileyin."
     },
     "SELLER_REGISTRATION": {
       "SELLER_REGISTRATION_HEADER": "Satıcı Yönetimi",

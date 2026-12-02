@@ -124,11 +124,12 @@
         "ADD_VOUCHER_ERROR": "حدث خطأ أثناء إضافة القسيمة",
         "PIONEER_NOT_FOUND": "الرائد {pioneer} ليس مستخدمًا في Map of Pi.",
         "VERIFY_PIONEER_ERROR": "تعذر التحقق من الرائد. يرجى المحاولة مرة أخرى.",
+        "DUPLICATE_CHECK_ERROR": "تعذر التحقق من القسائم الحالية. يرجى المحاولة مرة أخرى.",
         "DUPLICATE_UNUSED_VOUCHER": "هذا الرائد لديه هذه القسيمة بالفعل، ولم تُستخدم بعد.",
         "LOAD_MEMBERSHIP_ERROR": "فشل تحميل بيانات Membership",
-        "SAVE": "Save"
+        "SAVE": "حفظ"
       },
-      "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
+      "AUTH_REQUIRED": "لم تتم مصادقة هويتك. يرجى تحديث الصفحة."
     },
     "SELLER_REGISTRATION": {
       "SELLER_REGISTRATION_HEADER": "إدارة البائع",

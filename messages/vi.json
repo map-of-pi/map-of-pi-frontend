@@ -124,11 +124,12 @@
         "ADD_VOUCHER_ERROR": "Lỗi khi thêm voucher",
         "PIONEER_NOT_FOUND": "Pioneer {pioneer} không phải là người dùng Map of Pi.",
         "VERIFY_PIONEER_ERROR": "Không thể xác minh Pioneer. Vui lòng thử lại.",
+        "DUPLICATE_CHECK_ERROR": "Không thể kiểm tra các voucher hiện có. Vui lòng thử lại.",
         "DUPLICATE_UNUSED_VOUCHER": "Pioneer này đã có voucher này và chưa sử dụng.",
         "LOAD_MEMBERSHIP_ERROR": "Không thể tải dữ liệu Membership",
-        "SAVE": "Save"
+        "SAVE": "Lưu"
       },
-      "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
+      "AUTH_REQUIRED": "Bạn chưa được xác thực. Vui lòng làm mới trang."
     },
     "SELLER_REGISTRATION": {
       "SELLER_REGISTRATION_HEADER": "Quản Lý Người Bán",

@@ -124,11 +124,12 @@
         "ADD_VOUCHER_ERROR": "Error al añadir el cupón",
         "PIONEER_NOT_FOUND": "El Pioneer {pioneer} no es usuario de Map of Pi.",
         "VERIFY_PIONEER_ERROR": "No se pudo verificar al Pioneer. Inténtalo de nuevo.",
+        "DUPLICATE_CHECK_ERROR": "No se pudieron comprobar los cupones existentes. Inténtalo de nuevo.",
         "DUPLICATE_UNUSED_VOUCHER": "Este Pioneer ya tiene este cupón y aún no lo ha usado.",
         "LOAD_MEMBERSHIP_ERROR": "No se pudieron cargar los datos de Membership",
-        "SAVE": "Save"
+        "SAVE": "Guardar"
       },
-      "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
+      "AUTH_REQUIRED": "No estás autenticado. Por favor, actualiza la página."
     },
     "SELLER_REGISTRATION": {
       "SELLER_REGISTRATION_HEADER": "Administración del Vendedor",

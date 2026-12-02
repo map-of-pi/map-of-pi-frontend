@@ -124,11 +124,12 @@
         "ADD_VOUCHER_ERROR": "바우처 추가 중 오류가 발생했습니다",
         "PIONEER_NOT_FOUND": "파이오니어 {pioneer}은(는) Map of Pi 사용자가 아닙니다.",
         "VERIFY_PIONEER_ERROR": "파이오니어를 확인하지 못했습니다. 다시 시도해 주세요.",
+        "DUPLICATE_CHECK_ERROR": "기존 바우처를 확인하지 못했습니다. 다시 시도해 주세요.",
         "DUPLICATE_UNUSED_VOUCHER": "이 파이오니어는 이미 이 바우처를 가지고 있으며 아직 사용하지 않았습니다.",
         "LOAD_MEMBERSHIP_ERROR": "Membership 데이터를 불러오지 못했습니다",
-        "SAVE": "Save"
+        "SAVE": "저장"
       },
-      "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
+      "AUTH_REQUIRED": "인증되지 않았습니다. 페이지를 새로고침해 주세요."
     },
     "SELLER_REGISTRATION": {
       "SELLER_REGISTRATION_HEADER": "판매자 관리",

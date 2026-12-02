@@ -124,11 +124,12 @@
         "ADD_VOUCHER_ERROR": "バウチャーの追加中にエラーが発生しました",
         "PIONEER_NOT_FOUND": "パイオニア {pioneer} は Map of Pi のユーザーではありません。",
         "VERIFY_PIONEER_ERROR": "パイオニアを確認できませんでした。もう一度お試しください。",
+        "DUPLICATE_CHECK_ERROR": "既存のバウチャーを確認できませんでした。もう一度お試しください。",
         "DUPLICATE_UNUSED_VOUCHER": "このパイオニアはすでにこのバウチャーを持っており、未使用です。",
         "LOAD_MEMBERSHIP_ERROR": "Membershipデータを読み込めませんでした",
-        "SAVE": "Save"
+        "SAVE": "सहेजें"
       },
-      "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
+      "AUTH_REQUIRED": "आपकी पहचान प्रमाणित नहीं है। कृपया पेज को रीफ़्रेश करें।"
     },
     "SELLER_REGISTRATION": {
       "SELLER_REGISTRATION_HEADER": "販売者管理",
