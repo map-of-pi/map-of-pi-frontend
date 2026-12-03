@@ -49,6 +49,44 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "Adhésion",
+      "STACK_FILL": {
+        "SELECT_MEMBERSHIP_LABEL": "Adhésion souhaitée",
+        "STACKED_VOUCHERS_VALUE_LABEL": "Valeur des bons cumulés",
+        "FILL_BY_PAY_WITH_PI_LABEL": "Complément par paiement en Pi",
+        "STACKABLE_VOUCHERS_LABEL": "Vos bons cumulables",
+        "NO_VOUCHERS_MESSAGE": "Vous n'avez aucun bon, utilisez un autre onglet",
+        "NO_STACKABLE_VOUCHERS_MESSAGE": "Vous n'avez aucun bon cumulable, utilisez l'onglet Bon pour utiliser les bons Triple Gold",
+        "EXPIRES_LABEL": "Expire le {date}",
+        "NO_EXPIRY_LABEL": "Pas d'expiration",
+        "PAYMENT_CANCELLED_MESSAGE": "Le paiement a été annulé",
+        "MEMBERSHIP_ACTIVATED_MESSAGE": "Nouvelle adhésion activée",
+        "REDEEM_FAILED_MESSAGE": "L'utilisation a échoué, veuillez réessayer"
+      },
+      "GIFT": {
+        "RECEIVER_LABEL": "Pioneer",
+        "RECEIVER_PLACEHOLDER": "Qui reçoit votre cadeau",
+        "PICK_GIFT_LABEL": "Choisissez l'adhésion ou le mappi à offrir",
+        "SEND": "Envoyer",
+        "REVIEW_LABEL": "Avis envoyé avec votre cadeau",
+        "DEFAULT_REVIEW_COMMENT": "Merci, tout va bien. Je vous ai offert un bon en récompense",
+        "RECEIVER_REQUIRED_MESSAGE": "Saisissez le nom d'utilisateur Pi du Pioneer qui reçoit votre cadeau",
+        "SELF_GIFT_MESSAGE": "Vous ne pouvez pas vous offrir un cadeau",
+        "PAYMENT_CANCELLED_MESSAGE": "Paiement du cadeau annulé, réessayez",
+        "FAILED_MESSAGE": "Le cadeau a échoué, veuillez réessayer",
+        "SUCCESS_MESSAGE": "Votre cadeau a réussi. Code du bon {voucher_code}. Votre ami Pioneer peut utiliser son cadeau dans l'écran d'adhésion de l'app Map of Pi accessible à l'url “{url}”."
+      },
+      "POPUP": {
+        "COPY": "Copier",
+        "COPIED": "Copié",
+        "CLOSE": "Fermer"
+      },
+      "TABS": {
+        "EXISTING_MEMBERSHIP": "Adhésion actuelle",
+        "PAY_WITH_PI": "Payer avec Pi",
+        "VOUCHER": "Bon",
+        "STACK_FILL": "Cumuler & Compléter",
+        "GIFT": "Cadeau"
+      },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "Classe d’adhésion actuelle",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "Date de fin d’adhésion actuelle",
       "CURRENT_MEMBERSHIP_END_DATE_NO_ACTIVE_MEMBERSHIP": "Aucune adhésion active",
@@ -132,6 +170,11 @@
       "AUTH_REQUIRED": "Vous n'êtes pas authentifié. Veuillez actualiser la page."
     },
     "SELLER_REGISTRATION": {
+      "TABS": {
+        "DETAILS": "Mes données vendeur",
+        "ITEMS": "Mes articles",
+        "ORDERS": "Mes commandes vendeur"
+      },
       "SELLER_REGISTRATION_HEADER": "Administration du Vendeur",
       "SELLER_RESTRICTION_MESSAGE": "Votre centre de vente se trouve dans une région sanctionnée par Pi Network, votre repère sur la carte sera donc caché pour tous les utilisateurs",
       "SELLER_DETAILS_LABEL": "Données vendeur",
@@ -240,6 +283,11 @@
       "ORDER_DISPATCHED_COLLECTED_LABEL": "Commande expédiée/collectée"
     },
     "BUY_FROM_SELLER": {
+      "TABS": {
+        "DETAILS": "Données vendeur",
+        "ITEMS": "Articles du vendeur",
+        "CONTACT": "Contacts du vendeur"
+      },
       "BUY_FROM_SELLER_HEADER": "Acheter chez le vendeur",
       "SELLER_DETAILS_LABEL": "Détails du vendeur",
       "SELLER_ADDRESS_POSITION_LABEL": "Adresse ou position du vendeur",
@@ -270,6 +318,11 @@
       "ORDER_FAILED_OR_MAPPI_REQUIRED_MESSAGE": "La commande n’a pas pu être traitée. Veuillez réessayer et assurez-vous d’avoir au moins 1 mappi."
     },
     "REVIEWS": {
+      "TABS": {
+        "GIVE_REVIEW": "Donner un avis",
+        "RECEIVED_REVIEWS": "Avis reçus",
+        "GIVEN_REVIEWS": "Avis donnés"
+      },
       "REVIEWS_HEADER": "Avis",
       "GIVE_REVIEW_SECTION_HEADER": "Donner un avis à ce pionnier",
       "REVIEWS_GIVEN_SECTION_HEADER": "Avis donnés par ce pionnier",
@@ -460,6 +513,11 @@
     },
     "MAP_CENTER": {
       "SEARCH_BAR_PLACEHOLDER": "Recherchez un lieu, une ville ou une adresse",
+      "PAGE_TITLE": "Centres de la carte",
+      "TABS": {
+        "SEARCH_CENTER": "Centre de recherche",
+        "SELL_CENTER": "Centre de vente"
+      },
       "VALIDATION": {
         "MAP_CENTER_SUCCESS_MESSAGE": "Votre localisation a été enregistrée avec succès",
         "SELL_CENTER_SANCTIONED_MESSAGE": "Il semble que l'emplacement sélectionné se trouve dans une région sanctionnée. Si cela est confirmé, votre marqueur de vente pourrait être retiré de la carte."

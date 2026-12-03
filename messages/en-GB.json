@@ -49,6 +49,37 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "Membership",
+      "STACK_FILL": {
+        "SELECT_MEMBERSHIP_LABEL": "Membership you want",
+        "STACKED_VOUCHERS_VALUE_LABEL": "Stacked Vouchers Value",
+        "FILL_BY_PAY_WITH_PI_LABEL": "Fill by Pay With Pi",
+        "STACKABLE_VOUCHERS_LABEL": "Your stackable vouchers",
+        "NO_VOUCHERS_MESSAGE": "You don't have any vouchers, use a different tab",
+        "NO_STACKABLE_VOUCHERS_MESSAGE": "You don't have any stackable vouchers, use the Voucher tab to redeem triple gold vouchers",
+        "EXPIRES_LABEL": "Expires {date}",
+        "NO_EXPIRY_LABEL": "No expiry",
+        "PAYMENT_CANCELLED_MESSAGE": "The payment was cancelled",
+        "MEMBERSHIP_ACTIVATED_MESSAGE": "New Membership Activated",
+        "REDEEM_FAILED_MESSAGE": "Redemption failed, please retry"
+      },
+      "GIFT": {
+        "RECEIVER_LABEL": "Pioneer",
+        "RECEIVER_PLACEHOLDER": "Who's receiving your Gift",
+        "PICK_GIFT_LABEL": "Pick the membership or mappi to gift",
+        "SEND": "Send",
+        "REVIEW_LABEL": "Review given with your Gift",
+        "DEFAULT_REVIEW_COMMENT": "Thank you, everything is good. I've gifted you a voucher as a reward",
+        "RECEIVER_REQUIRED_MESSAGE": "Enter the Pi username of the pioneer receiving your Gift",
+        "SELF_GIFT_MESSAGE": "You can't send a Gift to yourself",
+        "PAYMENT_CANCELLED_MESSAGE": "Gift payment cancelled, Try again",
+        "FAILED_MESSAGE": "Gift failed, please try again",
+        "SUCCESS_MESSAGE": "Your Gift is successful. Voucher code {voucher_code}. Your pioneer friend can redeem their Gift in the membership screen of the Map of Pi app which can be accessed at url “{url}”."
+      },
+      "POPUP": {
+        "COPY": "Copy",
+        "COPIED": "Copied",
+        "CLOSE": "Close"
+      },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "Current membership class",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "Current membership end date",
       "CURRENT_MEMBERSHIP_END_DATE_NO_ACTIVE_MEMBERSHIP": "No active membership",
@@ -69,6 +100,13 @@
         "FAILED_LOAD_MEMBERSHIP_MESSAGE": "Failed to load membership data",
         "FAILED_MEMBERSHIP_PAYMENT_MESSAGE": "Failed membership payment",
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "User must be logged in to make a payment"
+      },
+      "TABS": {
+        "EXISTING_MEMBERSHIP": "Existing Membership",
+        "PAY_WITH_PI": "Pay with Pi",
+        "VOUCHER": "Voucher",
+        "STACK_FILL": "Stack & Fill",
+        "GIFT": "Gift"
       }
     },
     "APP_MANAGEMENT": {
@@ -210,6 +248,11 @@
           "REDUCED_DURATION_BELOW_REMAINING_WEEKS": "Selling duration cannot be reduced below the {remaining_weeks} weeks remaining",
           "DURATION_MINIMUM": "Listing duration must be at least 1 week"
         }
+      },
+      "TABS": {
+        "DETAILS": "My Sell Details",
+        "ITEMS": "My Items",
+        "ORDERS": "My Sell Orders"
       }
     },
     "SELLER_ORDER_FULFILLMENT": {
@@ -267,7 +310,12 @@
         }  
       },
       "ORDER_SUCCESSFUL_MESSAGE": "Order placed successfully",
-      "ORDER_FAILED_OR_MAPPI_REQUIRED_MESSAGE": "Order failed to process. Please try again and ensure you have at least 1 mappi."
+      "ORDER_FAILED_OR_MAPPI_REQUIRED_MESSAGE": "Order failed to process. Please try again and ensure you have at least 1 mappi.",
+      "TABS": {
+        "DETAILS": "Seller Details",
+        "ITEMS": "Seller Items",
+        "CONTACT": "Seller Contacts"
+      }
     },
     "REVIEWS": {
       "REVIEWS_HEADER": "Reviews",
@@ -285,6 +333,11 @@
         "TRUST_PROTECT_REVIEW_NOT_DESPAIR": "Trust Protect can only be used on reviews with a [DESPAIR] rating.",
         "TRUST_PROTECT_INSUFFICIENT_MAPPI": "Each use of Trust Protect consumes 1000 mappi. Use the Membership screen to increase your mappi balance.",
         "TRUST_PROTECT_ACTIVATION_FAILED": "Failed to activate Trust Protect."
+      },
+      "TABS": {
+        "GIVE_REVIEW": "Give Review",
+        "RECEIVED_REVIEWS": "Received Reviews",
+        "GIVEN_REVIEWS": "Given Reviews"
       }
     },
     "EDIT_REVIEW": {
@@ -460,6 +513,11 @@
     },
     "MAP_CENTER": {
       "SEARCH_BAR_PLACEHOLDER": "Search a location, city, or address",
+      "PAGE_TITLE": "Map Centres",
+      "TABS": {
+        "SEARCH_CENTER": "Search Centre",
+        "SELL_CENTER": "Sell Centre"
+      },
       "VALIDATION": {
         "MAP_CENTER_SUCCESS_MESSAGE": "Your centre has been saved successfully",
         "SELL_CENTER_SANCTIONED_MESSAGE": "Your selected location appears to be in a sanctioned region. If confirmed, your sell marker may be removed from the map."

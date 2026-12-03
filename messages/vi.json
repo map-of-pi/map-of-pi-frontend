@@ -49,6 +49,44 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "Tư cách thành viên",
+      "STACK_FILL": {
+        "SELECT_MEMBERSHIP_LABEL": "Tư cách thành viên bạn muốn",
+        "STACKED_VOUCHERS_VALUE_LABEL": "Giá trị voucher đã gộp",
+        "FILL_BY_PAY_WITH_PI_LABEL": "Bù bằng thanh toán Pi",
+        "STACKABLE_VOUCHERS_LABEL": "Voucher có thể gộp của bạn",
+        "NO_VOUCHERS_MESSAGE": "Bạn không có voucher nào, hãy dùng tab khác",
+        "NO_STACKABLE_VOUCHERS_MESSAGE": "Bạn không có voucher có thể gộp, hãy dùng tab Voucher để đổi voucher Triple Gold",
+        "EXPIRES_LABEL": "Hết hạn {date}",
+        "NO_EXPIRY_LABEL": "Không hết hạn",
+        "PAYMENT_CANCELLED_MESSAGE": "Thanh toán đã bị hủy",
+        "MEMBERSHIP_ACTIVATED_MESSAGE": "Đã kích hoạt tư cách thành viên mới",
+        "REDEEM_FAILED_MESSAGE": "Đổi thất bại, vui lòng thử lại"
+      },
+      "GIFT": {
+        "RECEIVER_LABEL": "Pioneer",
+        "RECEIVER_PLACEHOLDER": "Ai sẽ nhận quà của bạn",
+        "PICK_GIFT_LABEL": "Chọn tư cách thành viên hoặc mappi để tặng",
+        "SEND": "Gửi",
+        "REVIEW_LABEL": "Đánh giá gửi kèm quà của bạn",
+        "DEFAULT_REVIEW_COMMENT": "Cảm ơn bạn, mọi thứ đều tốt. Tôi đã tặng bạn một voucher như phần thưởng",
+        "RECEIVER_REQUIRED_MESSAGE": "Nhập tên người dùng Pi của pioneer nhận quà của bạn",
+        "SELF_GIFT_MESSAGE": "Bạn không thể tự gửi quà cho mình",
+        "PAYMENT_CANCELLED_MESSAGE": "Thanh toán quà tặng đã bị hủy, hãy thử lại",
+        "FAILED_MESSAGE": "Gửi quà thất bại, vui lòng thử lại",
+        "SUCCESS_MESSAGE": "Quà của bạn đã được gửi thành công. Mã voucher {voucher_code}. Bạn pioneer của bạn có thể đổi quà trong màn hình thành viên của ứng dụng Map of Pi tại url “{url}”."
+      },
+      "POPUP": {
+        "COPY": "Sao chép",
+        "COPIED": "Đã sao chép",
+        "CLOSE": "Đóng"
+      },
+      "TABS": {
+        "EXISTING_MEMBERSHIP": "Tư cách thành viên hiện tại",
+        "PAY_WITH_PI": "Thanh toán bằng Pi",
+        "VOUCHER": "Voucher",
+        "STACK_FILL": "Gộp & Bù",
+        "GIFT": "Quà tặng"
+      },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "Hạng thành viên hiện tại",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "Ngày kết thúc tư cách thành viên hiện tại",
       "CURRENT_MEMBERSHIP_END_DATE_NO_ACTIVE_MEMBERSHIP": "Không có tư cách thành viên đang hoạt động",
@@ -132,6 +170,11 @@
       "AUTH_REQUIRED": "Bạn chưa được xác thực. Vui lòng làm mới trang."
     },
     "SELLER_REGISTRATION": {
+      "TABS": {
+        "DETAILS": "Thông tin người bán của tôi",
+        "ITEMS": "Mặt hàng của tôi",
+        "ORDERS": "Đơn hàng người bán của tôi"
+      },
       "SELLER_REGISTRATION_HEADER": "Quản Lý Người Bán",
       "SELLER_RESTRICTION_MESSAGE": "Trung tâm bán hàng của bạn nằm trong khu vực bị Pi Network cấm, vì vậy dấu bản đồ của bạn sẽ bị ẩn với tất cả người dùng",
       "SELLER_DETAILS_LABEL": "Thông tin người bán",
@@ -240,6 +283,11 @@
       "ORDER_DISPATCHED_COLLECTED_LABEL": "Đơn hàng đã gửi/đã nhận"
     },
     "BUY_FROM_SELLER": {
+      "TABS": {
+        "DETAILS": "Thông tin người bán",
+        "ITEMS": "Mặt hàng của người bán",
+        "CONTACT": "Liên hệ người bán"
+      },
       "BUY_FROM_SELLER_HEADER": "Mua từ người bán",
       "SELLER_DETAILS_LABEL": "Thông tin người bán",
       "SELLER_ADDRESS_POSITION_LABEL": "Địa chỉ hoặc vị trí người bán",
@@ -270,6 +318,11 @@
       "ORDER_FAILED_OR_MAPPI_REQUIRED_MESSAGE": "Đặt hàng không thành công. Vui lòng thử lại và đảm bảo bạn có ít nhất 1 mappi."
     },
     "REVIEWS": {
+      "TABS": {
+        "GIVE_REVIEW": "Viết đánh giá",
+        "RECEIVED_REVIEWS": "Đánh giá đã nhận",
+        "GIVEN_REVIEWS": "Đánh giá đã viết"
+      },
       "REVIEWS_HEADER": "Đánh giá",
       "GIVE_REVIEW_SECTION_HEADER": "Đưa ra đánh giá cho Pioneer này",
       "REVIEWS_GIVEN_SECTION_HEADER": "Đánh giá đã đưa của Pioneer này",
@@ -460,6 +513,11 @@
     },
     "MAP_CENTER": {
       "SEARCH_BAR_PLACEHOLDER": "Tìm kiếm địa điểm, thành phố hoặc địa chỉ",
+      "PAGE_TITLE": "Trung tâm bản đồ",
+      "TABS": {
+        "SEARCH_CENTER": "Trung tâm tìm kiếm",
+        "SELL_CENTER": "Trung tâm bán hàng"
+      },
       "VALIDATION": {
         "MAP_CENTER_SUCCESS_MESSAGE": "Vị trí của bạn đã được lưu thành công",
         "SELL_CENTER_SANCTIONED_MESSAGE": "Vị trí bạn chọn có vẻ nằm trong khu vực bị cấm. Nếu được xác nhận, đánh dấu bán của bạn có thể bị xóa khỏi bản đồ."

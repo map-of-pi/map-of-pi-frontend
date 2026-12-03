@@ -8,7 +8,19 @@ export const onIncompletePaymentFound = (payment: PaymentDTO) => {
   return axiosClient.post('/payments/incomplete', {payment}, config);
 }
 
-export const payWithPi = async (paymentData: PaymentDataType, onComplete:any, onFail:any) => {
+/**
+ * Starts a Pi payment.
+ * @param onComplete  called when the payment completes
+ * @param onFail      called when a server call fails
+ * @param onCancelled optional; called when the user or Pi Network cancels the payment.
+ *                    When omitted, cancellations keep the legacy behaviour of calling onComplete.
+ */
+export const payWithPi = async (
+  paymentData: PaymentDataType,
+  onComplete: any,
+  onFail: any,
+  onCancelled?: (data?: any) => void
+) => {
   const onReadyForServerApproval = (paymentId: string) => {
     axiosClient.post('/payments/approve', {paymentId}, config);
   }
@@ -19,33 +31,41 @@ export const payWithPi = async (paymentData: PaymentDataType, onComplete:any, on
       onComplete(res.data);
     }).catch((error) => {
       logger.error('Error completing payment: ', error);
-      error(error);
+      onFail(error);
     });
   }
 
   const onCancel = (paymentId: string) => {
     axiosClient.post('/payments/cancelled-payment', { paymentId }, config).then((res)=>{
-      onComplete(res.data);
+      (onCancelled ?? onComplete)(res.data);
     }).catch((error) => {
       logger.error('Error completing payment: ', error);
       onFail(error);
     });
-    
-    return 
+
+    return
   }
 
   const onError = (error: Error, paymentDTO?: PaymentDTO) => {
     if (paymentDTO) {
       return axiosClient.post('/payments/error', { paymentDTO, error }, config).then((res)=>{
-        onComplete(res.data);
+        // With a blockchain transaction the backend completes the payment; otherwise it cancels it
+        if (paymentDTO.transaction) {
+          onComplete(res.data);
+        } else {
+          (onCancelled ?? onComplete)(res.data);
+        }
       }).catch((error) => {
         logger.error('Error completing payment: ', error);
         onFail(error);
       });
     }
+    // No payment was created (e.g. the payment dialog failed to open)
+    logger.error('Pi payment error without payment details: ', error);
+    (onCancelled ?? onFail)(error);
   }
 
-  const callbacks = {    
+  const callbacks = {
     onReadyForServerApproval,
     onReadyForServerCompletion,
     onIncompletePaymentFound,
@@ -54,8 +74,8 @@ export const payWithPi = async (paymentData: PaymentDataType, onComplete:any, on
   };
 
   const paymentId = await window.Pi.createPayment(
-    paymentData, 
-    {...callbacks}    
+    paymentData,
+    {...callbacks}
   );
 
   logger.info('created new payment Id: ', paymentId);

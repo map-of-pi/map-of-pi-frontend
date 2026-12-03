@@ -49,6 +49,44 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "Ìṣọkan",
+      "STACK_FILL": {
+        "SELECT_MEMBERSHIP_LABEL": "Ìṣọkan tí o fẹ́",
+        "STACKED_VOUCHERS_VALUE_LABEL": "Iye àwọn voucher tí a kó jọ",
+        "FILL_BY_PAY_WITH_PI_LABEL": "Kún pẹ̀lú sísan Pi",
+        "STACKABLE_VOUCHERS_LABEL": "Àwọn voucher rẹ tí a lè kó jọ",
+        "NO_VOUCHERS_MESSAGE": "O kò ní voucher kankan, lo tab mìíràn",
+        "NO_STACKABLE_VOUCHERS_MESSAGE": "O kò ní voucher tí a lè kó jọ, lo tab Voucher láti lo àwọn voucher Triple Gold",
+        "EXPIRES_LABEL": "Yóò parí {date}",
+        "NO_EXPIRY_LABEL": "Kò ní ìparí",
+        "PAYMENT_CANCELLED_MESSAGE": "A ti fagilé ìsanwó náà",
+        "MEMBERSHIP_ACTIVATED_MESSAGE": "Ìṣọkan tuntun ti bẹ̀rẹ̀",
+        "REDEEM_FAILED_MESSAGE": "Lílò kùnà, jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan sí i"
+      },
+      "GIFT": {
+        "RECEIVER_LABEL": "Pioneer",
+        "RECEIVER_PLACEHOLDER": "Ta ni ń gba Ẹ̀bùn rẹ",
+        "PICK_GIFT_LABEL": "Yan ìṣọkan tàbí mappi láti fi ṣe ẹ̀bùn",
+        "SEND": "Fi ránṣẹ́",
+        "REVIEW_LABEL": "Àtúnyẹ̀wò tí a fún pẹ̀lú Ẹ̀bùn rẹ",
+        "DEFAULT_REVIEW_COMMENT": "O ṣeun, gbogbo nǹkan dára. Mo ti fún ọ ní voucher gẹ́gẹ́ bí ẹ̀san",
+        "RECEIVER_REQUIRED_MESSAGE": "Tẹ orúkọ olùmúlò Pi ti pioneer tí ń gba Ẹ̀bùn rẹ",
+        "SELF_GIFT_MESSAGE": "O kò lè fi Ẹ̀bùn ránṣẹ́ sí ara rẹ",
+        "PAYMENT_CANCELLED_MESSAGE": "A ti fagilé ìsanwó Ẹ̀bùn, Gbìyànjú lẹ́ẹ̀kan sí i",
+        "FAILED_MESSAGE": "Ẹ̀bùn kùnà, jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan sí i",
+        "SUCCESS_MESSAGE": "Ẹ̀bùn rẹ ti ṣàṣeyọrí. Kóòdù voucher {voucher_code}. Ọ̀rẹ́ rẹ pioneer lè gba Ẹ̀bùn rẹ̀ ní ojú-ìwé ìṣọkan ti app Map of Pi ní url “{url}”."
+      },
+      "POPUP": {
+        "COPY": "Daakọ",
+        "COPIED": "Ti daakọ",
+        "CLOSE": "Pa dé"
+      },
+      "TABS": {
+        "EXISTING_MEMBERSHIP": "Ìṣọkan tó wà",
+        "PAY_WITH_PI": "Sanwo pẹlu Pi",
+        "VOUCHER": "Voucher",
+        "STACK_FILL": "Kó Jọ & Kún",
+        "GIFT": "Ẹ̀bùn"
+      },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "Ìpele ìṣọkan lọ́wọ́lọ́wọ́",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "Ọjọ́ ìparí ìṣọkan lọ́wọ́lọ́wọ́",
       "CURRENT_MEMBERSHIP_END_DATE_NO_ACTIVE_MEMBERSHIP": "Ko si ìdárúpọ̀ tó ń ṣiṣẹ́",
@@ -132,6 +170,11 @@
       "AUTH_REQUIRED": "A kò tíì jẹ́rìí sí ìdánimọ̀ rẹ. Jọ̀wọ́ tún ojú ìwé náà ṣe."
     },
     "SELLER_REGISTRATION": {
+      "TABS": {
+        "DETAILS": "Àwọn alaye Olùtajà mi",
+        "ITEMS": "Àwọn ọjà mi",
+        "ORDERS": "Àwọn àṣẹ Olùtajà mi"
+      },
       "SELLER_REGISTRATION_HEADER": "Isakoso Onisowo",
       "SELLER_RESTRICTION_MESSAGE": "Ile-iṣẹ tita rẹ wà ní agbègbè tí Pi Network ti ṣe àtìlẹyìn sí, nítorí náà a máa títìpa ami àtẹ̀jáde rẹ látinú maapu fún gbogbo àwọn onílo",
       "SELLER_DETAILS_LABEL": "Awọn alaye Olutaja",
@@ -240,6 +283,11 @@
       "ORDER_DISPATCHED_COLLECTED_LABEL": "Àṣẹ ránṣẹ́ / ti gba"
     },
     "BUY_FROM_SELLER": {
+      "TABS": {
+        "DETAILS": "Àwọn alaye Olùtajà",
+        "ITEMS": "Àwọn ọjà Olùtajà",
+        "CONTACT": "Àwọn olùbásọ̀rọ̀ Olùtajà"
+      },
       "BUY_FROM_SELLER_HEADER": "Ra oja ni owo olutaja",
       "SELLER_DETAILS_LABEL": "Awọn alaye Olutaja",                  
       "SELLER_ADDRESS_POSITION_LABEL": "Adirẹsi Olutaja tabi Ibi to wa",
@@ -270,6 +318,11 @@
       "ORDER_FAILED_OR_MAPPI_REQUIRED_MESSAGE": "A kò lè ṣe ìṣẹ̀lẹ̀ àṣẹ náà. Jọwọ tún gbìmọ̀ ṣe, kí o sì rí i dájú pé o ní o kere tán 1 mappi."
     },
     "REVIEWS": {
+      "TABS": {
+        "GIVE_REVIEW": "Fún ni àtúnyẹ̀wò",
+        "RECEIVED_REVIEWS": "Àwọn àtúnyẹ̀wò tí a gbà",
+        "GIVEN_REVIEWS": "Àwọn àtúnyẹ̀wò tí a fún"
+      },
       "REVIEWS_HEADER": "Atunyẹwo",
       "GIVE_REVIEW_SECTION_HEADER": "Fún àtúnyẹ̀wò sí aṣáájú-ọ̀nà yìí", 
       "REVIEWS_GIVEN_SECTION_HEADER": "Àwọn àyẹ̀wò tí aṣáájú-ọ̀nà yìí fi fún Pionnier yi", 
@@ -460,6 +513,11 @@
     },
     "MAP_CENTER": {
       "SEARCH_BAR_PLACEHOLDER": "Ṣawari ipo kan, ilu, tabi adirẹsi",
+      "PAGE_TITLE": "Àwọn Àárín Màpù",
+      "TABS": {
+        "SEARCH_CENTER": "Àárín Wíwá",
+        "SELL_CENTER": "Àárín Títà"
+      },
       "VALIDATION": {
         "MAP_CENTER_SUCCESS_MESSAGE": "A ti fipamọ ile-iṣẹ rẹ dara dada",
         "SELL_CENTER_SANCTIONED_MESSAGE": "Ibi ti o yan dabi pe o wa ninu agbegbe ti a fi idiwọ si. Ti a ba fọwọsi, a le yọ aami tita rẹ kuro lori maapu."

@@ -49,6 +49,44 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "Lidantɔ",
+      "STACK_FILL": {
+        "SELECT_MEMBERSHIP_LABEL": "Lidantɔ e a jló é",
+        "STACKED_VOUCHERS_VALUE_LABEL": "Voucher e a kplé lɛ sín akwɛ",
+        "FILL_BY_PAY_WITH_PI_LABEL": "Sɔn Pi bo gó e kpo é",
+        "STACKABLE_VOUCHERS_LABEL": "Voucher e a sixu kplé lɛ",
+        "NO_VOUCHERS_MESSAGE": "A ɖó voucher ɖebǔ ǎ, zán tab ɖevo",
+        "NO_STACKABLE_VOUCHERS_MESSAGE": "A ɖó voucher e a sixu kplé é ɖebǔ ǎ, zán Voucher tab ɔ bo yí triple gold voucher",
+        "EXPIRES_LABEL": "É na vɔ {date}",
+        "NO_EXPIRY_LABEL": "É ɖó vivɔnu ǎ",
+        "PAYMENT_CANCELLED_MESSAGE": "È ɖó sɔn akwɛ ɔ tɛ",
+        "MEMBERSHIP_ACTIVATED_MESSAGE": "Lidantɔ yɔyɔ ko jɛ wiwa mɛ",
+        "REDEEM_FAILED_MESSAGE": "Yíyí ɔ ma ɖì ǎ, vɔ́ tè kpɔ́n"
+      },
+      "GIFT": {
+        "RECEIVER_LABEL": "Pioneer",
+        "RECEIVER_PLACEHOLDER": "Mɛ ɖé wɛ na yí Nunina towe",
+        "PICK_GIFT_LABEL": "Sɔ́ lidantɔ alǒ mappi e a na na é",
+        "SEND": "Sɛ́ dó",
+        "REVIEW_LABEL": "Kpondewu e a na kpo Nunina towe",
+        "DEFAULT_REVIEW_COMMENT": "Mi kú dɛ̀n, nǔ bǐ ɖò ganji. Un na voucher we bo nyí ajɔ",
+        "RECEIVER_REQUIRED_MESSAGE": "Wlan pioneer e na yí Nunina towe é sín Pi nyikɔ",
+        "SELF_GIFT_MESSAGE": "A sixu sɛ́ Nunina dó hwi ɖésúnɔ ǎ",
+        "PAYMENT_CANCELLED_MESSAGE": "È ɖó Nunina sín akwɛ sɔnsɔn tɛ, Vɔ́ tè kpɔ́n",
+        "FAILED_MESSAGE": "Nunina ɔ ma ɖì ǎ, vɔ́ tè kpɔ́n",
+        "SUCCESS_MESSAGE": "Nunina towe ɖì ganji. Voucher code {voucher_code}. Xɔ́ntɔn pioneer towe sixu yí Nunina tɔn ɖò Map of Pi app sín membership screen jí ɖò url “{url}”."
+      },
+      "POPUP": {
+        "COPY": "Kɔpi",
+        "COPIED": "È kɔpi",
+        "CLOSE": "Sú"
+      },
+      "TABS": {
+        "EXISTING_MEMBERSHIP": "Lidantɔ e ɖo te é",
+        "PAY_WITH_PI": "Sɔn Pi",
+        "VOUCHER": "Voucher",
+        "STACK_FILL": "Kplé & Gó",
+        "GIFT": "Nunina"
+      },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "Xɔsu lidantɔ to yì",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "Xɔsu lidantɔ to yì ɖeɖe",
       "CURRENT_MEMBERSHIP_END_DATE_NO_ACTIVE_MEMBERSHIP": "Asi kpɔxɔ nɔ we ɖe",
@@ -132,6 +170,11 @@
       "AUTH_REQUIRED": "A ma yin authentication. Kplɔ́n, refresh page ɔ."
     },
     "SELLER_REGISTRATION": {
+      "TABS": {
+        "DETAILS": "Nǔsátɔ́ sín gbigbajemin ce",
+        "ITEMS": "Nǔ ce lɛ",
+        "ORDERS": "Nǔsátɔ́ sín cómandi ce lɛ"
+      },
       "SELLER_REGISTRATION_HEADER": "Dohwɛ ƒɛnu",
       "SELLER_RESTRICTION_MESSAGE": "Wɛ́n nɔn nu wɛ̀ gbà lɛ yì Pi Network tɔ́n sèsin wɛ̀, ɖe ɖò ɖò wɛ́n ɖò sù mapa xó xò wɛ̀ nɔn ɖokàn mì",
       "SELLER_DETAILS_LABEL": "Nǔsátɔ́ sín gbigbajemin",
@@ -240,6 +283,11 @@
       "ORDER_DISPATCHED_COLLECTED_LABEL": "Wɛgbɛ dɔ / tɔn hɔn"
     },
     "BUY_FROM_SELLER": {
+      "TABS": {
+        "DETAILS": "Nǔsátɔ́ sín gbigbajemin",
+        "ITEMS": "Nǔsátɔ́ sín nǔ lɛ",
+        "CONTACT": "Nǔsátɔ́ sín kɔntaki lɛ"
+      },
       "BUY_FROM_SELLER_HEADER": "Xo do sato gon",
       "SELLER_DETAILS_LABEL": "Nǔsatɔ́ sín xo",
       "SELLER_ADDRESS_POSITION_LABEL": "Adlɛsi alo noten he min mi no sa onu te",
@@ -270,6 +318,11 @@
       "ORDER_FAILED_OR_MAPPI_REQUIRED_MESSAGE": "Àyẹ̀wò náà kɔ́ sílẹ̀. Jọ̀wọ́, tún gbìmọ̀ ṣe lẹ́ẹ̀kansi kí o sì ríi dájú pé o ní o kere tán 1 mappi."
     },
     "REVIEWS": {
+      "TABS": {
+        "GIVE_REVIEW": "Na kpondewu",
+        "RECEIVED_REVIEWS": "Kpondewu e è yí lɛ",
+        "GIVEN_REVIEWS": "Kpondewu e è na lɛ"
+      },
       "REVIEWS_HEADER": "Kpondewu",
       "GIVE_REVIEW_SECTION_HEADER": "Na xoxin nu nukonto he lo",
       "REVIEWS_GIVEN_SECTION_HEADER": "Xóɖɔɖókpɔ́ e nukɔntɔ́ élɔ́ ná é",
@@ -460,6 +513,11 @@
     },
     "MAP_CENTER": {
       "SEARCH_BAR_PLACEHOLDER": "Ba oxo ton ɖe, abǐ adlɛsi ɖe",
+      "PAGE_TITLE": "Kàtì sín tito lɛ",
+      "TABS": {
+        "SEARCH_CENTER": "Tɛn e mɛ è nɔ ba nǔ ɖè é",
+        "SELL_CENTER": "Nǔsatɔ́ sín tito"
+      },
       "VALIDATION": {
         "MAP_CENTER_SUCCESS_MESSAGE": "Ŋkɔ́ nì wɛ́ ɖò dàn ná tɔ́n nɔ kplɔ́ mɛ",
         "SELL_CENTER_SANCTIONED_MESSAGE": "Aɖe nu kple aɖe bɔxɔ gbe na to ɖa aɖo. So yè kpli, egbè nu hãɖe ɖa wà map."

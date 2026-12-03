@@ -120,6 +120,23 @@ export interface IVoucher {
   pi_uid: string | null;       // null = open/developer voucher (e.g. 1stOnlineShop)
   expiry_date: Date | null;    // null = no expiry
   redeemed_at: Date | null;    // set to Date.now() on redemption
+  pi_value?: number;           // pi-equivalent value of the voucher (from the backend)
+};
+
+export enum GiftStatus {
+  Pending = 'Pending',
+  Completed = 'Completed',
+  Cancelled = 'Cancelled',
+}
+
+export interface IGift {
+  _id: string;
+  giver_username: string;
+  receiver_username: string;
+  membership_class: MembershipClassType;
+  amount: number;
+  status: GiftStatus;
+  voucher_code: string | null;
 };
 
 // ========================
@@ -325,7 +342,18 @@ export interface PickedItems {
 export enum PaymentType {
   Membership = 'Membership',
   BuyerCheckout = 'Buyer Checkout',
+  VoucherStackFill = 'Voucher Stack Fill',
+  Gift = 'Gift',
 }
+
+export type VoucherStackFillPaymentMetadataType = {
+  membership_class: MembershipClassType;
+  voucher_ids: string[];
+};
+
+export type GiftPaymentMetadataType = {
+  gift_id: string;
+};
 
 export enum U2UPaymentStatus {
   Pending = 'Pending',
@@ -352,6 +380,8 @@ export type PaymentDataType = {
     payment_type: PaymentType;
     OrderPayment?: OrderPaymentMetadataType;
     MembershipPayment?: MembershipPaymentMetadataType;
+    VoucherStackFillPayment?: VoucherStackFillPaymentMetadataType;
+    GiftPayment?: GiftPaymentMetadataType;
   };
 };
 
