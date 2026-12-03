@@ -85,15 +85,26 @@ function Navbar() {
             </Link>
           </div>
 
-          <div className={`${styles.nav_item}  ${(!isAppManager) && 'disabled'}`}>
-            <Link href={ isAppManager ? `/${locale}/admin/app-management` : `/${locale}` }>
+          <div
+            className={`${styles.nav_item} ${isAppManager === true ? '' : styles.nav_item_static}`}
+          >
+            {isAppManager === true ? (
+              <Link href={`/${locale}/admin/app-management`}>
+                <Image
+                  src="/images/logo.svg"
+                  alt="Map of Pi logo"
+                  width={34}
+                  height={34}
+                />
+              </Link>
+            ) : (
               <Image
                 src="/images/logo.svg"
-                alt="Map of Pi Home Logo"
+                alt="Map of Pi logo"
                 width={34}
                 height={34}
               />
-            </Link>
+            )}
           </div>
 
           <div className={`${styles.nav_item}`}>
