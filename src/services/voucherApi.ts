@@ -1,6 +1,6 @@
 import axios from "axios";
 import axiosClient from "@/config/client";
-import { IMembership, IVoucher, MembershipClassType } from "@/constants/types";
+import { IMembership, IVoucher, VoucherRewardType } from "@/constants/types";
 import logger from "../../logger.config.mjs"
 import { getApiError } from "@/utils/getApiError";
 
@@ -79,7 +79,7 @@ export const redeemVoucher = async (voucher_id: string): Promise<IVoucherRedempt
 export const checkUnusedDuplicateVoucher = async (params: {
   pi_username: string,
   voucher_code: string,
-  membership_class: MembershipClassType,
+  membership_class: VoucherRewardType,
 }): Promise<boolean> => {
   try {
     const response = await axiosClient.get("/voucher/unused-duplicate", { params });
@@ -114,7 +114,7 @@ const getAddVoucherError = (error: unknown): string => {
 export const addVoucher = async (body: {
   pi_username: string,
   voucher_code: string,
-  membership_class: MembershipClassType,
+  membership_class: VoucherRewardType,
   validity_period: number,
 }): Promise<IAddVoucherResult> => {
   try {

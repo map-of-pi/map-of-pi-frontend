@@ -8,13 +8,15 @@ import MembershipIcon from '@/components/shared/membership/MembershipIcon';
 import { payWithPi } from "@/config/payment";
 import { dummyList } from "@/constants/mock"
 import { 
+  MappiCreditType,
   MembershipClassType, 
   MembershipOption, 
   membershipBuyOptions, 
   MembershipBuyType,
   PaymentDataType, 
   PaymentType, 
-  IVoucher
+  IVoucher,
+  VoucherRewardType,
 } from "@/constants/types"
 import { fetchMembership, fetchMembershipList } from "@/services/membershipApi"
 import { fetchUserVouchers, redeemVoucher } from "@/services/voucherApi";
@@ -26,7 +28,7 @@ import logger from "../../../../../logger.config.mjs";
 export default function MembershipPage() {
   const { currentUser, showAlert, userMembership, setUserMembership, setIsSaveLoading, isSaveLoading } = useContext(AppContext);
   const [membershipList, setMembershipList] = useState<MembershipOption[]>(dummyList);
-  const [selectedMembership, setSelectedMembership] = useState<MembershipClassType>(MembershipClassType.GREEN);
+  const [selectedMembership, setSelectedMembership] = useState<VoucherRewardType>(MembershipClassType.GREEN);
   const [totalAmount, setTotalAmount] = useState<number>(0.00);
   const [selectedMethod, setSelectedMethod] = useState<MembershipBuyType>(MembershipBuyType.BUY);
   const [selectedVoucher, setSelectedVoucher] = useState<IVoucher | null>(null);
@@ -51,8 +53,8 @@ export default function MembershipPage() {
     }
   };
 
-  const isSingleMappi = (newClass: MembershipClassType) => { 
-    return newClass === MembershipClassType.SINGLE
+  const isSingleMappi = (newClass: VoucherRewardType) => {
+    return newClass === MappiCreditType.SINGLE
   };
 
   const onPaymentComplete = async (data:any) => {

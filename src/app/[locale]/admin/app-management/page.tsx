@@ -12,8 +12,10 @@ import TabShuttle, { TabItem } from '@/components/shared/tabShuttle/TabShuttle';
 import { 
   AdminType, 
   AppManagerRoleType,
+  MappiCreditType,
   MembershipClassType,
-  MembershipOption 
+  MembershipOption,
+  VoucherRewardType,
 } from '@/constants/types';
 import { StatsData, SUBHEADER } from '@/constants/mock';
 import MembershipIcon from '@/components/shared/membership/MembershipIcon';
@@ -434,7 +436,7 @@ const AddVouchersTab = ({
   const [membershipList, setMembershipList] = useState<MembershipOption[]>([]);
   const [membershipStatus, setMembershipStatus] = useState<LoadStatus>('loading');
   const [membershipReloadKey, setMembershipReloadKey] = useState(0);
-  const [selectedMembership, setSelectedMembership] = useState<MembershipClassType>(MembershipClassType.GREEN);
+  const [selectedMembership, setSelectedMembership] = useState<VoucherRewardType>(MembershipClassType.GREEN);
   const isFormReady = membershipStatus === 'ready';
   const [recipient, setRecipient] = useState('');
   // Username confirmed by the backend; the voucher is created for exactly this user.
@@ -445,8 +447,8 @@ const AddVouchersTab = ({
   const [showConfirmDialog, setShowConfirmDialog] = useState<boolean>(false);
   const [dialogueMessage, setDialogueMessage] = useState<string>('');
 
-  const isSingleMappi = (newClass: MembershipClassType) => { 
-    return newClass === MembershipClassType.SINGLE
+  const isSingleMappi = (newClass: VoucherRewardType) => {
+    return newClass === MappiCreditType.SINGLE
   };
 
   const handleSave = async () => {
