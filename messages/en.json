@@ -66,12 +66,16 @@
       "PICK_FROM_AVAILABLE_VOUCHERS": "Pick from available vouchers",
       "VALIDATION": {
         "SUCCESSFUL_MEMBERSHIP_ACTIVATION_MESSAGE": "Membership activated successfully",
+        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "Voucher redeemed successfully",
+        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "Voucher redemption failed",
+        "FAILED_LOAD_VOUCHERS_MESSAGE": "Failed to load your vouchers",
         "FAILED_LOAD_MEMBERSHIP_MESSAGE": "Failed to load membership data",
         "FAILED_MEMBERSHIP_PAYMENT_MESSAGE": "Failed membership payment",
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "User must be logged in to make a payment"
       }
     },
     "APP_MANAGEMENT": {
+      "RETRY": "Retry",
       "HEADER": "App Management",
       "TABS": {
         "STATISTICS": "Statistics",
@@ -79,6 +83,7 @@
         "ADD_VOUCHERS": "Add vouchers"
       },
       "STATISTICS": {
+        "LOAD_ERROR": "Unable to load statistics. Please try again.",
         "USAGE_NUMBERS": "Usage numbers",
         "CURRENT_MEMBERSHIP_TOTALS": "Current membership totals",
         "REGISTERED_USERS": "Registered users",
@@ -97,8 +102,7 @@
         "ADD": "Add",
         "REMOVE": "Remove",
         "LIST_OF_ADMINS": "List of admins:",
-        "ADMIN_ADDED": "Admin added successfully.",
-        "ADMIN_REMOVED": "Admin removed successfully.",
+        "ADMIN_TABLE_UPDATED": "Admin table updated",
         "PIONEER_NOT_ADMIN": "Pioneer is not an admin.",
         "FETCH_ADMINS_ERROR": "Unable to fetch admins.",
         "ADD_ADMIN_ERROR": "Unable to add admin.",
@@ -121,6 +125,10 @@
         "VOUCHER_SAVED": "Voucher saved",
         "ASSIGN_VOUCHER_ERROR": "Unable to assign voucher",
         "ADD_VOUCHER_ERROR": "Error adding voucher",
+        "PIONEER_NOT_FOUND": "Pioneer {pioneer} is not a Map of Pi user.",
+        "VERIFY_PIONEER_ERROR": "Unable to verify the Pioneer. Please try again.",
+        "DUPLICATE_CHECK_ERROR": "Unable to check existing vouchers. Please try again.",
+        "DUPLICATE_UNUSED_VOUCHER": "This pioneer already has this voucher, and it's unused.",
         "LOAD_MEMBERSHIP_ERROR": "Failed to load membership data",
         "SAVE": "Save"
       },
@@ -416,6 +424,7 @@
     "CONFIRM_DELETE": "Do you really want to delete this item? This action cannot be undone.",
     "SAVE": "Save",
     "CONFIRM": "Confirm",
+    "CANCEL": "Cancel",
     "CONFIRM_DIALOG": "You have unsaved changes. Do you really want to leave?",
     "USER_INFORMATION": {
       "PI_USERNAME_LABEL": "Pi username",

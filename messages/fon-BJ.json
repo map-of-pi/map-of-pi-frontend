@@ -66,12 +66,16 @@
       "PICK_FROM_AVAILABLE_VOUCHERS": "Tia voucher lɛ́ si lɛ́",
       "VALIDATION": {
         "SUCCESSFUL_MEMBERSHIP_ACTIVATION_MESSAGE": "Mɛmbɛship gán hɛ̀ wá nù",
+        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "Voucher redeemed successfully",
+        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "Voucher redemption failed",
+        "FAILED_LOAD_VOUCHERS_MESSAGE": "Failed to load your vouchers",
         "FAILED_LOAD_MEMBERSHIP_MESSAGE": "Mɛmbɛship dàtá hɛ̀ wá nù",
         "FAILED_MEMBERSHIP_PAYMENT_MESSAGE": "Mɛmbɛship dàtá hɛ̀ wá nù",
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "Sɛ́sɛnɔ gbɛtɔ yì yí log in ɖò wɛ nɔ hɛn nu ka"
       }
     },
     "APP_MANAGEMENT": {
+      "RETRY": "Tẹ́kpɔ́ ba",
       "HEADER": "App ɖɔɖɔ",
       "TABS": {
         "STATISTICS": "Xexlẽ",
@@ -79,6 +83,7 @@
         "ADD_VOUCHERS": "Sɔ voucher lɛ kpe ɖe eŋu"
       },
       "STATISTICS": {
+        "LOAD_ERROR": "Ma sixu xɔ statistics lɛ. Kplɔ́n, tẹ́kpɔ́ ba.",
         "USAGE_NUMBERS": "Zinzɔn xexlẽ",
         "CURRENT_MEMBERSHIP_TOTALS": "Membership lɛ xexlẽ towe",
         "REGISTERED_USERS": "Mɛ si lɛ ŋlɔ ŋkɔ",
@@ -97,8 +102,7 @@
         "ADD": "Sɔ kpe ɖe eŋu",
         "REMOVE": "Ɖe ɖa",
         "LIST_OF_ADMINS": "Admin lɛ:",
-        "ADMIN_ADDED": "Admin yin kpe ɖe eŋu ganji.",
-        "ADMIN_REMOVED": "Admin yin ɖe ɖa ganji.",
+        "ADMIN_TABLE_UPDATED": "Admin lɛ tɔn table ɔ yin yọyɔ",
         "PIONEER_NOT_ADMIN": "Pioneer ɔ ma nyi Admin.",
         "FETCH_ADMINS_ERROR": "Ma sixu mɔ Admin lɛ.",
         "ADD_ADMIN_ERROR": "Ma sixu sɔ Admin kpe ɖe eŋu.",
@@ -121,10 +125,14 @@
         "VOUCHER_SAVED": "Voucher ɔ yin ɖo ɖi",
         "ASSIGN_VOUCHER_ERROR": "Ma sixu sɔ voucher ɔ na mɛ ɔ",
         "ADD_VOUCHER_ERROR": "Vodada wá le voucher ɔ kpekpe ɖe eŋu mɛ",
+        "PIONEER_NOT_FOUND": "Pioneer {pioneer} ma nyi Map of Pi zanwatɔ.",
+        "VERIFY_PIONEER_ERROR": "Ma sixu ɖo kpe Pioneer ɔ ji. Kplɔ́n, tẹ́kpɔ́ ba.",
+        "DUPLICATE_CHECK_ERROR": "Ma sixu kpɔ voucher lɛ si tin xoxo. Kplɔ́n, tẹ́kpɔ́ ba.",
+        "DUPLICATE_UNUSED_VOUCHER": "Pioneer ɔ ɖo voucher ehe xoxo, bo ma ko zan ẹ.",
         "LOAD_MEMBERSHIP_ERROR": "Ma sixu xɔ Membership data ɔ",
-        "SAVE": "Save"
+        "SAVE": "Ɖo ɖi"
       },
-      "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
+      "AUTH_REQUIRED": "A ma yin authentication. Kplɔ́n, refresh page ɔ."
     },
     "SELLER_REGISTRATION": {
       "SELLER_REGISTRATION_HEADER": "Dohwɛ ƒɛnu",
@@ -416,6 +424,7 @@
     "CONFIRM_DELETE": "A ka ganjɛwu ɖɔ a jló na súnsún nǔ élɔ́ nugbo à? Bonú è súsun nǔ élɔ́ vɔ , ye sɔ na mo à.",
     "SAVE": "Hɛn",
     "CONFIRM": "Ganmɛ",
+    "CANCEL": "Cancel",
     "CONFIRM_DIALOG": "A ɖo ɖyɔɖyɔ e ma ko hɛn ɖ'ayi ǎ lɛ. A jlo na gosin nugbo a?",
     "USER_INFORMATION": {
       "PI_USERNAME_LABEL": "Pi nyikɔ mitɔn",

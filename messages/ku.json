@@ -66,12 +66,16 @@
       "PICK_FROM_AVAILABLE_VOUCHERS": "Ji voucherên berdest hilbijêre",
       "VALIDATION": {
         "SUCCESSFUL_MEMBERSHIP_ACTIVATION_MESSAGE": "Endamtî bi serkeftî hate aktîfkirin",
+        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "Voucher redeemed successfully",
+        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "Voucher redemption failed",
+        "FAILED_LOAD_VOUCHERS_MESSAGE": "Failed to load your vouchers",
         "FAILED_LOAD_MEMBERSHIP_MESSAGE": "Barkirina daneyên endametiyê neserket",
         "FAILED_MEMBERSHIP_PAYMENT_MESSAGE": "Tezmînata endametiyê têk çû",
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "Ji bo kirina dravdanê divê bikarhêner têkeve hesabê xwe"
       }
     },
     "APP_MANAGEMENT": {
+      "RETRY": "Retry",
       "HEADER": "Rêveberiya Appê",
       "TABS": {
         "STATISTICS": "Statîstîk",
@@ -79,6 +83,7 @@
         "ADD_VOUCHERS": "Voucheran lê zêde bike"
       },
       "STATISTICS": {
+        "LOAD_ERROR": "Unable to load statistics. Please try again.",
         "USAGE_NUMBERS": "Hejmara bikaranînê",
         "CURRENT_MEMBERSHIP_TOTALS": "Hejmara Membership ya niha",
         "REGISTERED_USERS": "Bikarhênerên tomarkirî",
@@ -97,8 +102,7 @@
         "ADD": "Lê zêde bike",
         "REMOVE": "Rake",
         "LIST_OF_ADMINS": "Lîsteya adminan:",
-        "ADMIN_ADDED": "Admin bi serkeftî hate zêdekirin.",
-        "ADMIN_REMOVED": "Admin bi serkeftî hate rakirin.",
+        "ADMIN_TABLE_UPDATED": "Admin table updated",
         "PIONEER_NOT_ADMIN": "Pioneer ne admin e.",
         "FETCH_ADMINS_ERROR": "Admin nehatin wergirtin.",
         "ADD_ADMIN_ERROR": "Admin nehat zêdekirin.",
@@ -121,10 +125,14 @@
         "VOUCHER_SAVED": "Voucher hate tomarkirin",
         "ASSIGN_VOUCHER_ERROR": "Voucher nehat veqetandin",
         "ADD_VOUCHER_ERROR": "Di zêdekirina voucherê de çewtî çêbû",
+        "PIONEER_NOT_FOUND": "Pioneer {pioneer} ne bikarhênerê Map of Pi ye.",
+        "VERIFY_PIONEER_ERROR": "Pioneer nehat piştrastkirin. Ji kerema xwe dîsa biceribînin.",
+        "DUPLICATE_CHECK_ERROR": "Voucherên heyî nehatin kontrolkirin. Ji kerema xwe dîsa biceribînin.",
+        "DUPLICATE_UNUSED_VOUCHER": "Ev Pioneer jixwe vê voucherê heye û hîn ew bi kar neaniye.",
         "LOAD_MEMBERSHIP_ERROR": "Daneyên Membership nehatin barkirin",
-        "SAVE": "Save"
+        "SAVE": "Tomar bike"
       },
-      "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
+      "AUTH_REQUIRED": "Nasnameya we nehatiye piştrastkirin. Ji kerema xwe rûpelê nûve bikin."
     },
     "SELLER_REGISTRATION": {
       "SELLER_REGISTRATION_HEADER": "Rêveberiya Firoşkar",
@@ -416,6 +424,7 @@
     "CONFIRM_DELETE": "Bi rastî dixwazî vê tiştê jê bibî? Ev çalakî nayê vegerandin.",
     "SAVE": "Rizgarkirin",
     "CONFIRM": "Tesdîqkirin",
+    "CANCEL": "Cancel",
     "CONFIRM_DIALOG": "Guhertinên te yên nehatine tomarkirin hene. Bi rastî tu dixwazî biçî?",
     "USER_INFORMATION": {
       "PI_USERNAME_LABEL": "Pi navê bikarhêner",

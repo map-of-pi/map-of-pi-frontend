@@ -67,12 +67,16 @@
       "PICK_FROM_AVAILABLE_VOUCHERS": "Wähle aus den verfügbaren Gutscheinen",
       "VALIDATION": {
         "SUCCESSFUL_MEMBERSHIP_ACTIVATION_MESSAGE": "Mitgliedschaft erfolgreich aktiviert",
+        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "Gutschein erfolgreich eingelöst",
+        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "Einlösen des Gutscheins fehlgeschlagen",
+        "FAILED_LOAD_VOUCHERS_MESSAGE": "Deine Gutscheine konnten nicht geladen werden",
         "FAILED_LOAD_MEMBERSHIP_MESSAGE": "Mitgliedsdaten konnten nicht geladen werden",
         "FAILED_MEMBERSHIP_PAYMENT_MESSAGE": "Mitgliedschaftszahlung fehlgeschlagen",
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "Der Benutzer muss angemeldet sein, um eine Zahlung vorzunehmen"
       }
     },
     "APP_MANAGEMENT": {
+      "RETRY": "Erneut versuchen",
       "HEADER": "App-Verwaltung",
       "TABS": {
         "STATISTICS": "Statistiken",
@@ -80,6 +84,7 @@
         "ADD_VOUCHERS": "Gutscheine hinzufügen"
       },
       "STATISTICS": {
+        "LOAD_ERROR": "Statistiken konnten nicht geladen werden. Bitte versuche es erneut.",
         "USAGE_NUMBERS": "Nutzungszahlen",
         "CURRENT_MEMBERSHIP_TOTALS": "Aktuelle Mitgliedschaftszahlen",
         "REGISTERED_USERS": "Registrierte Benutzer",
@@ -98,8 +103,7 @@
         "ADD": "Hinzufügen",
         "REMOVE": "Entfernen",
         "LIST_OF_ADMINS": "Liste der Admins:",
-        "ADMIN_ADDED": "Admin erfolgreich hinzugefügt.",
-        "ADMIN_REMOVED": "Admin erfolgreich entfernt.",
+        "ADMIN_TABLE_UPDATED": "Admin-Tabelle aktualisiert",
         "PIONEER_NOT_ADMIN": "Pioneer ist kein Admin.",
         "FETCH_ADMINS_ERROR": "Admins konnten nicht abgerufen werden.",
         "ADD_ADMIN_ERROR": "Admin konnte nicht hinzugefügt werden.",
@@ -122,10 +126,14 @@
         "VOUCHER_SAVED": "Gutschein gespeichert",
         "ASSIGN_VOUCHER_ERROR": "Gutschein konnte nicht zugewiesen werden",
         "ADD_VOUCHER_ERROR": "Fehler beim Hinzufügen des Gutscheins",
+        "PIONEER_NOT_FOUND": "Pioneer {pioneer} ist kein Map of Pi-Nutzer.",
+        "VERIFY_PIONEER_ERROR": "Pioneer konnte nicht überprüft werden. Bitte versuche es erneut.",
+        "DUPLICATE_CHECK_ERROR": "Vorhandene Gutscheine konnten nicht überprüft werden. Bitte versuche es erneut.",
+        "DUPLICATE_UNUSED_VOUCHER": "Dieser Pioneer hat diesen Gutschein bereits, und er ist unbenutzt.",
         "LOAD_MEMBERSHIP_ERROR": "Membership-Daten konnten nicht geladen werden",
-        "SAVE": "Save"
+        "SAVE": "Speichern"
       },
-      "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
+      "AUTH_REQUIRED": "Du bist nicht authentifiziert. Bitte aktualisiere die Seite."
     },
     "SELLER_REGISTRATION": {
       "SELLER_REGISTRATION_HEADER": "Verkäuferverwaltung",
@@ -417,6 +425,7 @@
     "CONFIRM_DELETE": "Möchten Sie diesen Artikel wirklich löschen? Diese Aktion kann nicht rückgängig gemacht werden.",
     "SAVE": "Sparen",
     "CONFIRM": "Bestätigen",
+    "CANCEL": "Abbrechen",
     "CONFIRM_DIALOG": "Sie haben nicht gespeicherte Änderungen. Willst du wirklich gehen?",
     "USER_INFORMATION": {
       "PI_USERNAME_LABEL": "Pi-Benutzername",
