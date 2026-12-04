@@ -66,6 +66,9 @@
       "PICK_FROM_AVAILABLE_VOUCHERS": "उपलब्ध वाउचर में से चुनें",
       "VALIDATION": {
         "SUCCESSFUL_MEMBERSHIP_ACTIVATION_MESSAGE": "सदस्यता सफलतापूर्वक सक्रिय कर दी गई है",
+        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "वाउचर सफलतापूर्वक भुनाया गया",
+        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "वाउचर भुनाना विफल रहा",
+        "FAILED_LOAD_VOUCHERS_MESSAGE": "आपके वाउचर लोड नहीं हो सके",
         "FAILED_LOAD_MEMBERSHIP_MESSAGE": "सदस्यता डेटा लोड करने में विफल",
         "FAILED_MEMBERSHIP_PAYMENT_MESSAGE": "सदस्यता का भुगतान विफल",
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "भुगतान करने के लिए उपयोगकर्ता को लॉगिन करना आवश्यक है"

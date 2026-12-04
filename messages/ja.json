@@ -66,6 +66,9 @@
       "PICK_FROM_AVAILABLE_VOUCHERS": "利用可能なバウチャーから選択",
       "VALIDATION": {
         "SUCCESSFUL_MEMBERSHIP_ACTIVATION_MESSAGE": "メンバーシップが正常に有効化されました",
+        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "バウチャーを引き換えました",
+        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "バウチャーの引き換えに失敗しました",
+        "FAILED_LOAD_VOUCHERS_MESSAGE": "バウチャーを読み込めませんでした",
         "FAILED_LOAD_MEMBERSHIP_MESSAGE": "メンバーシップデータの読み込みに失敗しました",
         "FAILED_MEMBERSHIP_PAYMENT_MESSAGE": "メンバーシップの支払いに失敗しました",
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "支払いを行うにはユーザーがログインしている必要があります"

@@ -66,6 +66,9 @@
       "PICK_FROM_AVAILABLE_VOUCHERS": "Mevcut kuponlar arasından seçim yapın",
       "VALIDATION": {
         "SUCCESSFUL_MEMBERSHIP_ACTIVATION_MESSAGE": "Üyelik başarıyla etkinleştirildi",
+        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "Kupon başarıyla kullanıldı",
+        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "Kupon kullanılamadı",
+        "FAILED_LOAD_VOUCHERS_MESSAGE": "Kuponlarınız yüklenemedi",
         "FAILED_LOAD_MEMBERSHIP_MESSAGE": "Üyelik verileri yüklenemedi",
         "FAILED_MEMBERSHIP_PAYMENT_MESSAGE": "Başarısız üyelik ödemesi",
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "Ödeme yapmak için kullanıcının oturum açmış olması gerekir"

@@ -66,6 +66,9 @@
       "PICK_FROM_AVAILABLE_VOUCHERS": "Choisissez parmi les bons disponibles",
       "VALIDATION": {
         "SUCCESSFUL_MEMBERSHIP_ACTIVATION_MESSAGE": "Adhésion activée avec succès",
+        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "Bon utilisé avec succès",
+        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "Échec de l'utilisation du bon",
+        "FAILED_LOAD_VOUCHERS_MESSAGE": "Impossible de charger vos bons",
         "FAILED_LOAD_MEMBERSHIP_MESSAGE": "Échec du chargement des données d’adhésion",
         "FAILED_MEMBERSHIP_PAYMENT_MESSAGE": "Échec du paiement de l’adhésion",
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "L’utilisateur doit être connecté pour effectuer un paiement"

@@ -66,6 +66,9 @@
       "PICK_FROM_AVAILABLE_VOUCHERS": "اختر من القسائم المتاحة",
       "VALIDATION": {
         "SUCCESSFUL_MEMBERSHIP_ACTIVATION_MESSAGE": "تم تفعيل العضوية بنجاح",
+        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "تم استرداد القسيمة بنجاح",
+        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "فشل استرداد القسيمة",
+        "FAILED_LOAD_VOUCHERS_MESSAGE": "فشل تحميل قسائمك",
         "FAILED_LOAD_MEMBERSHIP_MESSAGE": "فشل في تحميل بيانات العضوية",
         "FAILED_MEMBERSHIP_PAYMENT_MESSAGE": "فشل دفع رسوم العضوية",
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "يجب أن يقوم المستخدم بتسجيل الدخول لإجراء الدفع"

@@ -66,6 +66,9 @@
       "PICK_FROM_AVAILABLE_VOUCHERS": "Elige entre los cupones disponibles",
       "VALIDATION": {
         "SUCCESSFUL_MEMBERSHIP_ACTIVATION_MESSAGE": "Tu membresía se ha activado con éxito",
+        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "Cupón canjeado correctamente",
+        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "No se pudo canjear el cupón",
+        "FAILED_LOAD_VOUCHERS_MESSAGE": "No se pudieron cargar tus cupones",
         "FAILED_LOAD_MEMBERSHIP_MESSAGE": "Error al cargar los datos de membresía",
         "FAILED_MEMBERSHIP_PAYMENT_MESSAGE": "Pago de membresía fallido",
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "El usuario debe iniciar sesión para realizar un pago"

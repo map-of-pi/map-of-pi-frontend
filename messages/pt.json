@@ -66,6 +66,9 @@
       "PICK_FROM_AVAILABLE_VOUCHERS": "Escolha entre os vouchers disponíveis",
       "VALIDATION": {
         "SUCCESSFUL_MEMBERSHIP_ACTIVATION_MESSAGE": "Adesão ativada com sucesso",
+        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "Voucher resgatado com sucesso",
+        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "Falha ao resgatar o voucher",
+        "FAILED_LOAD_VOUCHERS_MESSAGE": "Não foi possível carregar os seus vouchers",
         "FAILED_LOAD_MEMBERSHIP_MESSAGE": "Falha ao carregar dados de adesão",
         "FAILED_MEMBERSHIP_PAYMENT_MESSAGE": "Falha no pagamento da adesão",
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "O utilizador deve ter sessão iniciada para efetuar um pagamento"

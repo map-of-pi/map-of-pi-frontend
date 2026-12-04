@@ -66,6 +66,9 @@
       "PICK_FROM_AVAILABLE_VOUCHERS": "Chọn từ các voucher có sẵn",
       "VALIDATION": {
         "SUCCESSFUL_MEMBERSHIP_ACTIVATION_MESSAGE": "Kích hoạt hội viên thành công",
+        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "Đổi voucher thành công",
+        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "Đổi voucher thất bại",
+        "FAILED_LOAD_VOUCHERS_MESSAGE": "Không thể tải voucher của bạn",
         "FAILED_LOAD_MEMBERSHIP_MESSAGE": "Không tải được dữ liệu hội viên",
         "FAILED_MEMBERSHIP_PAYMENT_MESSAGE": "Thanh toán hội viên thất bại",
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "Người dùng phải đăng nhập để thực hiện thanh toán"
