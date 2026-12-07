@@ -66,9 +66,9 @@
       "PICK_FROM_AVAILABLE_VOUCHERS": "Tia voucher lɛ́ si lɛ́",
       "VALIDATION": {
         "SUCCESSFUL_MEMBERSHIP_ACTIVATION_MESSAGE": "Mɛmbɛship gán hɛ̀ wá nù",
-        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "Voucher redeemed successfully",
-        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "Voucher redemption failed",
-        "FAILED_LOAD_VOUCHERS_MESSAGE": "Failed to load your vouchers",
+        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "Voucher ɔ yin zan ganji",
+        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "Ma sixu zan voucher ɔ",
+        "FAILED_LOAD_VOUCHERS_MESSAGE": "Ma sixu xɔ voucher lɛ towe",
         "FAILED_LOAD_MEMBERSHIP_MESSAGE": "Mɛmbɛship dàtá hɛ̀ wá nù",
         "FAILED_MEMBERSHIP_PAYMENT_MESSAGE": "Mɛmbɛship dàtá hɛ̀ wá nù",
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "Sɛ́sɛnɔ gbɛtɔ yì yí log in ɖò wɛ nɔ hɛn nu ka"

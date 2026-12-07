@@ -66,9 +66,9 @@
       "PICK_FROM_AVAILABLE_VOUCHERS": "Tia voucher siwo li la dome",
       "VALIDATION": {
         "SUCCESSFUL_MEMBERSHIP_ACTIVATION_MESSAGE": "Membɛship la wótsɔ ɖe eme gɔ̃ hã",
-        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "Voucher redeemed successfully",
-        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "Voucher redemption failed",
-        "FAILED_LOAD_VOUCHERS_MESSAGE": "Failed to load your vouchers",
+        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "Wozã voucher la dzidzedzetɔe",
+        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "Womete ŋu zã voucher la o",
+        "FAILED_LOAD_VOUCHERS_MESSAGE": "Womete ŋu xɔ wò voucherwo o",
         "FAILED_LOAD_MEMBERSHIP_MESSAGE": "Membeshiip data la akpɔm le eme",
         "FAILED_MEMBERSHIP_PAYMENT_MESSAGE": "Membɛship ka no antumi anyi",
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "Ɛsɛ be ƒeɖeɖe la nà log in abe alea nàtsɔ ka"

@@ -66,9 +66,9 @@
       "PICK_FROM_AVAILABLE_VOUCHERS": "Yi paw fi voucher ahorow a ɛwɔ hɔ mu",
       "VALIDATION": {
         "SUCCESSFUL_MEMBERSHIP_ACTIVATION_MESSAGE": "Membɛship no ayɛ active yie",
-        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "Voucher redeemed successfully",
-        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "Voucher redemption failed",
-        "FAILED_LOAD_VOUCHERS_MESSAGE": "Failed to load your vouchers",
+        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "Wɔde voucher no adi dwuma yiye",
+        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "Yɛantumi amfa voucher no anni dwuma",
+        "FAILED_LOAD_VOUCHERS_MESSAGE": "Yɛantumi ankyerɛ wo vouchers no",
         "FAILED_LOAD_MEMBERSHIP_MESSAGE": "Ɛyɛɛ mfomso wɔ membɛship data no so",
         "FAILED_MEMBERSHIP_PAYMENT_MESSAGE": "Membɛship ka no wɔ mfomso",
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "Ɛsɛ sɛ ɔdehye no hyɛ mu ansa na ɔtumi yɛ sika so ka"

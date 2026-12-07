@@ -66,9 +66,9 @@
       "PICK_FROM_AVAILABLE_VOUCHERS": "Ji voucherên berdest hilbijêre",
       "VALIDATION": {
         "SUCCESSFUL_MEMBERSHIP_ACTIVATION_MESSAGE": "Endamtî bi serkeftî hate aktîfkirin",
-        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "Voucher redeemed successfully",
-        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "Voucher redemption failed",
-        "FAILED_LOAD_VOUCHERS_MESSAGE": "Failed to load your vouchers",
+        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "Voucher bi serkeftî hate bikaranîn",
+        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "Voucher nehat bikaranîn",
+        "FAILED_LOAD_VOUCHERS_MESSAGE": "Voucherên te nehatin barkirin",
         "FAILED_LOAD_MEMBERSHIP_MESSAGE": "Barkirina daneyên endametiyê neserket",
         "FAILED_MEMBERSHIP_PAYMENT_MESSAGE": "Tezmînata endametiyê têk çû",
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "Ji bo kirina dravdanê divê bikarhêner têkeve hesabê xwe"

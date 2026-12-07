@@ -66,9 +66,9 @@
       "PICK_FROM_AVAILABLE_VOUCHERS": "Yan lára àwọn voucher tó wà",
       "VALIDATION": {
         "SUCCESSFUL_MEMBERSHIP_ACTIVATION_MESSAGE": "Ìforúkọsílẹ̀ ọmọ ẹgbẹ́ ti ṣàkóso ní àṣeyọrí",
-        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "Voucher redeemed successfully",
-        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "Voucher redemption failed",
-        "FAILED_LOAD_VOUCHERS_MESSAGE": "Failed to load your vouchers",
+        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "A ti lo voucher náà ní àṣeyọrí",
+        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "A kò lè lo voucher náà",
+        "FAILED_LOAD_VOUCHERS_MESSAGE": "A kò lè ṣàfihàn àwọn voucher rẹ",
         "FAILED_LOAD_MEMBERSHIP_MESSAGE": "A kò lè gbé data ọmọ ẹgbẹ́ wọlé",
         "FAILED_MEMBERSHIP_PAYMENT_MESSAGE": "Ìsanwó ìforúkọsílẹ̀ ọmọ ẹgbẹ́ kọ̀ ló ṣàṣeyọrí",
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "Olùmúlò gbọ́dọ̀ wọlé kí ó tó lè ṣe ìsanwó"
