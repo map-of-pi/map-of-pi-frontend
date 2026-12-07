@@ -25,6 +25,13 @@ export const fetchUserVouchers = async (): Promise<IUserVouchersResult> => {
       response
     });
 
+    if (response.status === 204) {
+      return {
+        success: true,
+        vouchers: []
+      };
+    }
+
     if (response.status !== 200) {
       logger.info(`Invalid user voucher successful, ${response.data.message}`);
 
