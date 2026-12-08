@@ -64,7 +64,6 @@ export interface AdminType {
 // MEMBERSHIP MODELS
 // ========================
 export enum MembershipClassType {
-  SINGLE = 'Single',
   CASUAL = 'Casual',
   WHITE = 'White',
   GREEN = 'Green',
@@ -73,6 +72,12 @@ export enum MembershipClassType {
   TRIPLE_GOLD = 'Triple Gold',
 }
 
+export enum MappiCreditType {
+  SINGLE = 'Single',
+}
+
+export type VoucherRewardType = MembershipClassType | MappiCreditType;
+
 export enum MembershipBuyType {
   BUY = 'Buy',
   ADS = 'Watch ads (free)',
@@ -80,7 +85,7 @@ export enum MembershipBuyType {
 }
 
 type MembershipPaymentMetadataType = {
-  membership_class: MembershipClassType;
+  membership_class: VoucherRewardType;
 };
 
 export interface IMembership {
@@ -95,7 +100,7 @@ export interface IMembership {
 }
 
 export interface MembershipOption {
-  value: MembershipClassType;
+  value: VoucherRewardType;
   cost: number;
   duration: number | null; // in weeks
   mappi_allowance: number;
@@ -116,7 +121,7 @@ export type PartialUserMembership = Pick<IMembership, 'membership_class'>;
 export interface IVoucher {
   _id?: string;
   voucher_code: string;
-  membership_class: MembershipClassType;
+  membership_class: VoucherRewardType;
   pi_uid: string | null;       // null = open/developer voucher (e.g. 1stOnlineShop)
   expiry_date: Date | null;    // null = no expiry
   redeemed_at: Date | null;    // set to Date.now() on redemption

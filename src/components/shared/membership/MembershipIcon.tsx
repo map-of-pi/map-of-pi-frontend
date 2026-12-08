@@ -5,15 +5,15 @@ import GreenIcon from "../../../../public/images/membership/Member_icon_green.sv
 import GoldIcon from "../../../../public/images/membership/Member_icon_gold.svg"
 import DoubleGoldIcon from "../../../../public/images/membership/Member_icon_double_gold.svg"
 import TripleGoldIcon from "../../../../public/images/membership/Member_icon_triple_gold.svg"
-import { MembershipClassType } from '@/constants/types'
+import { MembershipClassType, VoucherRewardType } from '@/constants/types'
 
 function MembershipIcon({ category, className, styleComponent, size = 17 }: {
-  category: MembershipClassType,
+  category: VoucherRewardType,
   className?: string,
   styleComponent?: any,
   size?: number
 }) {
-  const HandleMembership = (category: MembershipClassType) => {
+  const HandleMembership = (category: VoucherRewardType) => {
     switch (category) {
       case MembershipClassType.TRIPLE_GOLD:
         return TripleGoldIcon

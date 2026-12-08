@@ -8,13 +8,15 @@ import MembershipIcon from '@/components/shared/membership/MembershipIcon';
 import { payWithPi } from "@/config/payment";
 import { dummyList } from "@/constants/mock"
 import { 
+  MappiCreditType,
   MembershipClassType, 
   MembershipOption, 
   membershipBuyOptions, 
   MembershipBuyType,
   PaymentDataType, 
   PaymentType, 
-  IVoucher
+  IVoucher,
+  VoucherRewardType,
 } from "@/constants/types"
 import { fetchMembership, fetchMembershipList } from "@/services/membershipApi"
 import { fetchUserVouchers, redeemVoucher } from "@/services/voucherApi";
@@ -26,12 +28,14 @@ import logger from "../../../../../logger.config.mjs";
 export default function MembershipPage() {
   const { currentUser, showAlert, userMembership, setUserMembership, setIsSaveLoading, isSaveLoading } = useContext(AppContext);
   const [membershipList, setMembershipList] = useState<MembershipOption[]>(dummyList);
-  const [selectedMembership, setSelectedMembership] = useState<MembershipClassType>(MembershipClassType.GREEN);
+  const [selectedMembership, setSelectedMembership] = useState<VoucherRewardType>(MembershipClassType.GREEN);
   const [totalAmount, setTotalAmount] = useState<number>(0.00);
   const [selectedMethod, setSelectedMethod] = useState<MembershipBuyType>(MembershipBuyType.BUY);
   const [selectedVoucher, setSelectedVoucher] = useState<IVoucher | null>(null);
-  const [voucherMembership, setVoucherMembership] = useState<MembershipOption | null>(null);
   const [voucherList, setVoucherList] = useState<IVoucher[]>([]);
+  // Derived, so it stays correct whichever loads first: the vouchers or the tier list.
+  const voucherMembership: MembershipOption | null =
+    membershipList.find((m) => m.value === selectedVoucher?.membership_class) ?? null;
 
   const t = useTranslations();
   const HEADER = 'font-bold text-lg md:text-2xl';
@@ -51,8 +55,8 @@ export default function MembershipPage() {
     }
   };
 
-  const isSingleMappi = (newClass: MembershipClassType) => { 
-    return newClass === MembershipClassType.SINGLE
+  const isSingleMappi = (newClass: VoucherRewardType) => {
+    return newClass === MappiCreditType.SINGLE
   };
 
   const onPaymentComplete = async (data:any) => {
@@ -71,7 +75,28 @@ export default function MembershipPage() {
     if (!voucherId) return;
     const found = voucherList.find((v) => v._id === voucherId) ?? null;
     setSelectedVoucher(found);
-    setVoucherMembership(membershipList.find((m) => m.value ===found?.membership_class) ?? null);
+  };
+
+  // Loads the user's unredeemed vouchers and preselects the first one. Used on page
+  // load and again after a redemption, so redeemed vouchers drop out of the list.
+  const loadVouchers = async () => {
+    if (!currentUser?.pi_uid) return;
+
+    try {
+      const res = await fetchUserVouchers();
+      if (!res.success && res.error) {
+        logger.error("Error loading user vouchers", { error: res.error });
+        showAlert(t('SCREEN.MEMBERSHIP.VALIDATION.FAILED_LOAD_VOUCHERS_MESSAGE'));
+      }
+
+      // No vouchers left comes back as 204 with no body, i.e. an empty list.
+      const vouchers = res.vouchers ?? [];
+      setVoucherList(vouchers);
+      setSelectedVoucher(vouchers[0] ?? null);
+    } catch (error) {
+      showAlert(t('SCREEN.MEMBERSHIP.VALIDATION.FAILED_LOAD_VOUCHERS_MESSAGE'));
+      logger.error("Error loading user vouchers", { error });
+    }
   };
 
   const handleVoucherRedemption = async () => {
@@ -81,18 +106,19 @@ export default function MembershipPage() {
     try {
       const result = await redeemVoucher(selectedVoucher._id);
       if (!result.success) {
-        showAlert(result.error || t('SCREEN.MEMBERSHIP.VALIDATION.FAILED_VOUCHER_REDEMPTION_MESSAGE'));
+        // Backend error text is English-only; show the translated message instead.
+        logger.error("Voucher redemption failed", { error: result.error });
+        showAlert(t('SCREEN.MEMBERSHIP.VALIDATION.FAILED_VOUCHER_REDEMPTION_MESSAGE'));
       } else {
         showAlert(t('SCREEN.MEMBERSHIP.VALIDATION.SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE'));
         setUserMembership(result.membership || userMembership);
+        await loadVouchers();
       }
     } catch (error) {
       showAlert(t('SCREEN.MEMBERSHIP.VALIDATION.FAILED_VOUCHER_REDEMPTION_MESSAGE'));
       logger.error("Error redeeming voucher", {error})
     } finally {
       setIsSaveLoading(false);
-      setSelectedVoucher(null);
-      setVoucherMembership(null)
     }
   }
   
@@ -137,28 +163,7 @@ export default function MembershipPage() {
   }, []);
 
   useEffect(() => {
-    if (!currentUser?.pi_uid) return;
-
-    const getVouchers = async () => { 
-      try {
-        const res = await fetchUserVouchers();
-        if (!res.success && res.error) {
-          showAlert(res?.error)
-        }
-
-        setVoucherList(res.vouchers || []);
-        if (res.vouchers && res.vouchers.length>0) {
-          const firstVoucher = res.vouchers[0];
-          setSelectedVoucher(firstVoucher)
-          setVoucherMembership(membershipList.find((m) => m.value ===firstVoucher?.membership_class) ?? null)
-        }
-      } catch (error) {
-        showAlert('Error fetching user voucher');
-        logger.error("Error loading membership", {error})
-      }
-    };
-
-    getVouchers();
+    loadVouchers();
   }, [currentUser?.pi_uid]);
 
   return (

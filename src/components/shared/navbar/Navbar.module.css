@@ -16,3 +16,11 @@
   border-radius: 50%;
   background-color: #d0d0d086;
 }
+
+.nav_item_static {
+  cursor: default;
+}
+
+.nav_item_static:active {
+  background-color: transparent;
+}

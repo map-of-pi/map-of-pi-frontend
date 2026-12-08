@@ -17,7 +17,6 @@ import MembershipIcon from '@/components/shared/membership/MembershipIcon';
 import Sidebar from '../sidebar/sidebar';
 import { AppContext } from '../../../../context/AppContextProvider';
 import { MembershipClassType } from '@/constants/types';
-import { authenticateAppManager } from '@/services/appManagerApi';
 
 function Navbar() {
   const router = useRouter();
@@ -27,8 +26,6 @@ function Navbar() {
 
   const [sidebarToggle, setSidebarToggle] = useState(false);
   const [isHomePage, setIsHomePage] = useState(true);
-  const [isAppManager, setIsAppManager] = useState(false);
-
   const {
     isSigningInUser, 
     reload, 
@@ -37,30 +34,13 @@ function Navbar() {
     userMembership, 
     notificationsCount, 
     ordersCount,
-    currentUser 
+    isAppManager,
   } = useContext(AppContext);
 
   // check if the current page is the homepage
   useEffect(() => {
     setIsHomePage(pathname === '/' || pathname === `/${locale}`);
   }, [pathname, locale]);
-
-  useEffect(() => {
-    if (!currentUser || isSigningInUser) return
-
-    const authAppManager = async () => {    
-      try {
-        const result = await authenticateAppManager();
-        if (result.success) {
-          setIsAppManager(true);
-        }
-      } catch (error: any) {
-        setIsAppManager(false);
-      }
-    };
-    
-    authAppManager();
-  }, [currentUser]);
 
   const handleBackBtn = () => router.back();
   const handleMenu = () => setSidebarToggle(prev => !prev);
@@ -105,15 +85,26 @@ function Navbar() {
             </Link>
           </div>
 
-          <div className={`${styles.nav_item}  ${(!isAppManager) && 'disabled'}`}>
-            <Link href={ isAppManager ? `/${locale}/admin/app-management` : `/${locale}` }>
+          <div
+            className={`${styles.nav_item} ${isAppManager === true ? '' : styles.nav_item_static}`}
+          >
+            {isAppManager === true ? (
+              <Link href={`/${locale}/admin/app-management`}>
+                <Image
+                  src="/images/logo.svg"
+                  alt="Map of Pi logo"
+                  width={34}
+                  height={34}
+                />
+              </Link>
+            ) : (
               <Image
                 src="/images/logo.svg"
-                alt="Map of Pi Home Logo"
+                alt="Map of Pi logo"
                 width={34}
                 height={34}
               />
-            </Link>
+            )}
           </div>
 
           <div className={`${styles.nav_item}`}>
