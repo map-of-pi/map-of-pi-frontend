@@ -40,11 +40,12 @@ const ConfirmDialog = ({ show, onClose, message, url } : any) => {
   );
 };
 
-export const ConfirmDialogX = ({ toggle, handleClicked, message }:any) => {
+// showCancel / centered are opt-in so existing callers keep their current layout.
+export const ConfirmDialogX = ({ toggle, handleClicked, message, showCancel = false, centered = false }:any) => {
   const t = useTranslations();
-  
+
   return createPortal(
-    <div className="fixed inset-0 flex items-end justify-center bg-black bg-opacity-50 z-50 pb-[18vh] sm:pb-[14vh]">
+    <div className={`fixed inset-0 flex justify-center bg-black bg-opacity-50 z-50 ${centered ? 'items-center' : 'items-end pb-[18vh] sm:pb-[14vh]'}`}>
       <div className="bg-white rounded-lg p-6 w-full max-w-md mx-6 sm:mx-auto relative shadow-lg">
         <button
           onClick={toggle}
@@ -53,7 +54,7 @@ export const ConfirmDialogX = ({ toggle, handleClicked, message }:any) => {
           <IoMdClose size={24} className="text-gray-600 hover:text-gray-800" />
         </button>
         <div className="text-center mt-5">
-          <p className="text-lg mb-4">{message}</p>
+          <p className="text-lg mb-4 whitespace-pre-line">{message}</p>
           <div className="flex justify-center space-x-4">
             <button
               onClick={handleClicked}
@@ -61,6 +62,14 @@ export const ConfirmDialogX = ({ toggle, handleClicked, message }:any) => {
             >
               {t('SHARED.CONFIRM')}
             </button>
+            {showCancel && (
+              <button
+                onClick={toggle}
+                className="px-4 py-2 border border-primary text-primary text-xl rounded-md"
+              >
+                {t('SHARED.CANCEL')}
+              </button>
+            )}
           </div>
         </div>
       </div>
@@ -73,7 +82,9 @@ export const Notification:React.FC<{
   message: string;
   showDialog: boolean;
   setShowDialog: React.Dispatch<SetStateAction<boolean>>;
-}> = ({ message, showDialog, setShowDialog }) => {
+  showCancel?: boolean;
+}> = ({ message, showDialog, setShowDialog, showCancel = false }) => {
+  const t = useTranslations();
 
   const onClose = () => {
     setShowDialog(false);
@@ -89,7 +100,15 @@ export const Notification:React.FC<{
           <IoMdClose size={24} className="text-gray-600 hover:text-gray-800" />
         </button>
         <div className="text-center mt-5">
-          <p className="text-lg mb-4">{message}</p>
+          <p className="text-lg mb-4 whitespace-pre-line">{message}</p>
+          {showCancel && (
+            <button
+              onClick={onClose}
+              className="px-4 py-2 border border-primary text-primary text-xl rounded-md"
+            >
+              {t('SHARED.CANCEL')}
+            </button>
+          )}
         </div>
       </div>
     </div>

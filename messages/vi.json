@@ -66,12 +66,16 @@
       "PICK_FROM_AVAILABLE_VOUCHERS": "Chọn từ các voucher có sẵn",
       "VALIDATION": {
         "SUCCESSFUL_MEMBERSHIP_ACTIVATION_MESSAGE": "Kích hoạt hội viên thành công",
+        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "Đổi voucher thành công",
+        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "Đổi voucher thất bại",
+        "FAILED_LOAD_VOUCHERS_MESSAGE": "Không thể tải voucher của bạn",
         "FAILED_LOAD_MEMBERSHIP_MESSAGE": "Không tải được dữ liệu hội viên",
         "FAILED_MEMBERSHIP_PAYMENT_MESSAGE": "Thanh toán hội viên thất bại",
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "Người dùng phải đăng nhập để thực hiện thanh toán"
       }
     },
     "APP_MANAGEMENT": {
+      "RETRY": "Thử lại",
       "HEADER": "Quản lý ứng dụng",
       "TABS": {
         "STATISTICS": "Thống kê",
@@ -79,6 +83,7 @@
         "ADD_VOUCHERS": "Thêm voucher"
       },
       "STATISTICS": {
+        "LOAD_ERROR": "Không thể tải thống kê. Vui lòng thử lại.",
         "USAGE_NUMBERS": "Số liệu sử dụng",
         "CURRENT_MEMBERSHIP_TOTALS": "Tổng số Membership hiện tại",
         "REGISTERED_USERS": "Người dùng đã đăng ký",
@@ -97,8 +102,7 @@
         "ADD": "Thêm",
         "REMOVE": "Xóa",
         "LIST_OF_ADMINS": "Danh sách quản trị viên:",
-        "ADMIN_ADDED": "Đã thêm quản trị viên thành công.",
-        "ADMIN_REMOVED": "Đã xóa quản trị viên thành công.",
+        "ADMIN_TABLE_UPDATED": "Đã cập nhật bảng quản trị viên",
         "PIONEER_NOT_ADMIN": "Pioneer không phải là quản trị viên.",
         "FETCH_ADMINS_ERROR": "Không thể tải danh sách quản trị viên.",
         "ADD_ADMIN_ERROR": "Không thể thêm quản trị viên.",
@@ -121,10 +125,14 @@
         "VOUCHER_SAVED": "Đã lưu voucher",
         "ASSIGN_VOUCHER_ERROR": "Không thể gán voucher",
         "ADD_VOUCHER_ERROR": "Lỗi khi thêm voucher",
+        "PIONEER_NOT_FOUND": "Pioneer {pioneer} không phải là người dùng Map of Pi.",
+        "VERIFY_PIONEER_ERROR": "Không thể xác minh Pioneer. Vui lòng thử lại.",
+        "DUPLICATE_CHECK_ERROR": "Không thể kiểm tra các voucher hiện có. Vui lòng thử lại.",
+        "DUPLICATE_UNUSED_VOUCHER": "Pioneer này đã có voucher này và chưa sử dụng.",
         "LOAD_MEMBERSHIP_ERROR": "Không thể tải dữ liệu Membership",
-        "SAVE": "Save"
+        "SAVE": "Lưu"
       },
-      "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
+      "AUTH_REQUIRED": "Bạn chưa được xác thực. Vui lòng làm mới trang."
     },
     "SELLER_REGISTRATION": {
       "SELLER_REGISTRATION_HEADER": "Quản Lý Người Bán",
@@ -416,6 +424,7 @@
     "CONFIRM_DELETE": "Bạn có thực sự muốn xóa mục này không? Hành động này không thể hoàn tác.",
     "SAVE": "Lưu",
     "CONFIRM": "Xác nhận",
+    "CANCEL": "Hủy",
     "CONFIRM_DIALOG": "Bạn có thay đổi chưa lưu. Bạn thực sự muốn rời đi?",
     "USER_INFORMATION": {
       "PI_USERNAME_LABEL": "Tên người dùng Pi",

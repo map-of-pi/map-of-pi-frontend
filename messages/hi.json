@@ -66,12 +66,16 @@
       "PICK_FROM_AVAILABLE_VOUCHERS": "उपलब्ध वाउचर में से चुनें",
       "VALIDATION": {
         "SUCCESSFUL_MEMBERSHIP_ACTIVATION_MESSAGE": "सदस्यता सफलतापूर्वक सक्रिय कर दी गई है",
+        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "वाउचर सफलतापूर्वक भुनाया गया",
+        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "वाउचर भुनाना विफल रहा",
+        "FAILED_LOAD_VOUCHERS_MESSAGE": "आपके वाउचर लोड नहीं हो सके",
         "FAILED_LOAD_MEMBERSHIP_MESSAGE": "सदस्यता डेटा लोड करने में विफल",
         "FAILED_MEMBERSHIP_PAYMENT_MESSAGE": "सदस्यता का भुगतान विफल",
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "भुगतान करने के लिए उपयोगकर्ता को लॉगिन करना आवश्यक है"
       }
     },
     "APP_MANAGEMENT": {
+      "RETRY": "पुनः प्रयास करें",
       "HEADER": "ऐप प्रबंधन",
       "TABS": {
         "STATISTICS": "आँकड़े",
@@ -79,6 +83,7 @@
         "ADD_VOUCHERS": "वाउचर जोड़ें"
       },
       "STATISTICS": {
+        "LOAD_ERROR": "आँकड़े लोड नहीं किए जा सके। कृपया पुनः प्रयास करें।",
         "USAGE_NUMBERS": "उपयोग के आँकड़े",
         "CURRENT_MEMBERSHIP_TOTALS": "वर्तमान Membership की कुल संख्या",
         "REGISTERED_USERS": "पंजीकृत उपयोगकर्ता",
@@ -97,8 +102,7 @@
         "ADD": "जोड़ें",
         "REMOVE": "हटाएँ",
         "LIST_OF_ADMINS": "एडमिन की सूची:",
-        "ADMIN_ADDED": "एडमिन सफलतापूर्वक जोड़ा गया।",
-        "ADMIN_REMOVED": "एडमिन सफलतापूर्वक हटाया गया।",
+        "ADMIN_TABLE_UPDATED": "एडमिन तालिका अपडेट की गई",
         "PIONEER_NOT_ADMIN": "Pioneer एडमिन नहीं है।",
         "FETCH_ADMINS_ERROR": "एडमिन की सूची प्राप्त नहीं की जा सकी।",
         "ADD_ADMIN_ERROR": "एडमिन को जोड़ा नहीं जा सका।",
@@ -121,10 +125,14 @@
         "VOUCHER_SAVED": "वाउचर सहेजा गया",
         "ASSIGN_VOUCHER_ERROR": "वाउचर असाइन नहीं किया जा सका",
         "ADD_VOUCHER_ERROR": "वाउचर जोड़ने में त्रुटि",
+        "PIONEER_NOT_FOUND": "पायनियर {pioneer} Map of Pi का उपयोगकर्ता नहीं है।",
+        "VERIFY_PIONEER_ERROR": "पायनियर का सत्यापन नहीं हो सका। कृपया पुनः प्रयास करें।",
+        "DUPLICATE_CHECK_ERROR": "मौजूदा वाउचर की जाँच नहीं की जा सकी। कृपया पुनः प्रयास करें।",
+        "DUPLICATE_UNUSED_VOUCHER": "इस पायनियर के पास यह वाउचर पहले से है, और यह अप्रयुक्त है।",
         "LOAD_MEMBERSHIP_ERROR": "Membership डेटा लोड नहीं किया जा सका",
-        "SAVE": "Save"
+        "SAVE": "सहेजें"
       },
-      "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
+      "AUTH_REQUIRED": "आपकी पहचान प्रमाणित नहीं है। कृपया पेज को रीफ़्रेश करें।"
     },
     "SELLER_REGISTRATION": {
       "SELLER_REGISTRATION_HEADER": "विक्रेता प्रशासन",
@@ -416,6 +424,7 @@
     "CONFIRM_DELETE": "क्या आप वास्तव में इस आइटम को हटाना चाहते हैं? इस क्रिया को पूर्ववत नहीं किया जा सकता है।",
     "SAVE": "बचाओ",
     "CONFIRM": "सुदृढ़ करना",
+    "CANCEL": "रद्द करें",
     "CONFIRM_DIALOG": "आपके पास सहेजे गए परिवर्तन नहीं हैं। क्या तुम सच में जाना चाहते हो?",
     "USER_INFORMATION": {
       "PI_USERNAME_LABEL": "Pi उपयोगकर्ता नाम",
