@@ -97,6 +97,9 @@
       "PICK_FROM_AVAILABLE_VOUCHERS": "Pick from available vouchers",
       "VALIDATION": {
         "SUCCESSFUL_MEMBERSHIP_ACTIVATION_MESSAGE": "Membership activated successfully",
+        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "Voucher redeemed successfully",
+        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "Voucher redemption failed",
+        "FAILED_LOAD_VOUCHERS_MESSAGE": "Failed to load your vouchers",
         "FAILED_LOAD_MEMBERSHIP_MESSAGE": "Failed to load membership data",
         "FAILED_MEMBERSHIP_PAYMENT_MESSAGE": "Failed membership payment",
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "User must be logged in to make a payment"
@@ -162,6 +165,7 @@
         "ADD_VOUCHER_ERROR": "Error adding voucher",
         "PIONEER_NOT_FOUND": "Pioneer {pioneer} is not a Map of Pi user.",
         "VERIFY_PIONEER_ERROR": "Unable to verify the Pioneer. Please try again.",
+        "DUPLICATE_CHECK_ERROR": "Unable to check existing vouchers. Please try again.",
         "DUPLICATE_UNUSED_VOUCHER": "This pioneer already has this voucher, and it's unused.",
         "LOAD_MEMBERSHIP_ERROR": "Failed to load membership data",
         "SAVE": "Save"

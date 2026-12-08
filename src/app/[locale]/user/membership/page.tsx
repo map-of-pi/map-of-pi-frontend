@@ -11,11 +11,13 @@ import TabShuttle, { TabItem, useLiveTab } from "@/components/shared/tabShuttle/
 import { payWithPi } from "@/config/payment";
 import { dummyList } from "@/constants/mock";
 import {
+  MappiCreditType,
   MembershipClassType,
   MembershipOption,
   PaymentDataType,
   PaymentType,
-  IVoucher
+  IVoucher,
+  VoucherRewardType,
 } from "@/constants/types";
 import { fetchMembership, fetchMembershipList } from "@/services/membershipApi";
 import { fetchUserVouchers, redeemVoucher } from "@/services/voucherApi";
@@ -42,7 +44,7 @@ const ACTION_BUTTON_STYLE = {
   marginLeft: 'auto'
 };
 
-const isSingleMappi = (c: MembershipClassType) => c === MembershipClassType.SINGLE;
+const isSingleMappi = (c: VoucherRewardType) => c === MappiCreditType.SINGLE;
 
 // ─── Shared row: "<class> <duration|mappi> <icon> <cost>Pi" ──────────────────
 const MembershipRow = ({
@@ -110,7 +112,7 @@ const PayWithPiTab = ({ membershipList, onPaymentSuccess }: PayWithPiTabProps) =
   const { currentUser, showAlert, userMembership, setIsSaveLoading, isSaveLoading } = useContext(AppContext);
   const t = useTranslations();
 
-  const [selectedMembership, setSelectedMembership] = useState<MembershipClassType>(
+  const [selectedMembership, setSelectedMembership] = useState<VoucherRewardType>(
     userMembership?.membership_class || MembershipClassType.CASUAL
   );
   const [totalAmount, setTotalAmount] = useState<number>(0);
@@ -186,30 +188,37 @@ const RedeemVoucherTab = ({ membershipList }: RedeemVoucherTabProps) => {
   const [voucherList, setVoucherList] = useState<IVoucher[]>([]);
   const [selectedVoucher, setSelectedVoucher] = useState<IVoucher | null>(null);
 
-  // Derived, so it stays correct even if the membership list loads after the vouchers
+  // Derived, so it stays correct whichever loads first: the vouchers or the tier list.
   const voucherMembership = useMemo(
     () => membershipList.find((m) => m.value === selectedVoucher?.membership_class) ?? null,
     [membershipList, selectedVoucher]
   );
 
-  useEffect(() => {
+  // Loads the user's unredeemed vouchers and preselects the first one. Used when the tab
+  // opens and again after a redemption, so redeemed vouchers drop out of the list.
+  const loadVouchers = async () => {
     if (!currentUser?.pi_uid) return;
 
-    const getVouchers = async () => {
-      try {
-        const res = await fetchUserVouchers();
-        if (!res.success && res.error) showAlert(res.error);
-
-        const vouchers = res.vouchers || [];
-        setVoucherList(vouchers);
-        setSelectedVoucher(vouchers[0] ?? null);
-      } catch (error) {
-        showAlert('Error fetching user voucher');
-        logger.error("Error loading vouchers", { error });
+    try {
+      const res = await fetchUserVouchers();
+      if (!res.success && res.error) {
+        logger.error("Error loading user vouchers", { error: res.error });
+        showAlert(t('SCREEN.MEMBERSHIP.VALIDATION.FAILED_LOAD_VOUCHERS_MESSAGE'));
       }
-    };
 
-    getVouchers();
+      // No vouchers left comes back as 204 with no body, i.e. an empty list.
+      const vouchers = res.vouchers ?? [];
+      setVoucherList(vouchers);
+      setSelectedVoucher(vouchers[0] ?? null);
+    } catch (error) {
+      showAlert(t('SCREEN.MEMBERSHIP.VALIDATION.FAILED_LOAD_VOUCHERS_MESSAGE'));
+      logger.error("Error loading user vouchers", { error });
+    }
+  };
+
+  useEffect(() => {
+    loadVouchers();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [currentUser?.pi_uid]);
 
   const handleVoucherPick = (e: React.ChangeEvent<HTMLSelectElement>) => {
@@ -225,15 +234,13 @@ const RedeemVoucherTab = ({ membershipList }: RedeemVoucherTabProps) => {
     try {
       const result = await redeemVoucher(selectedVoucher._id);
       if (!result.success) {
-        showAlert(result.error || t('SCREEN.MEMBERSHIP.VALIDATION.FAILED_VOUCHER_REDEMPTION_MESSAGE'));
+        // Backend error text is English-only; show the translated message instead.
+        logger.error("Voucher redemption failed", { error: result.error });
+        showAlert(t('SCREEN.MEMBERSHIP.VALIDATION.FAILED_VOUCHER_REDEMPTION_MESSAGE'));
       } else {
         showAlert(t('SCREEN.MEMBERSHIP.VALIDATION.SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE'));
         setUserMembership(result.membership || userMembership);
-
-        // Drop the redeemed voucher and move to the next one
-        const remaining = voucherList.filter((v) => v._id !== selectedVoucher._id);
-        setVoucherList(remaining);
-        setSelectedVoucher(remaining[0] ?? null);
+        await loadVouchers();
       }
     } catch (error) {
       showAlert(t('SCREEN.MEMBERSHIP.VALIDATION.FAILED_VOUCHER_REDEMPTION_MESSAGE'));

@@ -104,13 +104,16 @@
       "PICK_FROM_AVAILABLE_VOUCHERS": "Yan lára àwọn voucher tó wà",
       "VALIDATION": {
         "SUCCESSFUL_MEMBERSHIP_ACTIVATION_MESSAGE": "Ìforúkọsílẹ̀ ọmọ ẹgbẹ́ ti ṣàkóso ní àṣeyọrí",
+        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "A ti lo voucher náà ní àṣeyọrí",
+        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "A kò lè lo voucher náà",
+        "FAILED_LOAD_VOUCHERS_MESSAGE": "A kò lè ṣàfihàn àwọn voucher rẹ",
         "FAILED_LOAD_MEMBERSHIP_MESSAGE": "A kò lè gbé data ọmọ ẹgbẹ́ wọlé",
         "FAILED_MEMBERSHIP_PAYMENT_MESSAGE": "Ìsanwó ìforúkọsílẹ̀ ọmọ ẹgbẹ́ kọ̀ ló ṣàṣeyọrí",
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "Olùmúlò gbọ́dọ̀ wọlé kí ó tó lè ṣe ìsanwó"
       }
     },
     "APP_MANAGEMENT": {
-      "RETRY": "Retry",
+      "RETRY": "Tún gbìyànjú",
       "HEADER": "Ìṣàkóso App",
       "TABS": {
         "STATISTICS": "Àwọn ìṣirò",
@@ -118,7 +121,7 @@
         "ADD_VOUCHERS": "Fi voucher kún un"
       },
       "STATISTICS": {
-        "LOAD_ERROR": "Unable to load statistics. Please try again.",
+        "LOAD_ERROR": "A kò lè ṣàgbéjáde àwọn ìṣirò. Jọ̀wọ́ tún gbìyànjú.",
         "USAGE_NUMBERS": "Àwọn ìṣirò lílò",
         "CURRENT_MEMBERSHIP_TOTALS": "Àpapọ̀ Membership lọ́wọ́lọ́wọ́",
         "REGISTERED_USERS": "Àwọn olumulo tí wọ́n forúkọsílẹ̀",
@@ -137,7 +140,7 @@
         "ADD": "Fi kún un",
         "REMOVE": "Yọ kúrò",
         "LIST_OF_ADMINS": "Àkójọ àwọn admin:",
-        "ADMIN_TABLE_UPDATED": "Admin table updated",
+        "ADMIN_TABLE_UPDATED": "A ti ṣe àtúnṣe tábìlì àwọn admin",
         "PIONEER_NOT_ADMIN": "Pioneer kì í ṣe admin.",
         "FETCH_ADMINS_ERROR": "A kò lè gba àkójọ àwọn admin.",
         "ADD_ADMIN_ERROR": "A kò lè fi admin kún un.",
@@ -160,13 +163,14 @@
         "VOUCHER_SAVED": "A ti fi voucher pamọ́",
         "ASSIGN_VOUCHER_ERROR": "A kò lè fi voucher fún olumulo",
         "ADD_VOUCHER_ERROR": "Àṣìṣe ṣẹlẹ̀ nígbà fífi voucher kún un",
-        "PIONEER_NOT_FOUND": "Pioneer {pioneer} is not a Map of Pi user.",
-        "VERIFY_PIONEER_ERROR": "Unable to verify the Pioneer. Please try again.",
-        "DUPLICATE_UNUSED_VOUCHER": "This pioneer already has this voucher, and it's unused.",
+        "PIONEER_NOT_FOUND": "Pioneer {pioneer} kì í ṣe olùmúlò Map of Pi.",
+       "VERIFY_PIONEER_ERROR": "A kò lè jẹ́rìí sí Pioneer náà. Jọ̀wọ́ tún gbìyànjú.",
+        "DUPLICATE_CHECK_ERROR": "A kò lè ṣàyẹ̀wò àwọn voucher tó wà tẹ́lẹ̀. Jọ̀wọ́ tún gbìyànjú.",
+        "DUPLICATE_UNUSED_VOUCHER": "Pioneer yìí ti ní voucher yìí tẹ́lẹ̀, kò sì tíì lò ó.",
         "LOAD_MEMBERSHIP_ERROR": "A kò lè ṣàkójọpọ̀ data Membership",
-        "SAVE": "Save"
+        "SAVE": "Fi pamọ́"
       },
-      "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
+      "AUTH_REQUIRED": "A kò tíì jẹ́rìí sí ìdánimọ̀ rẹ. Jọ̀wọ́ tún ojú ìwé náà ṣe."
     },
     "SELLER_REGISTRATION": {
       "TABS": {

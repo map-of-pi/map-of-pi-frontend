@@ -104,6 +104,9 @@
       "PICK_FROM_AVAILABLE_VOUCHERS": "Ji voucherên berdest hilbijêre",
       "VALIDATION": {
         "SUCCESSFUL_MEMBERSHIP_ACTIVATION_MESSAGE": "Endamtî bi serkeftî hate aktîfkirin",
+        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "Voucher bi serkeftî hate bikaranîn",
+        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "Voucher nehat bikaranîn",
+        "FAILED_LOAD_VOUCHERS_MESSAGE": "Voucherên te nehatin barkirin",
         "FAILED_LOAD_MEMBERSHIP_MESSAGE": "Barkirina daneyên endametiyê neserket",
         "FAILED_MEMBERSHIP_PAYMENT_MESSAGE": "Tezmînata endametiyê têk çû",
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "Ji bo kirina dravdanê divê bikarhêner têkeve hesabê xwe"
@@ -160,13 +163,14 @@
         "VOUCHER_SAVED": "Voucher hate tomarkirin",
         "ASSIGN_VOUCHER_ERROR": "Voucher nehat veqetandin",
         "ADD_VOUCHER_ERROR": "Di zêdekirina voucherê de çewtî çêbû",
-        "PIONEER_NOT_FOUND": "Pioneer {pioneer} is not a Map of Pi user.",
-        "VERIFY_PIONEER_ERROR": "Unable to verify the Pioneer. Please try again.",
-        "DUPLICATE_UNUSED_VOUCHER": "This pioneer already has this voucher, and it's unused.",
+        "PIONEER_NOT_FOUND": "Pioneer {pioneer} ne bikarhênerê Map of Pi ye.",
+        "VERIFY_PIONEER_ERROR": "Pioneer nehat piştrastkirin. Ji kerema xwe dîsa biceribînin.",
+        "DUPLICATE_CHECK_ERROR": "Voucherên heyî nehatin kontrolkirin. Ji kerema xwe dîsa biceribînin.",
+        "DUPLICATE_UNUSED_VOUCHER": "Ev Pioneer jixwe vê voucherê heye û hîn ew bi kar neaniye.",
         "LOAD_MEMBERSHIP_ERROR": "Daneyên Membership nehatin barkirin",
-        "SAVE": "Save"
+        "SAVE": "Tomar bike"
       },
-      "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
+      "AUTH_REQUIRED": "Nasnameya we nehatiye piştrastkirin. Ji kerema xwe rûpelê nûve bikin."
     },
     "SELLER_REGISTRATION": {
       "TABS": {

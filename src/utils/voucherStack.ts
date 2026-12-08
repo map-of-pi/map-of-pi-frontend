@@ -1,8 +1,14 @@
-import { IVoucher, MembershipClassType, MembershipOption } from '../constants/types';
+import {
+  IVoucher,
+  MappiCreditType,
+  MembershipClassType,
+  MembershipOption,
+  VoucherRewardType,
+} from '../constants/types';
 
 /** Stack & Fill targets membership tiers only: no mappi (Single) and no free Casual tier. */
-export const isStackTargetClass = (c: MembershipClassType): boolean =>
-  c !== MembershipClassType.CASUAL && c !== MembershipClassType.SINGLE;
+export const isStackTargetClass = (c: VoucherRewardType): c is MembershipClassType =>
+  c !== MembershipClassType.CASUAL && c !== MappiCreditType.SINGLE;
 
 /** Pi-equivalent value of a voucher, falling back to the membership list price. */
 export const voucherPiValue = (voucher: IVoucher, membershipList: MembershipOption[]): number =>

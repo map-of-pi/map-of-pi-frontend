@@ -104,13 +104,16 @@
       "PICK_FROM_AVAILABLE_VOUCHERS": "Yi paw fi voucher ahorow a ɛwɔ hɔ mu",
       "VALIDATION": {
         "SUCCESSFUL_MEMBERSHIP_ACTIVATION_MESSAGE": "Membɛship no ayɛ active yie",
+        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "Wɔde voucher no adi dwuma yiye",
+        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "Yɛantumi amfa voucher no anni dwuma",
+        "FAILED_LOAD_VOUCHERS_MESSAGE": "Yɛantumi ankyerɛ wo vouchers no",
         "FAILED_LOAD_MEMBERSHIP_MESSAGE": "Ɛyɛɛ mfomso wɔ membɛship data no so",
         "FAILED_MEMBERSHIP_PAYMENT_MESSAGE": "Membɛship ka no wɔ mfomso",
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "Ɛsɛ sɛ ɔdehye no hyɛ mu ansa na ɔtumi yɛ sika so ka"
       }
     },
     "APP_MANAGEMENT": {
-      "RETRY": "Retry",
+      "RETRY": "San sɔ hwɛ",
       "HEADER": "App no sohwɛ",
       "TABS": {
         "STATISTICS": "Akontaabu",
@@ -118,7 +121,7 @@
         "ADD_VOUCHERS": "Fa vouchers ka ho"
       },
       "STATISTICS": {
-        "LOAD_ERROR": "Unable to load statistics. Please try again.",
+        "LOAD_ERROR": "Yɛantumi amfa akontaabu no amma. Yɛsrɛ wo, san sɔ hwɛ.",
         "USAGE_NUMBERS": "Dwumadie dodow",
         "CURRENT_MEMBERSHIP_TOTALS": "Membership dodow a ɛwɔ hɔ seesei",
         "REGISTERED_USERS": "Wɔn a wɔakyerɛw wɔn din",
@@ -160,13 +163,14 @@
         "VOUCHER_SAVED": "Wɔasie voucher no",
         "ASSIGN_VOUCHER_ERROR": "Antumi amfa voucher no amma Pioneer no",
         "ADD_VOUCHER_ERROR": "Mfomso bae bere a wɔde voucher no reka ho",
-        "PIONEER_NOT_FOUND": "Pioneer {pioneer} is not a Map of Pi user.",
-        "VERIFY_PIONEER_ERROR": "Unable to verify the Pioneer. Please try again.",
-        "DUPLICATE_UNUSED_VOUCHER": "This pioneer already has this voucher, and it's unused.",
+        "PIONEER_NOT_FOUND": "Pioneer {pioneer} nyɛ Map of Pi deɛfo.",
+        "VERIFY_PIONEER_ERROR": "Yɛantumi ansi Pioneer no ho nokware. Yɛsrɛ wo, san sɔ hwɛ.",
+        "DUPLICATE_CHECK_ERROR": "Yɛantumi anhwɛ vouchers a ɛwɔ hɔ dedaw no. Yɛsrɛ wo, san sɔ hwɛ.",
+        "DUPLICATE_UNUSED_VOUCHER": "Pioneer yi wɔ voucher yi dedaw, na ɔnnya mfa nnii dwuma.",
         "LOAD_MEMBERSHIP_ERROR": "Antumi ankɔfa Membership data no",
-        "SAVE": "Save"
+        "SAVE": "Sie"
       },
-      "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
+      "AUTH_REQUIRED": "Wɔnhyɛɛ wo ho nokware. Yɛsrɛ wo, san bue kratafa no."
     },
     "SELLER_REGISTRATION": {
       "TABS": {

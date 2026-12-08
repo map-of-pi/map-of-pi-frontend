@@ -1,4 +1,4 @@
-import { MembershipClassType, MembershipOption } from "./types";
+import { MappiCreditType, MembershipClassType, MembershipOption } from "./types";
 
 export const dummyList: MembershipOption[] = [  
   {
@@ -8,7 +8,7 @@ export const dummyList: MembershipOption[] = [
     duration: null,
   },
   {
-    value: MembershipClassType.SINGLE,
+    value: MappiCreditType.SINGLE,
     mappi_allowance: 1,
     cost: 2,
     duration: 0,

@@ -105,6 +105,9 @@
       "PICK_FROM_AVAILABLE_VOUCHERS": "Wähle aus den verfügbaren Gutscheinen",
       "VALIDATION": {
         "SUCCESSFUL_MEMBERSHIP_ACTIVATION_MESSAGE": "Mitgliedschaft erfolgreich aktiviert",
+        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "Gutschein erfolgreich eingelöst",
+        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "Einlösen des Gutscheins fehlgeschlagen",
+        "FAILED_LOAD_VOUCHERS_MESSAGE": "Deine Gutscheine konnten nicht geladen werden",
         "FAILED_LOAD_MEMBERSHIP_MESSAGE": "Mitgliedsdaten konnten nicht geladen werden",
         "FAILED_MEMBERSHIP_PAYMENT_MESSAGE": "Mitgliedschaftszahlung fehlgeschlagen",
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "Der Benutzer muss angemeldet sein, um eine Zahlung vorzunehmen"
@@ -163,11 +166,12 @@
         "ADD_VOUCHER_ERROR": "Fehler beim Hinzufügen des Gutscheins",
         "PIONEER_NOT_FOUND": "Pioneer {pioneer} ist kein Map of Pi-Nutzer.",
         "VERIFY_PIONEER_ERROR": "Pioneer konnte nicht überprüft werden. Bitte versuche es erneut.",
+        "DUPLICATE_CHECK_ERROR": "Vorhandene Gutscheine konnten nicht überprüft werden. Bitte versuche es erneut.",
         "DUPLICATE_UNUSED_VOUCHER": "Dieser Pioneer hat diesen Gutschein bereits, und er ist unbenutzt.",
         "LOAD_MEMBERSHIP_ERROR": "Membership-Daten konnten nicht geladen werden",
-        "SAVE": "Save"
+        "SAVE": "Speichern"
       },
-      "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
+      "AUTH_REQUIRED": "Du bist nicht authentifiziert. Bitte aktualisiere die Seite."
     },
     "SELLER_REGISTRATION": {
       "TABS": {

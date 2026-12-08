@@ -12,8 +12,10 @@ import TabShuttle, { TabItem, useLiveTab } from '@/components/shared/tabShuttle/
 import { 
   AdminType, 
   AppManagerRoleType,
+  MappiCreditType,
   MembershipClassType,
-  MembershipOption 
+  MembershipOption,
+  VoucherRewardType,
 } from '@/constants/types';
 import { StatsData, SUBHEADER } from '@/constants/mock';
 import MembershipIcon from '@/components/shared/membership/MembershipIcon';
@@ -437,7 +439,7 @@ const AddVouchersTab = ({
   const [membershipList, setMembershipList] = useState<MembershipOption[]>([]);
   const [membershipStatus, setMembershipStatus] = useState<LoadStatus>('loading');
   const [membershipReloadKey, setMembershipReloadKey] = useState(0);
-  const [selectedMembership, setSelectedMembership] = useState<MembershipClassType>(MembershipClassType.GREEN);
+  const [selectedMembership, setSelectedMembership] = useState<VoucherRewardType>(MembershipClassType.GREEN);
   const isFormReady = membershipStatus === 'ready';
   const [recipient, setRecipient] = useState('');
   // Username confirmed by the backend; the voucher is created for exactly this user.
@@ -448,8 +450,8 @@ const AddVouchersTab = ({
   const [showConfirmDialog, setShowConfirmDialog] = useState<boolean>(false);
   const [dialogueMessage, setDialogueMessage] = useState<string>('');
 
-  const isSingleMappi = (newClass: MembershipClassType) => { 
-    return newClass === MembershipClassType.SINGLE
+  const isSingleMappi = (newClass: VoucherRewardType) => {
+    return newClass === MappiCreditType.SINGLE
   };
 
   const handleSave = async () => {
@@ -486,8 +488,7 @@ const AddVouchersTab = ({
       }
       setVerifiedRecipient(pioneer.pi_username);
 
-      // Spec: warn (without blocking) if the same unused, unexpired voucher already
-      // exists. If the check itself fails, still allow confirming, just without the note.
+      // Spec: warn (without blocking) if the same unused, unexpired voucher already exists.
       try {
         hasUnusedDuplicate = await checkUnusedDuplicateVoucher({
           pi_username: pioneer.pi_username,
@@ -495,7 +496,9 @@ const AddVouchersTab = ({
           membership_class: selectedMembership,
         });
       } catch {
-        hasUnusedDuplicate = false;
+        setNotificationMessage(t('SCREEN.APP_MANAGEMENT.ADD_VOUCHER.DUPLICATE_CHECK_ERROR'));
+        setShowNotification(true);
+        return;
       }
     } catch {
       setNotificationMessage(t('SCREEN.APP_MANAGEMENT.ADD_VOUCHER.VERIFY_PIONEER_ERROR'));
@@ -629,34 +632,46 @@ const AddVouchersTab = ({
           />
         </div>
 
-        {isFormReady && membershipList.map((option) => (
-          <div
-            key={option.value}
-            className="mb-1 flex gap-2 pr-7 items-center cursor-pointer text-nowrap"
-            onClick={() => {setSelectedMembership(option.value)} }>
-            {                                       
-              selectedMembership === option.value ? (
-                // <IoCheckmark />
-                <div className="p-1 bg-green-700 rounded"></div>
-                ) : (
-                // <IoClose />
-                <div className="p-1 bg-yellow-400 rounded"></div>                  
-              )
-            }
-            {`${option.value} ${isSingleMappi(option.value) ? "mappi" : t('SHARED.MEMBERSHIP')}`} 
-            
-            <MembershipIcon 
-              category={option.value} 
-              className="ml-1"
-              styleComponent={{
-                display: "inline-block",
-                objectFit: "contain",
-                verticalAlign: "middle"
-              }}
-            />
-            <span> {option.cost}Pi</span>
-          </div>
-        ))}
+        {isFormReady && (
+          <fieldset>
+            <legend className="sr-only">
+              {`${t('SHARED.MEMBERSHIP')} / mappi`}
+            </legend>
+            {membershipList.map((option) => {
+              const inputId = `voucher-reward-${option.value.toLowerCase().replace(/\s+/g, '-')}`;
+
+              return (
+                <div
+                  key={option.value}
+                  className="mb-1 flex gap-2 pr-7 items-center text-nowrap"
+                >
+                  <input
+                    id={inputId}
+                    type="radio"
+                    name="voucherReward"
+                    value={option.value}
+                    checked={selectedMembership === option.value}
+                    onChange={() => setSelectedMembership(option.value)}
+                    className="h-4 w-4 shrink-0 cursor-pointer accent-[#1d724b]"
+                  />
+                  <label htmlFor={inputId} className="cursor-pointer">
+                    {`${option.value} ${isSingleMappi(option.value) ? "mappi" : t('SHARED.MEMBERSHIP')}`}
+                  </label>
+                  <MembershipIcon
+                    category={option.value}
+                    className="ml-1"
+                    styleComponent={{
+                      display: "inline-block",
+                      objectFit: "contain",
+                      verticalAlign: "middle"
+                    }}
+                  />
+                  <span>{option.cost}Pi</span>
+                </div>
+              );
+            })}
+          </fieldset>
+        )}
 
         <div className="mt-5">
           <Input

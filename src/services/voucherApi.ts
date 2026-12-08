@@ -1,6 +1,6 @@
 import axios from "axios";
 import axiosClient from "@/config/client";
-import { IGift, IMembership, IVoucher, MembershipClassType } from "@/constants/types";
+import { IGift, IMembership, IVoucher, MembershipClassType, VoucherRewardType } from "@/constants/types";
 import logger from "../../logger.config.mjs"
 import { getApiError } from "@/utils/getApiError";
 
@@ -24,6 +24,13 @@ export const fetchUserVouchers = async (): Promise<IUserVouchersResult> => {
     logger.info(`user vouchers response received with Status ${response.status}`, {
       response
     });
+
+    if (response.status === 204) {
+      return {
+        success: true,
+        vouchers: []
+      };
+    }
 
     if (response.status !== 200) {
       logger.info(`Invalid user voucher successful, ${response.data.message}`);
@@ -79,7 +86,7 @@ export const redeemVoucher = async (voucher_id: string): Promise<IVoucherRedempt
 export const checkUnusedDuplicateVoucher = async (params: {
   pi_username: string,
   voucher_code: string,
-  membership_class: MembershipClassType,
+  membership_class: VoucherRewardType,
 }): Promise<boolean> => {
   try {
     const response = await axiosClient.get("/voucher/unused-duplicate", { params });
@@ -114,7 +121,7 @@ const getAddVoucherError = (error: unknown): string => {
 export const addVoucher = async (body: {
   pi_username: string,
   voucher_code: string,
-  membership_class: MembershipClassType,
+  membership_class: VoucherRewardType,
   validity_period: number,
 }): Promise<IAddVoucherResult> => {
   try {
@@ -166,7 +173,7 @@ export interface IGiftResult {
 // Create a pending gift; the Gift Pi payment references the returned gift _id
 export const createGift = async (body: {
   receiver_username: string,
-  membership_class: MembershipClassType,
+  membership_class: VoucherRewardType,
   rating: number,
   comment: string,
   image?: File | null,

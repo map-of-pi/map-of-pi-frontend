@@ -104,6 +104,9 @@
       "PICK_FROM_AVAILABLE_VOUCHERS": "从可用优惠券中选择",
       "VALIDATION": {
         "SUCCESSFUL_MEMBERSHIP_ACTIVATION_MESSAGE": "会员激活成功",
+        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "优惠券兑换成功",
+        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "优惠券兑换失败",
+        "FAILED_LOAD_VOUCHERS_MESSAGE": "无法加载您的优惠券",
         "FAILED_LOAD_MEMBERSHIP_MESSAGE": "无法加载会员数据",
         "FAILED_MEMBERSHIP_PAYMENT_MESSAGE": "会员支付失败",
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "用户必须登录才能进行支付"
@@ -162,11 +165,12 @@
         "ADD_VOUCHER_ERROR": "添加优惠券时出错",
         "PIONEER_NOT_FOUND": "先锋 {pioneer} 不是 Map of Pi 用户。",
         "VERIFY_PIONEER_ERROR": "无法验证先锋，请重试。",
+        "DUPLICATE_CHECK_ERROR": "无法检查现有优惠券，请重试。",
         "DUPLICATE_UNUSED_VOUCHER": "该先锋已拥有此优惠券，且尚未使用。",
         "LOAD_MEMBERSHIP_ERROR": "无法加载 Membership 数据",
-        "SAVE": "Save"
+        "SAVE": "保存"
       },
-      "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
+      "AUTH_REQUIRED": "您尚未通过身份验证，请刷新页面。"
     },
     "SELLER_REGISTRATION": {
       "TABS": {

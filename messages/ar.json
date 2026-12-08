@@ -104,6 +104,9 @@
       "PICK_FROM_AVAILABLE_VOUCHERS": "اختر من القسائم المتاحة",
       "VALIDATION": {
         "SUCCESSFUL_MEMBERSHIP_ACTIVATION_MESSAGE": "تم تفعيل العضوية بنجاح",
+        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "تم استرداد القسيمة بنجاح",
+        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "فشل استرداد القسيمة",
+        "FAILED_LOAD_VOUCHERS_MESSAGE": "فشل تحميل قسائمك",
         "FAILED_LOAD_MEMBERSHIP_MESSAGE": "فشل في تحميل بيانات العضوية",
         "FAILED_MEMBERSHIP_PAYMENT_MESSAGE": "فشل دفع رسوم العضوية",
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "يجب أن يقوم المستخدم بتسجيل الدخول لإجراء الدفع"
@@ -162,11 +165,12 @@
         "ADD_VOUCHER_ERROR": "حدث خطأ أثناء إضافة القسيمة",
         "PIONEER_NOT_FOUND": "الرائد {pioneer} ليس مستخدمًا في Map of Pi.",
         "VERIFY_PIONEER_ERROR": "تعذر التحقق من الرائد. يرجى المحاولة مرة أخرى.",
+        "DUPLICATE_CHECK_ERROR": "تعذر التحقق من القسائم الحالية. يرجى المحاولة مرة أخرى.",
         "DUPLICATE_UNUSED_VOUCHER": "هذا الرائد لديه هذه القسيمة بالفعل، ولم تُستخدم بعد.",
         "LOAD_MEMBERSHIP_ERROR": "فشل تحميل بيانات Membership",
-        "SAVE": "Save"
+        "SAVE": "حفظ"
       },
-      "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
+      "AUTH_REQUIRED": "لم تتم مصادقة هويتك. يرجى تحديث الصفحة."
     },
     "SELLER_REGISTRATION": {
       "TABS": {

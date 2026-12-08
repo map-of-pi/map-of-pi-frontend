@@ -104,6 +104,9 @@
       "PICK_FROM_AVAILABLE_VOUCHERS": "Elige entre los cupones disponibles",
       "VALIDATION": {
         "SUCCESSFUL_MEMBERSHIP_ACTIVATION_MESSAGE": "Tu membresía se ha activado con éxito",
+        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "Cupón canjeado correctamente",
+        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "No se pudo canjear el cupón",
+        "FAILED_LOAD_VOUCHERS_MESSAGE": "No se pudieron cargar tus cupones",
         "FAILED_LOAD_MEMBERSHIP_MESSAGE": "Error al cargar los datos de membresía",
         "FAILED_MEMBERSHIP_PAYMENT_MESSAGE": "Pago de membresía fallido",
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "El usuario debe iniciar sesión para realizar un pago"
@@ -162,11 +165,12 @@
         "ADD_VOUCHER_ERROR": "Error al añadir el cupón",
         "PIONEER_NOT_FOUND": "El Pioneer {pioneer} no es usuario de Map of Pi.",
         "VERIFY_PIONEER_ERROR": "No se pudo verificar al Pioneer. Inténtalo de nuevo.",
+        "DUPLICATE_CHECK_ERROR": "No se pudieron comprobar los cupones existentes. Inténtalo de nuevo.",
         "DUPLICATE_UNUSED_VOUCHER": "Este Pioneer ya tiene este cupón y aún no lo ha usado.",
         "LOAD_MEMBERSHIP_ERROR": "No se pudieron cargar los datos de Membership",
-        "SAVE": "Save"
+        "SAVE": "Guardar"
       },
-      "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
+      "AUTH_REQUIRED": "No estás autenticado. Por favor, actualiza la página."
     },
     "SELLER_REGISTRATION": {
       "TABS": {

@@ -8,10 +8,12 @@ import MembershipIcon from '@/components/shared/membership/MembershipIcon';
 import MembershipPopup from '@/components/shared/membership/MembershipPopup';
 import { payWithPi } from '@/config/payment';
 import {
+  MappiCreditType,
   MembershipClassType,
   MembershipOption,
   PaymentDataType,
   PaymentType,
+  VoucherRewardType,
 } from '@/constants/types';
 import { createGift, fetchGift } from '@/services/voucherApi';
 import { removeUrls } from '@/utils/sanitize';
@@ -43,7 +45,7 @@ const GiftTab = ({ membershipList }: GiftTabProps) => {
 
   const [receiver, setReceiver] = useState('');
   const [receiverFocused, setReceiverFocused] = useState(false);
-  const [selectedClass, setSelectedClass] = useState<MembershipClassType>(MembershipClassType.GREEN);
+  const [selectedClass, setSelectedClass] = useState<VoucherRewardType>(MembershipClassType.GREEN);
   const [rating, setRating] = useState<number>(DELIGHT);
   const [comment, setComment] = useState<string>(t('SCREEN.MEMBERSHIP.GIFT.DEFAULT_REVIEW_COMMENT'));
   const [image, setImage] = useState<File | null>(null);
@@ -115,7 +117,7 @@ const GiftTab = ({ membershipList }: GiftTabProps) => {
     const gift = created.gift;
     const paymentData: PaymentDataType = {
       amount: gift.amount,
-      memo: `Map of Pi Gift of ${selectedClass} ${selectedClass === MembershipClassType.SINGLE ? 'mappi' : 'membership'} to ${receiverUsername}`,
+      memo: `Map of Pi Gift of ${selectedClass} ${selectedClass === MappiCreditType.SINGLE ? 'mappi' : 'membership'} to ${receiverUsername}`,
       metadata: {
         payment_type: PaymentType.Gift,
         GiftPayment: { gift_id: gift._id },
@@ -176,7 +178,7 @@ const GiftTab = ({ membershipList }: GiftTabProps) => {
               onChange={() => setSelectedClass(option.value)}
               className="accent-green-700"
             />
-            {option.value === MembershipClassType.SINGLE
+            {option.value === MappiCreditType.SINGLE
               ? `${option.value} mappi`
               : `${option.value} ${t('SCREEN.MEMBERSHIP.PICK_MEMBERSHIP_DURATION_IN_WEEKS_LABEL', { duration: option.duration ?? '' })}`}
             <MembershipIcon category={option.value} className="ml-1" styleComponent={ICON_STYLE} />

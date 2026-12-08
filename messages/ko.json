@@ -104,6 +104,9 @@
       "PICK_FROM_AVAILABLE_VOUCHERS": "사용 가능한 바우처 중에서 선택하세요",
       "VALIDATION": {
         "SUCCESSFUL_MEMBERSHIP_ACTIVATION_MESSAGE": "멤버십이 성공적으로 활성화되었습니다",
+        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "바우처가 사용되었습니다",
+        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "바우처 사용에 실패했습니다",
+        "FAILED_LOAD_VOUCHERS_MESSAGE": "바우처를 불러오지 못했습니다",
         "FAILED_LOAD_MEMBERSHIP_MESSAGE": "멤버십 데이터 로드 실패",
         "FAILED_MEMBERSHIP_PAYMENT_MESSAGE": "멤버십 결제에 실패했습니다",
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "결제를 하려면 사용자가 로그인해야 합니다"
@@ -162,11 +165,12 @@
         "ADD_VOUCHER_ERROR": "바우처 추가 중 오류가 발생했습니다",
         "PIONEER_NOT_FOUND": "파이오니어 {pioneer}은(는) Map of Pi 사용자가 아닙니다.",
         "VERIFY_PIONEER_ERROR": "파이오니어를 확인하지 못했습니다. 다시 시도해 주세요.",
+        "DUPLICATE_CHECK_ERROR": "기존 바우처를 확인하지 못했습니다. 다시 시도해 주세요.",
         "DUPLICATE_UNUSED_VOUCHER": "이 파이오니어는 이미 이 바우처를 가지고 있으며 아직 사용하지 않았습니다.",
         "LOAD_MEMBERSHIP_ERROR": "Membership 데이터를 불러오지 못했습니다",
-        "SAVE": "Save"
+        "SAVE": "저장"
       },
-      "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
+      "AUTH_REQUIRED": "인증되지 않았습니다. 페이지를 새로고침해 주세요."
     },
     "SELLER_REGISTRATION": {
       "TABS": {

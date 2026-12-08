@@ -104,6 +104,9 @@
       "PICK_FROM_AVAILABLE_VOUCHERS": "Mevcut kuponlar arasından seçim yapın",
       "VALIDATION": {
         "SUCCESSFUL_MEMBERSHIP_ACTIVATION_MESSAGE": "Üyelik başarıyla etkinleştirildi",
+        "SUCCESSFUL_VOUCHER_REDEMPTION_MESSAGE": "Kupon başarıyla kullanıldı",
+        "FAILED_VOUCHER_REDEMPTION_MESSAGE": "Kupon kullanılamadı",
+        "FAILED_LOAD_VOUCHERS_MESSAGE": "Kuponlarınız yüklenemedi",
         "FAILED_LOAD_MEMBERSHIP_MESSAGE": "Üyelik verileri yüklenemedi",
         "FAILED_MEMBERSHIP_PAYMENT_MESSAGE": "Başarısız üyelik ödemesi",
         "USER_NOT_LOGGED_IN_PAYMENT_MESSAGE": "Ödeme yapmak için kullanıcının oturum açmış olması gerekir"
@@ -162,11 +165,12 @@
         "ADD_VOUCHER_ERROR": "Kupon eklenirken hata oluştu",
         "PIONEER_NOT_FOUND": "Pioneer {pioneer} bir Map of Pi kullanıcısı değil.",
         "VERIFY_PIONEER_ERROR": "Pioneer doğrulanamadı. Lütfen tekrar deneyin.",
+        "DUPLICATE_CHECK_ERROR": "Mevcut kuponlar kontrol edilemedi. Lütfen tekrar deneyin.",
         "DUPLICATE_UNUSED_VOUCHER": "Bu Pioneer bu kupona zaten sahip ve henüz kullanılmadı.",
         "LOAD_MEMBERSHIP_ERROR": "Membership verileri yüklenemedi",
-        "SAVE": "Save"
+        "SAVE": "Kaydet"
       },
-      "AUTH_REQUIRED": "You are not authenticated, please refresh the page."
+      "AUTH_REQUIRED": "Kimliğiniz doğrulanmamış. Lütfen sayfayı yenileyin."
     },
     "SELLER_REGISTRATION": {
       "TABS": {
