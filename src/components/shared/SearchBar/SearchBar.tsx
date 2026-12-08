@@ -16,6 +16,8 @@ interface SearchBarProps {
   setSearchQuery?: (value: string) => void;
   setSearchClicked?: (value: boolean) => void;
   isSearchClicked?: boolean;
+  /** Tailwind `top-*` class for the fixed search bar; defaults to sitting just under the navbar. */
+  topClassName?: string;
 }
 
 const SearchBar: React.FC<SearchBarProps> = ({ 
@@ -24,7 +26,8 @@ const SearchBar: React.FC<SearchBarProps> = ({
   setSearchResults = () => {}, 
   setSearchQuery = () => {}, 
   setSearchClicked = () => {},
-  isSearchClicked
+  isSearchClicked,
+  topClassName = 'top-[120px]',
 }) => {
   const t = useTranslations();
 
@@ -61,7 +64,7 @@ const SearchBar: React.FC<SearchBarProps> = ({
   };
 
   return (
-    <div className="w-[90%] m-auto left-0 right-0 max-w-[504px] fixed top-[120px] z-10 flex">
+    <div className={`w-[90%] m-auto left-0 right-0 max-w-[504px] fixed ${topClassName} z-10 flex`}>
       <div className="w-[100%] m-auto flex items-center">
         <form
           className="w-full flex items-center gap-2 justify-between"

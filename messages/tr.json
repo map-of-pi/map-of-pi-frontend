@@ -49,6 +49,44 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "Üyelik",
+      "STACK_FILL": {
+        "SELECT_MEMBERSHIP_LABEL": "İstediğin üyelik",
+        "STACKED_VOUCHERS_VALUE_LABEL": "Biriktirilen kupon değeri",
+        "FILL_BY_PAY_WITH_PI_LABEL": "Pi ödemesiyle tamamla",
+        "STACKABLE_VOUCHERS_LABEL": "Biriktirilebilir kuponların",
+        "NO_VOUCHERS_MESSAGE": "Hiç kuponun yok, başka bir sekme kullan",
+        "NO_STACKABLE_VOUCHERS_MESSAGE": "Biriktirilebilir kuponun yok, Triple Gold kuponlarını kullanmak için Kupon sekmesini kullan",
+        "EXPIRES_LABEL": "{date} tarihinde sona erer",
+        "NO_EXPIRY_LABEL": "Süresiz",
+        "PAYMENT_CANCELLED_MESSAGE": "Ödeme iptal edildi",
+        "MEMBERSHIP_ACTIVATED_MESSAGE": "Yeni üyelik etkinleştirildi",
+        "REDEEM_FAILED_MESSAGE": "Kullanım başarısız, lütfen tekrar dene"
+      },
+      "GIFT": {
+        "RECEIVER_LABEL": "Öncü",
+        "RECEIVER_PLACEHOLDER": "Hediyeni kim alıyor",
+        "PICK_GIFT_LABEL": "Hediye edilecek üyeliği veya mappi seç",
+        "SEND": "Gönder",
+        "REVIEW_LABEL": "Hediyenle birlikte verilen inceleme",
+        "DEFAULT_REVIEW_COMMENT": "Teşekkürler, her şey yolunda. Ödül olarak sana bir kupon hediye ettim",
+        "RECEIVER_REQUIRED_MESSAGE": "Hediyeni alacak öncünün Pi kullanıcı adını gir",
+        "SELF_GIFT_MESSAGE": "Kendine hediye gönderemezsin",
+        "PAYMENT_CANCELLED_MESSAGE": "Hediye ödemesi iptal edildi, tekrar dene",
+        "FAILED_MESSAGE": "Hediye başarısız, lütfen tekrar dene",
+        "SUCCESS_MESSAGE": "Hediyen başarılı. Kupon kodu {voucher_code}. Öncü arkadaşın hediyesini “{url}” adresinden erişilebilen Map of Pi uygulamasının üyelik ekranında kullanabilir."
+      },
+      "POPUP": {
+        "COPY": "Kopyala",
+        "COPIED": "Kopyalandı",
+        "CLOSE": "Kapat"
+      },
+      "TABS": {
+        "EXISTING_MEMBERSHIP": "Mevcut Üyelik",
+        "PAY_WITH_PI": "Pi ile öde",
+        "VOUCHER": "Kupon",
+        "STACK_FILL": "Biriktir & Tamamla",
+        "GIFT": "Hediye"
+      },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "Mevcut üyelik sınıfı",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "Mevcut üyelik bitiş tarihi",
       "CURRENT_MEMBERSHIP_END_DATE_NO_ACTIVE_MEMBERSHIP": "Aktif üyelik yok",
@@ -135,6 +173,11 @@
       "AUTH_REQUIRED": "Kimliğiniz doğrulanmamış. Lütfen sayfayı yenileyin."
     },
     "SELLER_REGISTRATION": {
+      "TABS": {
+        "DETAILS": "Satıcı Ayrıntılarım",
+        "ITEMS": "Ürünlerim",
+        "ORDERS": "Satıcı Siparişlerim"
+      },
       "SELLER_REGISTRATION_HEADER": "Satıcı Yönetimi",
       "SELLER_RESTRICTION_MESSAGE": "YSatış Merkezimiz Pi Network tarafından onaylanmış bir bölgededir, bu nedenle harita işaretleyiciniz tüm kullanıcılara gizlenecektir",
       "SELLER_DETAILS_LABEL": "Satıcı Ayrıntıları",
@@ -245,6 +288,11 @@
       "ORDER_DISPATCHED_COLLECTED_LABEL": "Sipariş Gönderildi/Toplandı"
     },
     "BUY_FROM_SELLER": {
+      "TABS": {
+        "DETAILS": "Satıcı Ayrıntıları",
+        "ITEMS": "Satıcı Ürünleri",
+        "CONTACT": "Satıcı İletişim Bilgileri"
+      },
       "BUY_FROM_SELLER_HEADER": "Satıcıdan satın alın",
       "SELLER_DETAILS_LABEL": "Satıcı Ayrıntıları",
       "SELLER_ADDRESS_POSITION_LABEL": "Satıcı Adresi veya Pozisyonu",
@@ -275,6 +323,11 @@
       "ORDER_FAILED_OR_MAPPI_REQUIRED_MESSAGE": "Sipariş işleme alınamadı. Lütfen tekrar deneyin ve en az 1 mappi'ye sahip olduğunuzdan emin olun."
     },
     "REVIEWS": {
+      "TABS": {
+        "GIVE_REVIEW": "İnceleme Yap",
+        "RECEIVED_REVIEWS": "Alınan İncelemeler",
+        "GIVEN_REVIEWS": "Yapılan İncelemeler"
+      },
       "REVIEWS_HEADER": "İncelemeler",
       "GIVE_REVIEW_SECTION_HEADER": "Bu öncüye inceleme yapın",
       "REVIEWS_GIVEN_SECTION_HEADER": "Bu öncü tarafından verilen yorumlar",
@@ -465,6 +518,11 @@
     },
     "MAP_CENTER": {
       "SEARCH_BAR_PLACEHOLDER": "Bir konum, şehir veya adres arayın",
+      "PAGE_TITLE": "Harita Merkezleri",
+      "TABS": {
+        "SEARCH_CENTER": "Arama Merkezi",
+        "SELL_CENTER": "Satış Merkezi"
+      },
       "VALIDATION": {
         "MAP_CENTER_SUCCESS_MESSAGE": "Merkeziniz başarıyla kaydedildi",
         "SELL_CENTER_SANCTIONED_MESSAGE": "YSeçtiğimiz konum yaptırımlı bir bölgede görünüyor. Onaylanırsa, satış işaretleyiciniz haritadan kaldırılabilir."

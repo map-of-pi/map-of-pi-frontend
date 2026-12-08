@@ -50,6 +50,44 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "Mitgliedschaft",
+      "STACK_FILL": {
+        "SELECT_MEMBERSHIP_LABEL": "Gewünschte Mitgliedschaft",
+        "STACKED_VOUCHERS_VALUE_LABEL": "Wert der gestapelten Gutscheine",
+        "FILL_BY_PAY_WITH_PI_LABEL": "Auffüllen mit Pi-Zahlung",
+        "STACKABLE_VOUCHERS_LABEL": "Deine stapelbaren Gutscheine",
+        "NO_VOUCHERS_MESSAGE": "Du hast keine Gutscheine, nutze einen anderen Tab",
+        "NO_STACKABLE_VOUCHERS_MESSAGE": "Du hast keine stapelbaren Gutscheine, nutze den Gutschein-Tab, um Triple-Gold-Gutscheine einzulösen",
+        "EXPIRES_LABEL": "Läuft ab am {date}",
+        "NO_EXPIRY_LABEL": "Kein Ablaufdatum",
+        "PAYMENT_CANCELLED_MESSAGE": "Die Zahlung wurde abgebrochen",
+        "MEMBERSHIP_ACTIVATED_MESSAGE": "Neue Mitgliedschaft aktiviert",
+        "REDEEM_FAILED_MESSAGE": "Einlösung fehlgeschlagen, bitte erneut versuchen"
+      },
+      "GIFT": {
+        "RECEIVER_LABEL": "Pionier",
+        "RECEIVER_PLACEHOLDER": "Wer erhält dein Geschenk",
+        "PICK_GIFT_LABEL": "Wähle die Mitgliedschaft oder Mappi zum Verschenken",
+        "SEND": "Senden",
+        "REVIEW_LABEL": "Bewertung zu deinem Geschenk",
+        "DEFAULT_REVIEW_COMMENT": "Danke, alles ist gut. Ich habe dir einen Gutschein als Belohnung geschenkt",
+        "RECEIVER_REQUIRED_MESSAGE": "Gib den Pi-Benutzernamen des Pioniers ein, der dein Geschenk erhält",
+        "SELF_GIFT_MESSAGE": "Du kannst dir selbst kein Geschenk senden",
+        "PAYMENT_CANCELLED_MESSAGE": "Geschenkzahlung abgebrochen, versuche es erneut",
+        "FAILED_MESSAGE": "Geschenk fehlgeschlagen, bitte erneut versuchen",
+        "SUCCESS_MESSAGE": "Dein Geschenk war erfolgreich. Gutscheincode {voucher_code}. Dein Pionier-Freund kann sein Geschenk im Mitgliedschaftsbereich der Map of Pi App unter der URL “{url}” einlösen."
+      },
+      "POPUP": {
+        "COPY": "Kopieren",
+        "COPIED": "Kopiert",
+        "CLOSE": "Schließen"
+      },
+      "TABS": {
+        "EXISTING_MEMBERSHIP": "Bestehende Mitgliedschaft",
+        "PAY_WITH_PI": "Mit Pi bezahlen",
+        "VOUCHER": "Gutschein",
+        "STACK_FILL": "Stapeln & Auffüllen",
+        "GIFT": "Geschenk"
+      },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "Aktuelle Mitgliedsklasse",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "Enddatum der aktuellen Mitgliedschaft",
       "CURRENT_MEMBERSHIP_END_DATE_NO_ACTIVE_MEMBERSHIP": "Keine aktive Mitgliedschaft",
@@ -136,6 +174,11 @@
       "AUTH_REQUIRED": "Du bist nicht authentifiziert. Bitte aktualisiere die Seite."
     },
     "SELLER_REGISTRATION": {
+      "TABS": {
+        "DETAILS": "Meine Verkäuferdetails",
+        "ITEMS": "Meine Artikel",
+        "ORDERS": "Meine Verkäuferbestellungen"
+      },
       "SELLER_REGISTRATION_HEADER": "Verkäuferverwaltung",
       "SELLER_RESTRICTION_MESSAGE": "Dein Verkaufszentrum befindet sich in einer von Pi Network sanktionierten Region, daher wird deine Kartenmarkierung für alle Nutzer verborgen",
       "SELLER_DETAILS_LABEL": "Verkäuferdetails",
@@ -244,6 +287,11 @@
       "ORDER_DISPATCHED_COLLECTED_LABEL": "Bestellung Versandt/Gesammelt"
     },
     "BUY_FROM_SELLER": {
+      "TABS": {
+        "DETAILS": "Verkäuferdetails",
+        "ITEMS": "Verkäuferartikel",
+        "CONTACT": "Verkäuferkontakte"
+      },
       "BUY_FROM_SELLER_HEADER": "Von Verkäufer kaufen",
       "SELLER_DETAILS_LABEL": "Verkäuferdetails",
       "SELLER_ADDRESS_POSITION_LABEL": "Adresse oder Position des Verkäufers",
@@ -274,6 +322,11 @@
       "ORDER_FAILED_OR_MAPPI_REQUIRED_MESSAGE": "Die Bestellung konnte nicht verarbeitet werden. Bitte versuchen Sie es erneut und stellen Sie sicher, dass Sie mindestens 1 mappi haben."
     },
     "REVIEWS": {
+      "TABS": {
+        "GIVE_REVIEW": "Bewertung abgeben",
+        "RECEIVED_REVIEWS": "Erhaltene Bewertungen",
+        "GIVEN_REVIEWS": "Abgegebene Bewertungen"
+      },
       "REVIEWS_HEADER": "Bewertungen",
       "GIVE_REVIEW_SECTION_HEADER": "Geben Sie diesem Pionier eine Bewertung",
       "REVIEWS_GIVEN_SECTION_HEADER": "Bewertungen von diesem Pionier",
@@ -464,6 +517,11 @@
     },
     "MAP_CENTER": {
       "SEARCH_BAR_PLACEHOLDER": "Suchen Sie nach einem Ort, einer Stadt oder einer Adresse",
+      "PAGE_TITLE": "Kartenzentren",
+      "TABS": {
+        "SEARCH_CENTER": "Suchzentrum",
+        "SELL_CENTER": "Verkaufszentrum"
+      },
       "VALIDATION": {
         "MAP_CENTER_SUCCESS_MESSAGE": "Ihr Zentrum wurde erfolgreich gespeichert",
         "SELL_CENTER_SANCTIONED_MESSAGE": "Der von Ihnen ausgewählte Standort scheint sich in einer sanktionierten Region zu befinden. Bei Bestätigung kann Ihr Verkaufsmarker von der Karte entfernt werden."

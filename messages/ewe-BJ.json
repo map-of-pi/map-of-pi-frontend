@@ -49,6 +49,44 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "Nudɔwɔlaƒe",
+      "STACK_FILL": {
+        "SELECT_MEMBERSHIP_LABEL": "Nudɔwɔlaƒe si dim nèle",
+        "STACKED_VOUCHERS_VALUE_LABEL": "Voucher siwo nèƒo ƒu ƒe asixɔxɔ",
+        "FILL_BY_PAY_WITH_PI_LABEL": "Tsɔ Pi xe fe susɔea",
+        "STACKABLE_VOUCHERS_LABEL": "Wò voucher siwo àte ŋu aƒo ƒu",
+        "NO_VOUCHERS_MESSAGE": "Voucher aɖeke mele asiwò o, zã tab bubu",
+        "NO_STACKABLE_VOUCHERS_MESSAGE": "Voucher aɖeke si àte ŋu aƒo ƒu mele asiwò o, zã Voucher tab la nàxɔ triple gold voucher",
+        "EXPIRES_LABEL": "Nuwuwu {date}",
+        "NO_EXPIRY_LABEL": "Nuwuwu meli o",
+        "PAYMENT_CANCELLED_MESSAGE": "Wotɔ te fexexe la",
+        "MEMBERSHIP_ACTIVATED_MESSAGE": "Nudɔwɔlaƒe yeye dze egɔme",
+        "REDEEM_FAILED_MESSAGE": "Xɔxɔ la medze edzi o, gagbugbɔ dze agbagba"
+      },
+      "GIFT": {
+        "RECEIVER_LABEL": "Pioneer",
+        "RECEIVER_PLACEHOLDER": "Ameka xɔa wò Nunana",
+        "PICK_GIFT_LABEL": "Tia nudɔwɔlaƒe alo mappi nàna",
+        "SEND": "Ɖoe ɖa",
+        "REVIEW_LABEL": "Totoɖeme si nèna kple wò Nunana",
+        "DEFAULT_REVIEW_COMMENT": "Akpe na wò, nusianu nyo. Mena voucher wò abe fetu ene",
+        "RECEIVER_REQUIRED_MESSAGE": "Ŋlɔ pioneer si xɔa wò Nunana la ƒe Pi ŋkɔ",
+        "SELF_GIFT_MESSAGE": "Màte ŋu aɖo Nunana ɖe ɖokuiwò o",
+        "PAYMENT_CANCELLED_MESSAGE": "Wotɔ te Nunana ƒe fexexe, Gagbugbɔ dze agbagba",
+        "FAILED_MESSAGE": "Nunana la medze edzi o, gagbugbɔ dze agbagba",
+        "SUCCESS_MESSAGE": "Wò Nunana dze edzi. Voucher code {voucher_code}. Wò pioneer xɔlɔ̃ ate ŋu axɔ eƒe Nunana le Map of Pi app ƒe membership screen dzi le url “{url}”."
+      },
+      "POPUP": {
+        "COPY": "Kɔpi",
+        "COPIED": "Wokɔpii",
+        "CLOSE": "Tu"
+      },
+      "TABS": {
+        "EXISTING_MEMBERSHIP": "Nudɔwɔlaƒe si li",
+        "PAY_WITH_PI": "Tɔ Pi",
+        "VOUCHER": "Voucher",
+        "STACK_FILL": "Ƒoƒu & Yɔ Ɖe Edzi",
+        "GIFT": "Nunana"
+      },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "Ƒe nudɔwɔlaƒe klasi si le egbe",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "Ƒe nudɔwɔlaƒe gbeɖeɖe ƒe ɣeyiɣi",
       "CURRENT_MEMBERSHIP_END_DATE_NO_ACTIVE_MEMBERSHIP": "Míele nyaɖe me le ɖoɖo la ta",
@@ -135,6 +173,11 @@
       "AUTH_REQUIRED": "Womeɖo kpe edzi be wòenye ame si nègblɔ be ènye o. Taflatse, ga ʋu axa la."
     },
     "SELLER_REGISTRATION": {
+      "TABS": {
+        "DETAILS": "Nye Nudzrala ƒe Nyatakakawo",
+        "ITEMS": "Nye Nuwo",
+        "ORDERS": "Nye Nudzrala ƒe Ɖoɖowo"
+      },
       "SELLER_REGISTRATION_HEADER": "ƒeƒeɖoɖoɖoɖo ƒe Nyɔnu",
       "SELLER_RESTRICTION_MESSAGE": "Wo ƒe Sell Center le region si Pi Network le be nye be menya ɖe, eye wò map marker la katã be ɖo ɖe amedzrowo nu",
       "SELLER_DETAILS_LABEL": "Nudzrala ƒe Nyatakakawo",
@@ -243,6 +286,11 @@
       "ORDER_DISPATCHED_COLLECTED_LABEL": "Nusɔɔsi dzi tɔ̃wo / gbeɖeɖewo"
     },
     "BUY_FROM_SELLER": {
+      "TABS": {
+        "DETAILS": "Nudzrala ƒe Nyatakakawo",
+        "ITEMS": "Nudzrala ƒe Nuwo",
+        "CONTACT": "Nudzrala ƒe Kadodowo"
+      },
       "BUY_FROM_SELLER_HEADER": "Ƒle nu tso Nudzrala gbɔ",
       "SELLER_DETAILS_LABEL": "Nudzrala ƒe Nyatakakawo",
       "SELLER_ADDRESS_POSITION_LABEL": "Nudzrala ƒe Adrɛs alo Ðoƒe",
@@ -273,6 +321,11 @@
       "ORDER_FAILED_OR_MAPPI_REQUIRED_MESSAGE": "Adzɔgbe la nɔ nyuie. Mesrɛ, san ɖo edzi kple hu be wòwɔ mappi ɖeka kple nyuie."
     },
     "REVIEWS": {
+      "TABS": {
+        "GIVE_REVIEW": "Na Totoɖeme",
+        "RECEIVED_REVIEWS": "Totoɖeme Siwo Woxɔ",
+        "GIVEN_REVIEWS": "Totoɖeme Siwo Wona"
+      },
       "REVIEWS_HEADER": "Totoɖemewo",
       "GIVE_REVIEW_SECTION_HEADER": "Na numetoto na mɔɖela sia",
       "REVIEWS_GIVEN_SECTION_HEADER": "Ŋkuléleɖenuŋu siwo mɔɖela sia na Pionnier",
@@ -463,6 +516,11 @@
     },
     "MAP_CENTER": {
       "SEARCH_BAR_PLACEHOLDER": "Nemo wuri, gari ko adireshi",
+      "PAGE_TITLE": "Anyigbatata ƒe Titinawo",
+      "TABS": {
+        "SEARCH_CENTER": "Didi ƒe Titina",
+        "SELL_CENTER": "Dzadzra ƒe Titina"
+      },
       "VALIDATION": {
         "MAP_CENTER_SUCCESS_MESSAGE": "Woƒe xɔ sia le afisi mɔ na mi",
         "SELL_CENTER_SANCTIONED_MESSAGE": "Wɔwɔ nuŋlɔdɔwɔwɔ ƒe agbleme la, eye wòkɔ nyuie, wo be wo toɖe ƒe akɔdɔ gblɔ ƒe map."

@@ -5,7 +5,7 @@ import './MapCenter.css';
 import Image from 'next/image';
 
 import { useTranslations } from 'next-intl';
-import { useState, useEffect, useContext, useRef } from 'react';
+import { useState, useEffect, useContext, useRef, ReactNode } from 'react';
 import {
   MapContainer,
   TileLayer,
@@ -35,9 +35,11 @@ const crosshairIcon = new L.Icon({
 interface MapCenterProps {
   entryType: 'search' | 'sell';
   locale: string;
+  /** Optional header (e.g. page title + tab shuttle) pinned above the map, under the navbar. */
+  header?: ReactNode;
 }
 
-const MapCenter = ({ entryType }: MapCenterProps) => {
+const MapCenter = ({ entryType, header }: MapCenterProps) => {
   const t = useTranslations();
   const [showPopup, setShowPopup] = useState(false);
   const [showWarningPopup, setShowWarningPopup] = useState(false);
@@ -189,7 +191,16 @@ const MapCenter = ({ entryType }: MapCenterProps) => {
       <p className="search-text">
         {t('SHARED.MAP_CENTER.SEARCH_BAR_PLACEHOLDER')}
       </p>
-      <SearchBar onSearch={handleSearch} page={'map_center'} />
+      {header && (
+        <div className="fixed top-[76.19px] left-0 right-0 z-10 bg-background">
+          {header}
+        </div>
+      )}
+      <SearchBar
+        onSearch={handleSearch}
+        page={'map_center'}
+        topClassName={header ? 'top-[200px] md:top-[205px]' : undefined}
+      />
       <MapContainer
         center={center}
         zoom={2}

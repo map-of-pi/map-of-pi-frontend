@@ -49,6 +49,44 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "Abɔdeɛ mu",
+      "STACK_FILL": {
+        "SELECT_MEMBERSHIP_LABEL": "Abɔdeɛ mu a wopɛ",
+        "STACKED_VOUCHERS_VALUE_LABEL": "Voucher a woaboaboa ho bo",
+        "FILL_BY_PAY_WITH_PI_LABEL": "Fa Pi tua nea aka",
+        "STACKABLE_VOUCHERS_LABEL": "Wo voucher a wobɛtumi aboaboa",
+        "NO_VOUCHERS_MESSAGE": "Wonni voucher biara, fa tab foforo",
+        "NO_STACKABLE_VOUCHERS_MESSAGE": "Wonni voucher a wobɛtumi aboaboa, fa Voucher tab no gye triple gold voucher",
+        "EXPIRES_LABEL": "Ɛbɛba awieeɛ {date}",
+        "NO_EXPIRY_LABEL": "Ɛnni awieeɛ",
+        "PAYMENT_CANCELLED_MESSAGE": "Wɔagyae akatua no",
+        "MEMBERSHIP_ACTIVATED_MESSAGE": "Abɔdeɛ mu foforo ayɛ adwuma",
+        "REDEEM_FAILED_MESSAGE": "Ɛgyeɛ no anyɛ yie, san sɔ hwɛ"
+      },
+      "GIFT": {
+        "RECEIVER_LABEL": "Pioneer",
+        "RECEIVER_PLACEHOLDER": "Hwan na ɔregye wo Akyɛdeɛ",
+        "PICK_GIFT_LABEL": "Yi abɔdeɛ mu anaa mappi a wobɛkyɛ",
+        "SEND": "Soma",
+        "REVIEW_LABEL": "Nsɛnkɔm a wode ka wo Akyɛdeɛ ho",
+        "DEFAULT_REVIEW_COMMENT": "Meda wo ase, biribiara yɛ. Mede voucher akyɛ wo sɛ akatua",
+        "RECEIVER_REQUIRED_MESSAGE": "Kyerɛw pioneer a ɔregye wo Akyɛdeɛ no Pi din",
+        "SELF_GIFT_MESSAGE": "Worentumi mfa Akyɛdeɛ mma wo ho",
+        "PAYMENT_CANCELLED_MESSAGE": "Wɔagyae Akyɛdeɛ akatua no, San sɔ hwɛ",
+        "FAILED_MESSAGE": "Akyɛdeɛ no anyɛ yie, san sɔ hwɛ",
+        "SUCCESS_MESSAGE": "Wo Akyɛdeɛ no ayɛ yie. Voucher code {voucher_code}. Wo pioneer adamfo betumi agye ne Akyɛdeɛ wɔ Map of Pi app no membership screen so a wobɛtumi akɔ hɔ wɔ url “{url}”."
+      },
+      "POPUP": {
+        "COPY": "Fa kɔ",
+        "COPIED": "Wɔafa",
+        "CLOSE": "To mu"
+      },
+      "TABS": {
+        "EXISTING_MEMBERSHIP": "Abɔdeɛ mu a ɛwɔ hɔ",
+        "PAY_WITH_PI": "Tua Pi so",
+        "VOUCHER": "Voucher",
+        "STACK_FILL": "Boaboa & Hyɛ Ma",
+        "GIFT": "Akyɛdeɛ"
+      },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "Seisei abɔdeɛ mu akyɛdeɛ",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "Seisei abɔdeɛ mu awieeɛ da",
       "CURRENT_MEMBERSHIP_END_DATE_NO_ACTIVE_MEMBERSHIP": "Ɔyɛfoɔ nni hɔ",
@@ -135,6 +173,11 @@
       "AUTH_REQUIRED": "Wɔnhyɛɛ wo ho nokware. Yɛsrɛ wo, san bue kratafa no."
     },
     "SELLER_REGISTRATION": {
+      "TABS": {
+        "DETAILS": "Me Atɔnfoɔ Nsɛm",
+        "ITEMS": "Me Nneɛma",
+        "ORDERS": "Me Atɔnfoɔ Order"
+      },
       "SELLER_REGISTRATION_HEADER": "Atɔnfoɔ Din Kɔm",
       "SELLER_RESTRICTION_MESSAGE": "Wo Sell Center no wɔ ɔman a Pi Network akyiw no mu, enti w’afidie a ɛda mapa so no bɛkata afi nnipa nyinaa ani so",
       "SELLER_DETAILS_LABEL": "Atɔnfoɔ Nsɛm",
@@ -243,6 +286,11 @@
       "ORDER_DISPATCHED_COLLECTED_LABEL": "Hyɛdeɛ No Asoma/Agye"
     },
     "BUY_FROM_SELLER": {
+      "TABS": {
+        "DETAILS": "Atɔnfoɔ Nsɛm",
+        "ITEMS": "Atɔnfoɔ Nneɛma",
+        "CONTACT": "Atɔnfoɔ Nkitahodie"
+      },
       "BUY_FROM_SELLER_HEADER": "Tɔ Firi Ɔtɔnni Hɔ",
       "SELLER_DETAILS_LABEL": "Ɔtɔnni Nsɛm",
       "SELLER_ADDRESS_POSITION_LABEL": "Ɔtɔnni Fie Anaa Ne Beaeɛ",
@@ -273,6 +321,11 @@
       "ORDER_FAILED_OR_MAPPI_REQUIRED_MESSAGE": "Antumi annye adwuma no. Mesrɛ, san hwɛ bio na hu sɛ wowɔ mappi baako anaa sen bi."
     },
     "REVIEWS": {
+      "TABS": {
+        "GIVE_REVIEW": "Ma Nsɛnkɔm",
+        "RECEIVED_REVIEWS": "Nsɛnkɔm a Wɔnyaeɛ",
+        "GIVEN_REVIEWS": "Nsɛnkɔm a Wɔde Mae"
+      },
       "REVIEWS_HEADER": "Nsɛnkɔm",
       "GIVE_REVIEW_SECTION_HEADER": "Ma pioneer yi nsɛnkɔm",
       "REVIEWS_GIVEN_SECTION_HEADER": "Nsɛnkɔm a pioneer yi de ama afoforɔ",
@@ -463,6 +516,11 @@
     },
     "MAP_CENTER": {
       "SEARCH_BAR_PLACEHOLDER": "Hwehwɛ bea, kurom, anaa adress",
+      "PAGE_TITLE": "Map Mfinimfini",
+      "TABS": {
+        "SEARCH_CENTER": "Search Mfinimfini",
+        "SELL_CENTER": "Tɔn Mfinimfini"
+      },
       "VALIDATION": {
         "MAP_CENTER_SUCCESS_MESSAGE": "Wo center no atɔ so yie",
         "SELL_CENTER_SANCTIONED_MESSAGE": "Beae a wopawɛ no te sɛ ɛwɔ ɛkuo a wɔakyiw no mu. Sɛ ɛyɛ nokware a, w’aguadum nsɛntitiriw no betumi ayɛ sɛ wɔbɛyi no afi map no so."

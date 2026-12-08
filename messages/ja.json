@@ -49,6 +49,44 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "メンバーシップ",
+      "STACK_FILL": {
+        "SELECT_MEMBERSHIP_LABEL": "希望するメンバーシップ",
+        "STACKED_VOUCHERS_VALUE_LABEL": "スタックしたバウチャーの価値",
+        "FILL_BY_PAY_WITH_PI_LABEL": "Pi支払いで補填",
+        "STACKABLE_VOUCHERS_LABEL": "スタック可能なバウチャー",
+        "NO_VOUCHERS_MESSAGE": "バウチャーがありません。別のタブを使用してください",
+        "NO_STACKABLE_VOUCHERS_MESSAGE": "スタック可能なバウチャーがありません。Triple Goldバウチャーはバウチャータブで引き換えてください",
+        "EXPIRES_LABEL": "{date} に期限切れ",
+        "NO_EXPIRY_LABEL": "有効期限なし",
+        "PAYMENT_CANCELLED_MESSAGE": "支払いがキャンセルされました",
+        "MEMBERSHIP_ACTIVATED_MESSAGE": "新しいメンバーシップが有効になりました",
+        "REDEEM_FAILED_MESSAGE": "引き換えに失敗しました。もう一度お試しください"
+      },
+      "GIFT": {
+        "RECEIVER_LABEL": "パイオニア",
+        "RECEIVER_PLACEHOLDER": "ギフトの受取人",
+        "PICK_GIFT_LABEL": "ギフトするメンバーシップまたはmappiを選択",
+        "SEND": "送信",
+        "REVIEW_LABEL": "ギフトに添えるレビュー",
+        "DEFAULT_REVIEW_COMMENT": "ありがとうございます、すべて順調です。お礼にバウチャーを贈りました",
+        "RECEIVER_REQUIRED_MESSAGE": "ギフトを受け取るパイオニアのPiユーザー名を入力してください",
+        "SELF_GIFT_MESSAGE": "自分自身にギフトを送ることはできません",
+        "PAYMENT_CANCELLED_MESSAGE": "ギフトの支払いがキャンセルされました。もう一度お試しください",
+        "FAILED_MESSAGE": "ギフトに失敗しました。もう一度お試しください",
+        "SUCCESS_MESSAGE": "ギフトが完了しました。バウチャーコード {voucher_code}。パイオニアの友人は、url “{url}” からアクセスできるMap of Piアプリのメンバーシップ画面でギフトを引き換えられます。"
+      },
+      "POPUP": {
+        "COPY": "コピー",
+        "COPIED": "コピーしました",
+        "CLOSE": "閉じる"
+      },
+      "TABS": {
+        "EXISTING_MEMBERSHIP": "現在のメンバーシップ",
+        "PAY_WITH_PI": "Piで支払う",
+        "VOUCHER": "バウチャー",
+        "STACK_FILL": "スタック＆フィル",
+        "GIFT": "ギフト"
+      },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "現在のメンバーシップクラス",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "現在のメンバーシップ終了日",
       "CURRENT_MEMBERSHIP_END_DATE_NO_ACTIVE_MEMBERSHIP": "有効なメンバーシップはありません",
@@ -135,6 +173,11 @@
       "AUTH_REQUIRED": "आपकी पहचान प्रमाणित नहीं है। कृपया पेज को रीफ़्रेश करें।"
     },
     "SELLER_REGISTRATION": {
+      "TABS": {
+        "DETAILS": "自分の販売者情報",
+        "ITEMS": "自分の商品",
+        "ORDERS": "自分の販売注文"
+      },
       "SELLER_REGISTRATION_HEADER": "販売者管理",
       "SELLER_RESTRICTION_MESSAGE": "あなたの販売センターはPi Networkによって制裁された地域にあるため、あなたの地図のマーカーはすべてのユーザーから非表示になります",
       "SELLER_DETAILS_LABEL": "販売者の詳細",
@@ -243,6 +286,11 @@
       "ORDER_DISPATCHED_COLLECTED_LABEL": "注文発送／受取済み"
     },
     "BUY_FROM_SELLER": {
+      "TABS": {
+        "DETAILS": "販売者の詳細",
+        "ITEMS": "販売者の商品",
+        "CONTACT": "販売者の連絡先"
+      },
       "BUY_FROM_SELLER_HEADER": "販売者から購入",
       "SELLER_DETAILS_LABEL": "販売者の詳細",
       "SELLER_ADDRESS_POSITION_LABEL": "販売者の住所または位置",
@@ -273,6 +321,11 @@
       "ORDER_FAILED_OR_MAPPI_REQUIRED_MESSAGE": "注文を処理できませんでした。もう一度お試しいただき、少なくとも1 mappiをお持ちであることを確認してください。"
     },
     "REVIEWS": {
+      "TABS": {
+        "GIVE_REVIEW": "レビューする",
+        "RECEIVED_REVIEWS": "受け取ったレビュー",
+        "GIVEN_REVIEWS": "書いたレビュー"
+      },
       "REVIEWS_HEADER": "レビュー",
       "GIVE_REVIEW_SECTION_HEADER": "このパイオニアにレビューを提供",
       "REVIEWS_GIVEN_SECTION_HEADER": "このパイオニアが行ったレビュー",
@@ -463,6 +516,11 @@
     },
     "MAP_CENTER": {
       "SEARCH_BAR_PLACEHOLDER": "場所、都市、住所を検索",
+      "PAGE_TITLE": "マップセンター",
+      "TABS": {
+        "SEARCH_CENTER": "検索センター",
+        "SELL_CENTER": "販売センター"
+      },
       "VALIDATION": {
         "MAP_CENTER_SUCCESS_MESSAGE": "センターが正常に保存されました",
         "SELL_CENTER_SANCTIONED_MESSAGE": "選択した場所は制裁対象地域にあるようです。確認されると、売り手マーカーが地図から削除される場合があります。"

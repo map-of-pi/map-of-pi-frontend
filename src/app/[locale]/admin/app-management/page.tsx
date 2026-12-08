@@ -8,7 +8,7 @@ import React, {
 } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import { useRouter } from 'next/navigation';
-import TabShuttle, { TabItem } from '@/components/shared/tabShuttle/TabShuttle';
+import TabShuttle, { TabItem, useLiveTab } from '@/components/shared/tabShuttle/TabShuttle';
 import { 
   AdminType, 
   AppManagerRoleType,
@@ -35,7 +35,10 @@ import {
 import { ConfirmDialogX, Notification } from '@/components/shared/confirm';
 
 // ─── Types ────────────────────────────────────────────────────────────────────
-type TabId = 'statistics' | 'adminregister' | 'addvouchers';
+const TAB_IDS = ['statistics', 'adminregister', 'addvouchers'] as const;
+type TabId = typeof TAB_IDS[number];
+// Live Tab: App Management always opens on its leftmost tab
+const LIVE_TAB: TabId = 'statistics';
 const PERMANENT_ADMINS = new Set(['peejenn', 'swoocn']);
 const ADMIN_PAGE_SIZE = 100; // backend maximum per page
 
@@ -715,7 +718,7 @@ const AddVouchersTab = ({
 
 export default function AppManagementPage() {
   const { isAppManager } = useContext(AppContext);
-  const [selectedTab, setSelectedTab] = useState<TabId>('statistics');
+  const [selectedTab, setSelectedTab] = useLiveTab<TabId>(TAB_IDS, LIVE_TAB);
   const [showNotification, setShowNotification]  =  useState<boolean>(false);
   const [notificationMessage, setNotificationMessage] = useState<string> ("");
   const navTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);

@@ -49,6 +49,44 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "العضوية",
+      "STACK_FILL": {
+        "SELECT_MEMBERSHIP_LABEL": "العضوية التي تريدها",
+        "STACKED_VOUCHERS_VALUE_LABEL": "قيمة القسائم المجمعة",
+        "FILL_BY_PAY_WITH_PI_LABEL": "الإكمال بالدفع بواسطة Pi",
+        "STACKABLE_VOUCHERS_LABEL": "قسائمك القابلة للتجميع",
+        "NO_VOUCHERS_MESSAGE": "ليس لديك أي قسائم، استخدم علامة تبويب أخرى",
+        "NO_STACKABLE_VOUCHERS_MESSAGE": "ليس لديك أي قسائم قابلة للتجميع، استخدم علامة تبويب القسيمة لاسترداد قسائم Triple Gold",
+        "EXPIRES_LABEL": "تنتهي في {date}",
+        "NO_EXPIRY_LABEL": "بدون انتهاء",
+        "PAYMENT_CANCELLED_MESSAGE": "تم إلغاء الدفع",
+        "MEMBERSHIP_ACTIVATED_MESSAGE": "تم تفعيل عضوية جديدة",
+        "REDEEM_FAILED_MESSAGE": "فشل الاسترداد، يرجى المحاولة مرة أخرى"
+      },
+      "GIFT": {
+        "RECEIVER_LABEL": "الرائد",
+        "RECEIVER_PLACEHOLDER": "من سيستلم هديتك",
+        "PICK_GIFT_LABEL": "اختر العضوية أو mappi لإهدائها",
+        "SEND": "إرسال",
+        "REVIEW_LABEL": "التقييم المرسل مع هديتك",
+        "DEFAULT_REVIEW_COMMENT": "شكرًا لك، كل شيء جيد. لقد أهديتك قسيمة كمكافأة",
+        "RECEIVER_REQUIRED_MESSAGE": "أدخل اسم مستخدم Pi للرائد الذي سيستلم هديتك",
+        "SELF_GIFT_MESSAGE": "لا يمكنك إرسال هدية لنفسك",
+        "PAYMENT_CANCELLED_MESSAGE": "تم إلغاء دفع الهدية، حاول مرة أخرى",
+        "FAILED_MESSAGE": "فشلت الهدية، يرجى المحاولة مرة أخرى",
+        "SUCCESS_MESSAGE": "تم إرسال هديتك بنجاح. رمز القسيمة {voucher_code}. يمكن لصديقك الرائد استرداد هديته في شاشة العضوية في تطبيق Map of Pi على الرابط “{url}”."
+      },
+      "POPUP": {
+        "COPY": "نسخ",
+        "COPIED": "تم النسخ",
+        "CLOSE": "إغلاق"
+      },
+      "TABS": {
+        "EXISTING_MEMBERSHIP": "العضوية الحالية",
+        "PAY_WITH_PI": "الدفع بواسطة Pi",
+        "VOUCHER": "قسيمة",
+        "STACK_FILL": "التجميع والإكمال",
+        "GIFT": "هدية"
+      },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "فئة العضوية الحالية",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "تاريخ انتهاء العضوية الحالية",
       "CURRENT_MEMBERSHIP_END_DATE_NO_ACTIVE_MEMBERSHIP": "لا توجد عضوية نشطة",
@@ -135,6 +173,11 @@
       "AUTH_REQUIRED": "لم تتم مصادقة هويتك. يرجى تحديث الصفحة."
     },
     "SELLER_REGISTRATION": {
+      "TABS": {
+        "DETAILS": "تفاصيل البائع الخاصة بي",
+        "ITEMS": "منتجاتي",
+        "ORDERS": "طلبات البيع الخاصة بي"
+      },
       "SELLER_REGISTRATION_HEADER": "إدارة البائع",
       "SELLER_RESTRICTION_MESSAGE": "مركز البيع الخاص بك يقع في منطقة خاضعة للعقوبات من Pi Network، لذلك سيتم إخفاء علامتك على الخريطة عن جميع المستخدمين",
       "SELLER_DETAILS_LABEL": "تفاصيل البائع",
@@ -243,6 +286,11 @@
       "ORDER_DISPATCHED_COLLECTED_LABEL": "تم شحن/استلام الطلب"
     },
     "BUY_FROM_SELLER": {
+      "TABS": {
+        "DETAILS": "تفاصيل البائع",
+        "ITEMS": "منتجات البائع",
+        "CONTACT": "جهات اتصال البائع"
+      },
       "BUY_FROM_SELLER_HEADER": "شراء من البائع",
       "SELLER_DETAILS_LABEL": "تفاصيل البائع",
       "SELLER_ADDRESS_POSITION_LABEL": "عنوان أو مكان البائع",
@@ -273,6 +321,11 @@
       "ORDER_FAILED_OR_MAPPI_REQUIRED_MESSAGE": "فشل معالجة الطلب. الرجاء المحاولة مرة أخرى والتأكد من أن لديك على الأقل 1 mappi."
     }, 
     "REVIEWS": { 
+      "TABS": {
+        "GIVE_REVIEW": "أضف تقييمًا",
+        "RECEIVED_REVIEWS": "التقييمات المستلمة",
+        "GIVEN_REVIEWS": "التقييمات المقدمة"
+      },
       "REVIEWS_HEADER": "التقييمات", 
       "GIVE_REVIEW_SECTION_HEADER": "إعطاء تقييم لهذا المستخدم", 
       "REVIEWS_GIVEN_SECTION_HEADER": "التقييمات التي قدمها هذا المستخدم", 
@@ -463,6 +516,11 @@
     },
     "MAP_CENTER": {
       "SEARCH_BAR_PLACEHOLDER": "ابحث عن موقع، مدينة، أو عنوان",
+      "PAGE_TITLE": "مراكز الخريطة",
+      "TABS": {
+        "SEARCH_CENTER": "مركز البحث",
+        "SELL_CENTER": "مركز البيع"
+      },
       "VALIDATION": {
         "MAP_CENTER_SUCCESS_MESSAGE": "تم حفظ موقعك بنجاح",
         "SELL_CENTER_SANCTIONED_MESSAGE": "يبدو أن الموقع الذي اخترته يقع في منطقة محظورة. إذا تم التأكيد، قد يتم إزالة علامة البيع من الخريطة."

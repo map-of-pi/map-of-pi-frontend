@@ -49,6 +49,44 @@
   "SCREEN": {
     "MEMBERSHIP": {
       "MEMBERSHIP_HEADER": "会员",
+      "STACK_FILL": {
+        "SELECT_MEMBERSHIP_LABEL": "想要的会员",
+        "STACKED_VOUCHERS_VALUE_LABEL": "叠加优惠券价值",
+        "FILL_BY_PAY_WITH_PI_LABEL": "用 Pi 支付补足",
+        "STACKABLE_VOUCHERS_LABEL": "可叠加的优惠券",
+        "NO_VOUCHERS_MESSAGE": "您没有任何优惠券，请使用其他标签页",
+        "NO_STACKABLE_VOUCHERS_MESSAGE": "您没有可叠加的优惠券，请使用优惠券标签页兑换 Triple Gold 优惠券",
+        "EXPIRES_LABEL": "{date} 到期",
+        "NO_EXPIRY_LABEL": "无到期日",
+        "PAYMENT_CANCELLED_MESSAGE": "支付已取消",
+        "MEMBERSHIP_ACTIVATED_MESSAGE": "新会员已激活",
+        "REDEEM_FAILED_MESSAGE": "兑换失败，请重试"
+      },
+      "GIFT": {
+        "RECEIVER_LABEL": "先锋",
+        "RECEIVER_PLACEHOLDER": "谁将收到您的礼物",
+        "PICK_GIFT_LABEL": "选择要赠送的会员或 mappi",
+        "SEND": "发送",
+        "REVIEW_LABEL": "随礼物附上的评论",
+        "DEFAULT_REVIEW_COMMENT": "谢谢，一切都很好。我赠送您一张优惠券作为奖励",
+        "RECEIVER_REQUIRED_MESSAGE": "请输入接收礼物的先锋的 Pi 用户名",
+        "SELF_GIFT_MESSAGE": "您不能给自己发送礼物",
+        "PAYMENT_CANCELLED_MESSAGE": "礼物支付已取消，请重试",
+        "FAILED_MESSAGE": "礼物发送失败，请重试",
+        "SUCCESS_MESSAGE": "您的礼物已成功发送。优惠券代码 {voucher_code}。您的先锋朋友可以在 Map of Pi 应用的会员页面兑换礼物，访问地址为 “{url}”。"
+      },
+      "POPUP": {
+        "COPY": "复制",
+        "COPIED": "已复制",
+        "CLOSE": "关闭"
+      },
+      "TABS": {
+        "EXISTING_MEMBERSHIP": "现有会员",
+        "PAY_WITH_PI": "使用 Pi 支付",
+        "VOUCHER": "优惠券",
+        "STACK_FILL": "叠加与补足",
+        "GIFT": "礼物"
+      },
       "CURRENT_MEMBERSHIP_CLASS_LABEL": "当前会员等级",
       "CURRENT_MEMBERSHIP_END_DATE_LABEL": "当前会员结束日期",
       "CURRENT_MEMBERSHIP_END_DATE_NO_ACTIVE_MEMBERSHIP": "没有有效的会员资格",
@@ -135,6 +173,11 @@
       "AUTH_REQUIRED": "您尚未通过身份验证，请刷新页面。"
     },
     "SELLER_REGISTRATION": {
+      "TABS": {
+        "DETAILS": "我的卖家详情",
+        "ITEMS": "我的商品",
+        "ORDERS": "我的卖家订单"
+      },
       "SELLER_REGISTRATION_HEADER": "卖家管理",
       "SELLER_RESTRICTION_MESSAGE": "您的销售中心位于 Pi Network 制裁的区域，因此您的地图标记将对所有用户隐藏",
       "SELLER_DETAILS_LABEL": "卖家详情",
@@ -243,6 +286,11 @@
       "ORDER_DISPATCHED_COLLECTED_LABEL": "订单已发货/已收取"
     },
     "BUY_FROM_SELLER": {
+      "TABS": {
+        "DETAILS": "卖家详情",
+        "ITEMS": "卖家商品",
+        "CONTACT": "卖家联系方式"
+      },
       "BUY_FROM_SELLER_HEADER": "从卖家购买",
       "SELLER_DETAILS_LABEL": "卖家详情",
       "SELLER_ADDRESS_POSITION_LABEL": "卖家地址或位置",
@@ -273,6 +321,11 @@
       "ORDER_FAILED_OR_MAPPI_REQUIRED_MESSAGE": "订单处理失败。请重试，并确保您至少拥有 1 mappi。"
     },
     "REVIEWS": {
+      "TABS": {
+        "GIVE_REVIEW": "发表评论",
+        "RECEIVED_REVIEWS": "收到的评论",
+        "GIVEN_REVIEWS": "发出的评论"
+      },
       "REVIEWS_HEADER": "评论",
       "GIVE_REVIEW_SECTION_HEADER": "给这位先锋的评论",
       "REVIEWS_GIVEN_SECTION_HEADER": "该先锋给出的评论",
@@ -463,6 +516,11 @@
     },
     "MAP_CENTER": {
       "SEARCH_BAR_PLACEHOLDER": "搜索位置、城市或地址",
+      "PAGE_TITLE": "地图中心",
+      "TABS": {
+        "SEARCH_CENTER": "搜索中心",
+        "SELL_CENTER": "销售中心"
+      },
       "VALIDATION": {
         "MAP_CENTER_SUCCESS_MESSAGE": "中心点保存成功",
         "SELL_CENTER_SANCTIONED_MESSAGE": "您选择的位置似乎位于受限区域。如果确认，您的销售标记可能会从地图中移除。"
